@@ -1,0 +1,469 @@
+county,precinct,office,district,party,candidate,votes
+Chariton,ST MARY'S,State Auditor,,REP,Scott Fitzpatrick,90
+Chariton,ST MARY'S,State Auditor,,DEM,Quentin Wilson,29
+Chariton,ST MARY'S,State Auditor,,LIB,Dustin Coffell,2
+Chariton,ST MARY'S,State Auditor,,WI,Write-Ins,0
+Chariton,BRUNSWICK LEGION,State Auditor,,REP,Scott Fitzpatrick,262
+Chariton,BRUNSWICK LEGION,State Auditor,,DEM,Quentin Wilson,95
+Chariton,BRUNSWICK LEGION,State Auditor,,LIB,Dustin Coffell,7
+Chariton,BRUNSWICK LEGION,State Auditor,,WI,Write-Ins,0
+Chariton,FOREST GREEN,State Auditor,,REP,Scott Fitzpatrick,66
+Chariton,FOREST GREEN,State Auditor,,DEM,Quentin Wilson,25
+Chariton,FOREST GREEN,State Auditor,,LIB,Dustin Coffell,5
+Chariton,FOREST GREEN,State Auditor,,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,State Auditor,,REP,Scott Fitzpatrick,112
+Chariton,CLARK TWP BLDG,State Auditor,,DEM,Quentin Wilson,38
+Chariton,CLARK TWP BLDG,State Auditor,,LIB,Dustin Coffell,7
+Chariton,CLARK TWP BLDG,State Auditor,,WI,Write-Ins,0
+Chariton,SUMMER LEGION,State Auditor,,REP,Scott Fitzpatrick,51
+Chariton,SUMMER LEGION,State Auditor,,DEM,Quentin Wilson,17
+Chariton,SUMMER LEGION,State Auditor,,LIB,Dustin Coffell,0
+Chariton,SUMMER LEGION,State Auditor,,WI,Write-Ins,0
+Chariton,COURTHOUSE,State Auditor,,REP,Scott Fitzpatrick,177
+Chariton,COURTHOUSE,State Auditor,,DEM,Quentin Wilson,87
+Chariton,COURTHOUSE,State Auditor,,LIB,Dustin Coffell,4
+Chariton,COURTHOUSE,State Auditor,,WI,Write-Ins,0
+Chariton,MENDON LIONS BLDG,State Auditor,,REP,Scott Fitzpatrick,114
+Chariton,MENDON LIONS BLDG,State Auditor,,DEM,Quentin Wilson,46
+Chariton,MENDON LIONS BLDG,State Auditor,,LIB,Dustin Coffell,4
+Chariton,MENDON LIONS BLDG,State Auditor,,WI,Write-Ins,0
+Chariton,LIBERTY BILLS,State Auditor,,REP,Scott Fitzpatrick,84
+Chariton,LIBERTY BILLS,State Auditor,,DEM,Quentin Wilson,50
+Chariton,LIBERTY BILLS,State Auditor,,LIB,Dustin Coffell,2
+Chariton,LIBERTY BILLS,State Auditor,,WI,Write-Ins,0
+Chariton,KOC,State Auditor,,REP,Scott Fitzpatrick,534
+Chariton,KOC,State Auditor,,DEM,Quentin Wilson,186
+Chariton,KOC,State Auditor,,LIB,Dustin Coffell,19
+Chariton,KOC,State Auditor,,WI,Write-Ins,0
+Chariton,WAYLAND TWP BLDG,State Auditor,,REP,Scott Fitzpatrick,81
+Chariton,WAYLAND TWP BLDG,State Auditor,,DEM,Quentin Wilson,22
+Chariton,WAYLAND TWP BLDG,State Auditor,,LIB,Dustin Coffell,1
+Chariton,WAYLAND TWP BLDG,State Auditor,,WI,Write-Ins,0
+Chariton,ROTHVILLE COMM BLDG,State Auditor,,REP,Scott Fitzpatrick,84
+Chariton,ROTHVILLE COMM BLDG,State Auditor,,DEM,Quentin Wilson,34
+Chariton,ROTHVILLE COMM BLDG,State Auditor,,LIB,Dustin Coffell,2
+Chariton,ROTHVILLE COMM BLDG,State Auditor,,WI,Write-Ins,0
+Chariton,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,93
+Chariton,ABSENTEE,State Auditor,,DEM,Quentin Wilson,88
+Chariton,ABSENTEE,State Auditor,,LIB,Dustin Coffell,3
+Chariton,ABSENTEE,State Auditor,,WI,Write-Ins,0
+Chariton,ST MARY'S,U.S. House,6,REP,Chris Stigall,88
+Chariton,ST MARY'S,U.S. House,6,DEM,Josh Smead,29
+Chariton,ST MARY'S,U.S. House,6,LIB,Andy Maidment,4
+Chariton,ST MARY'S,U.S. House,6,WI,Write-Ins,0
+Chariton,BRUNSWICK LEGION,U.S. House,6,REP,Chris Stigall,254
+Chariton,BRUNSWICK LEGION,U.S. House,6,DEM,Josh Smead,106
+Chariton,BRUNSWICK LEGION,U.S. House,6,LIB,Andy Maidment,6
+Chariton,BRUNSWICK LEGION,U.S. House,6,WI,Write-Ins,0
+Chariton,FOREST GREEN,U.S. House,6,REP,Chris Stigall,63
+Chariton,FOREST GREEN,U.S. House,6,DEM,Josh Smead,30
+Chariton,FOREST GREEN,U.S. House,6,LIB,Andy Maidment,3
+Chariton,FOREST GREEN,U.S. House,6,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,U.S. House,6,REP,Chris Stigall,112
+Chariton,CLARK TWP BLDG,U.S. House,6,DEM,Josh Smead,42
+Chariton,CLARK TWP BLDG,U.S. House,6,LIB,Andy Maidment,5
+Chariton,CLARK TWP BLDG,U.S. House,6,WI,Write-Ins,0
+Chariton,SUMMER LEGION,U.S. House,6,REP,Chris Stigall,49
+Chariton,SUMMER LEGION,U.S. House,6,DEM,Josh Smead,18
+Chariton,SUMMER LEGION,U.S. House,6,LIB,Andy Maidment,1
+Chariton,SUMMER LEGION,U.S. House,6,WI,Write-Ins,0
+Chariton,COURTHOUSE,U.S. House,6,REP,Chris Stigall,165
+Chariton,COURTHOUSE,U.S. House,6,DEM,Josh Smead,96
+Chariton,COURTHOUSE,U.S. House,6,LIB,Andy Maidment,6
+Chariton,COURTHOUSE,U.S. House,6,WI,Write-Ins,0
+Chariton,MENDON LIONS BLDG,U.S. House,6,REP,Chris Stigall,117
+Chariton,MENDON LIONS BLDG,U.S. House,6,DEM,Josh Smead,44
+Chariton,MENDON LIONS BLDG,U.S. House,6,LIB,Andy Maidment,4
+Chariton,MENDON LIONS BLDG,U.S. House,6,WI,Write-Ins,0
+Chariton,LIBERTY BILLS,U.S. House,6,REP,Chris Stigall,83
+Chariton,LIBERTY BILLS,U.S. House,6,DEM,Josh Smead,51
+Chariton,LIBERTY BILLS,U.S. House,6,LIB,Andy Maidment,3
+Chariton,LIBERTY BILLS,U.S. House,6,WI,Write-Ins,0
+Chariton,KOC,U.S. House,6,REP,Chris Stigall,516
+Chariton,KOC,U.S. House,6,DEM,Josh Smead,214
+Chariton,KOC,U.S. House,6,LIB,Andy Maidment,13
+Chariton,KOC,U.S. House,6,WI,Write-Ins,1
+Chariton,WAYLAND TWP BLDG,U.S. House,6,REP,Chris Stigall,78
+Chariton,WAYLAND TWP BLDG,U.S. House,6,DEM,Josh Smead,24
+Chariton,WAYLAND TWP BLDG,U.S. House,6,LIB,Andy Maidment,3
+Chariton,WAYLAND TWP BLDG,U.S. House,6,WI,Write-Ins,0
+Chariton,ROTHVILLE COMM BLDG,U.S. House,6,REP,Chris Stigall,80
+Chariton,ROTHVILLE COMM BLDG,U.S. House,6,DEM,Josh Smead,37
+Chariton,ROTHVILLE COMM BLDG,U.S. House,6,LIB,Andy Maidment,3
+Chariton,ROTHVILLE COMM BLDG,U.S. House,6,WI,Write-Ins,0
+Chariton,ABSENTEE,U.S. House,6,REP,Chris Stigall,91
+Chariton,ABSENTEE,U.S. House,6,DEM,Josh Smead,91
+Chariton,ABSENTEE,U.S. House,6,LIB,Andy Maidment,1
+Chariton,ABSENTEE,U.S. House,6,WI,Write-Ins,0
+Chariton,ST MARY'S,State Senate,12,REP,Rusty Black,90
+Chariton,ST MARY'S,State Senate,12,DEM,Judy Mcneece,30
+Chariton,ST MARY'S,State Senate,12,WI,Write-Ins,0
+Chariton,BRUNSWICK LEGION,State Senate,12,REP,Rusty Black,252
+Chariton,BRUNSWICK LEGION,State Senate,12,DEM,Judy Mcneece,116
+Chariton,BRUNSWICK LEGION,State Senate,12,WI,Write-Ins,0
+Chariton,FOREST GREEN,State Senate,12,REP,Rusty Black,66
+Chariton,FOREST GREEN,State Senate,12,DEM,Judy Mcneece,30
+Chariton,FOREST GREEN,State Senate,12,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,State Senate,12,REP,Rusty Black,117
+Chariton,CLARK TWP BLDG,State Senate,12,DEM,Judy Mcneece,40
+Chariton,CLARK TWP BLDG,State Senate,12,WI,Write-Ins,0
+Chariton,SUMMER LEGION,State Senate,12,REP,Rusty Black,50
+Chariton,SUMMER LEGION,State Senate,12,DEM,Judy Mcneece,18
+Chariton,SUMMER LEGION,State Senate,12,WI,Write-Ins,1
+Chariton,COURTHOUSE,State Senate,12,REP,Rusty Black,184
+Chariton,COURTHOUSE,State Senate,12,DEM,Judy Mcneece,87
+Chariton,COURTHOUSE,State Senate,12,WI,Write-Ins,0
+Chariton,MENDON LIONS BLDG,State Senate,12,REP,Rusty Black,120
+Chariton,MENDON LIONS BLDG,State Senate,12,DEM,Judy Mcneece,45
+Chariton,MENDON LIONS BLDG,State Senate,12,WI,Write-Ins,0
+Chariton,LIBERTY BILLS,State Senate,12,REP,Rusty Black,87
+Chariton,LIBERTY BILLS,State Senate,12,DEM,Judy Mcneece,51
+Chariton,LIBERTY BILLS,State Senate,12,WI,Write-Ins,0
+Chariton,KOC,State Senate,12,REP,Rusty Black,543
+Chariton,KOC,State Senate,12,DEM,Judy Mcneece,201
+Chariton,KOC,State Senate,12,WI,Write-Ins,0
+Chariton,WAYLAND TWP BLDG,State Senate,12,REP,Rusty Black,81
+Chariton,WAYLAND TWP BLDG,State Senate,12,DEM,Judy Mcneece,23
+Chariton,WAYLAND TWP BLDG,State Senate,12,WI,Write-Ins,0
+Chariton,ROTHVILLE COMM BLDG,State Senate,12,REP,Rusty Black,83
+Chariton,ROTHVILLE COMM BLDG,State Senate,12,DEM,Judy Mcneece,37
+Chariton,ROTHVILLE COMM BLDG,State Senate,12,WI,Write-Ins,0
+Chariton,ABSENTEE,State Senate,12,REP,Rusty Black,90
+Chariton,ABSENTEE,State Senate,12,DEM,Judy Mcneece,91
+Chariton,ABSENTEE,State Senate,12,WI,Write-Ins,0
+Chariton,ST MARY'S,State House,48,REP,Tim Taylor,90
+Chariton,ST MARY'S,State House,48,DEM,Hope Tinker,30
+Chariton,ST MARY'S,State House,48,WI,Write-Ins,0
+Chariton,BRUNSWICK LEGION,State House,48,REP,Tim Taylor,252
+Chariton,BRUNSWICK LEGION,State House,48,DEM,Hope Tinker,118
+Chariton,BRUNSWICK LEGION,State House,48,WI,Write-Ins,0
+Chariton,FOREST GREEN,State House,48,REP,Tim Taylor,65
+Chariton,FOREST GREEN,State House,48,DEM,Hope Tinker,35
+Chariton,FOREST GREEN,State House,48,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,State House,48,REP,Tim Taylor,110
+Chariton,CLARK TWP BLDG,State House,48,DEM,Hope Tinker,44
+Chariton,CLARK TWP BLDG,State House,48,WI,Write-Ins,0
+Chariton,SUMMER LEGION,State House,48,REP,Tim Taylor,51
+Chariton,SUMMER LEGION,State House,48,DEM,Hope Tinker,18
+Chariton,SUMMER LEGION,State House,48,WI,Write-Ins,0
+Chariton,COURTHOUSE,State House,48,REP,Tim Taylor,167
+Chariton,COURTHOUSE,State House,48,DEM,Hope Tinker,108
+Chariton,COURTHOUSE,State House,48,WI,Write-Ins,0
+Chariton,MENDON LIONS BLDG,State House,48,REP,Tim Taylor,116
+Chariton,MENDON LIONS BLDG,State House,48,DEM,Hope Tinker,48
+Chariton,MENDON LIONS BLDG,State House,48,WI,Write-Ins,0
+Chariton,LIBERTY BILLS,State House,48,REP,Tim Taylor,83
+Chariton,LIBERTY BILLS,State House,48,DEM,Hope Tinker,53
+Chariton,LIBERTY BILLS,State House,48,WI,Write-Ins,0
+Chariton,KOC,State House,48,REP,Tim Taylor,515
+Chariton,KOC,State House,48,DEM,Hope Tinker,231
+Chariton,KOC,State House,48,WI,Write-Ins,0
+Chariton,WAYLAND TWP BLDG,State House,48,REP,Tim Taylor,80
+Chariton,WAYLAND TWP BLDG,State House,48,DEM,Hope Tinker,28
+Chariton,WAYLAND TWP BLDG,State House,48,WI,Write-Ins,0
+Chariton,ROTHVILLE COMM BLDG,State House,48,REP,Tim Taylor,82
+Chariton,ROTHVILLE COMM BLDG,State House,48,DEM,Hope Tinker,38
+Chariton,ROTHVILLE COMM BLDG,State House,48,WI,Write-Ins,0
+Chariton,ABSENTEE,State House,48,REP,Tim Taylor,86
+Chariton,ABSENTEE,State House,48,DEM,Hope Tinker,99
+Chariton,ABSENTEE,State House,48,WI,Write-Ins,0
+Chariton,ST MARY'S,Associate Circuit Judge,,DEM,Andrea Vandeloech T,88
+Chariton,ST MARY'S,Associate Circuit Judge,,WI,Write-Ins,3
+Chariton,BRUNSWICK LEGION,Associate Circuit Judge,,DEM,Andrea Vandeloech T,246
+Chariton,BRUNSWICK LEGION,Associate Circuit Judge,,WI,Write-Ins,6
+Chariton,FOREST GREEN,Associate Circuit Judge,,DEM,Andrea Vandeloech T,66
+Chariton,FOREST GREEN,Associate Circuit Judge,,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,Associate Circuit Judge,,DEM,Andrea Vandeloech T,119
+Chariton,CLARK TWP BLDG,Associate Circuit Judge,,WI,Write-Ins,0
+Chariton,SUMMER LEGION,Associate Circuit Judge,,DEM,Andrea Vandeloech T,51
+Chariton,SUMMER LEGION,Associate Circuit Judge,,WI,Write-Ins,1
+Chariton,COURTHOUSE,Associate Circuit Judge,,DEM,Andrea Vandeloech T,199
+Chariton,COURTHOUSE,Associate Circuit Judge,,WI,Write-Ins,3
+Chariton,MENDON LIONS BLDG,Associate Circuit Judge,,DEM,Andrea Vandeloech T,124
+Chariton,MENDON LIONS BLDG,Associate Circuit Judge,,WI,Write-Ins,5
+Chariton,LIBERTY BILLS,Associate Circuit Judge,,DEM,Andrea Vandeloech T,105
+Chariton,LIBERTY BILLS,Associate Circuit Judge,,WI,Write-Ins,1
+Chariton,KOC,Associate Circuit Judge,,DEM,Andrea Vandeloech T,561
+Chariton,KOC,Associate Circuit Judge,,WI,Write-Ins,8
+Chariton,WAYLAND TWP BLDG,Associate Circuit Judge,,DEM,Andrea Vandeloech T,73
+Chariton,WAYLAND TWP BLDG,Associate Circuit Judge,,WI,Write-Ins,1
+Chariton,ROTHVILLE COMM BLDG,Associate Circuit Judge,,DEM,Andrea Vandeloech T,95
+Chariton,ROTHVILLE COMM BLDG,Associate Circuit Judge,,WI,Write-Ins,2
+Chariton,ABSENTEE,Associate Circuit Judge,,DEM,Andrea Vandeloech T,150
+Chariton,ABSENTEE,Associate Circuit Judge,,WI,Write-Ins,1
+Chariton,ST MARY'S,Presiding Commissioner,,REP,Evan M. Emmerich,104
+Chariton,ST MARY'S,Presiding Commissioner,,WI,Write-Ins,1
+Chariton,BRUNSWICK LEGION,Presiding Commissioner,,REP,Evan M. Emmerich,288
+Chariton,BRUNSWICK LEGION,Presiding Commissioner,,WI,Write-Ins,2
+Chariton,FOREST GREEN,Presiding Commissioner,,REP,Evan M. Emmerich,87
+Chariton,FOREST GREEN,Presiding Commissioner,,WI,Write-Ins,2
+Chariton,CLARK TWP BLDG,Presiding Commissioner,,REP,Evan M. Emmerich,126
+Chariton,CLARK TWP BLDG,Presiding Commissioner,,WI,Write-Ins,0
+Chariton,SUMMER LEGION,Presiding Commissioner,,REP,Evan M. Emmerich,59
+Chariton,SUMMER LEGION,Presiding Commissioner,,WI,Write-Ins,0
+Chariton,COURTHOUSE,Presiding Commissioner,,REP,Evan M. Emmerich,205
+Chariton,COURTHOUSE,Presiding Commissioner,,WI,Write-Ins,7
+Chariton,MENDON LIONS BLDG,Presiding Commissioner,,REP,Evan M. Emmerich,148
+Chariton,MENDON LIONS BLDG,Presiding Commissioner,,WI,Write-Ins,5
+Chariton,LIBERTY BILLS,Presiding Commissioner,,REP,Evan M. Emmerich,105
+Chariton,LIBERTY BILLS,Presiding Commissioner,,WI,Write-Ins,4
+Chariton,KOC,Presiding Commissioner,,REP,Evan M. Emmerich,641
+Chariton,KOC,Presiding Commissioner,,WI,Write-Ins,7
+Chariton,WAYLAND TWP BLDG,Presiding Commissioner,,REP,Evan M. Emmerich,91
+Chariton,WAYLAND TWP BLDG,Presiding Commissioner,,WI,Write-Ins,0
+Chariton,ROTHVILLE COMM BLDG,Presiding Commissioner,,REP,Evan M. Emmerich,104
+Chariton,ROTHVILLE COMM BLDG,Presiding Commissioner,,WI,Write-Ins,1
+Chariton,ABSENTEE,Presiding Commissioner,,REP,Evan M. Emmerich,135
+Chariton,ABSENTEE,Presiding Commissioner,,WI,Write-Ins,4
+Chariton,ST MARY'S,County Clerk,,REP,Kassie Lewis,93
+Chariton,ST MARY'S,County Clerk,,DEM,Sheila Mcgrew,26
+Chariton,ST MARY'S,County Clerk,,WI,Write-Ins,0
+Chariton,BRUNSWICK LEGION,County Clerk,,REP,Kassie Lewis,300
+Chariton,BRUNSWICK LEGION,County Clerk,,DEM,Sheila Mcgrew,70
+Chariton,BRUNSWICK LEGION,County Clerk,,WI,Write-Ins,0
+Chariton,FOREST GREEN,County Clerk,,REP,Kassie Lewis,70
+Chariton,FOREST GREEN,County Clerk,,DEM,Sheila Mcgrew,24
+Chariton,FOREST GREEN,County Clerk,,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,County Clerk,,REP,Kassie Lewis,115
+Chariton,CLARK TWP BLDG,County Clerk,,DEM,Sheila Mcgrew,40
+Chariton,CLARK TWP BLDG,County Clerk,,WI,Write-Ins,0
+Chariton,SUMMER LEGION,County Clerk,,REP,Kassie Lewis,55
+Chariton,SUMMER LEGION,County Clerk,,DEM,Sheila Mcgrew,13
+Chariton,SUMMER LEGION,County Clerk,,WI,Write-Ins,0
+Chariton,COURTHOUSE,County Clerk,,REP,Kassie Lewis,206
+Chariton,COURTHOUSE,County Clerk,,DEM,Sheila Mcgrew,61
+Chariton,COURTHOUSE,County Clerk,,WI,Write-Ins,0
+Chariton,MENDON LIONS BLDG,County Clerk,,REP,Kassie Lewis,138
+Chariton,MENDON LIONS BLDG,County Clerk,,DEM,Sheila Mcgrew,28
+Chariton,MENDON LIONS BLDG,County Clerk,,WI,Write-Ins,0
+Chariton,LIBERTY BILLS,County Clerk,,REP,Kassie Lewis,85
+Chariton,LIBERTY BILLS,County Clerk,,DEM,Sheila Mcgrew,47
+Chariton,LIBERTY BILLS,County Clerk,,WI,Write-Ins,0
+Chariton,KOC,County Clerk,,REP,Kassie Lewis,553
+Chariton,KOC,County Clerk,,DEM,Sheila Mcgrew,176
+Chariton,KOC,County Clerk,,WI,Write-Ins,0
+Chariton,WAYLAND TWP BLDG,County Clerk,,REP,Kassie Lewis,83
+Chariton,WAYLAND TWP BLDG,County Clerk,,DEM,Sheila Mcgrew,19
+Chariton,WAYLAND TWP BLDG,County Clerk,,WI,Write-Ins,0
+Chariton,ROTHVILLE COMM BLDG,County Clerk,,REP,Kassie Lewis,89
+Chariton,ROTHVILLE COMM BLDG,County Clerk,,DEM,Sheila Mcgrew,30
+Chariton,ROTHVILLE COMM BLDG,County Clerk,,WI,Write-Ins,0
+Chariton,ABSENTEE,County Clerk,,REP,Kassie Lewis,109
+Chariton,ABSENTEE,County Clerk,,DEM,Sheila Mcgrew,75
+Chariton,ABSENTEE,County Clerk,,WI,Write-Ins,0
+Chariton,ST MARY'S,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,95
+Chariton,ST MARY'S,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,1
+Chariton,BRUNSWICK LEGION,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,284
+Chariton,BRUNSWICK LEGION,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,4
+Chariton,FOREST GREEN,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,75
+Chariton,FOREST GREEN,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,125
+Chariton,CLARK TWP BLDG,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,0
+Chariton,SUMMER LEGION,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,53
+Chariton,SUMMER LEGION,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,1
+Chariton,COURTHOUSE,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,215
+Chariton,COURTHOUSE,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,4
+Chariton,MENDON LIONS BLDG,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,128
+Chariton,MENDON LIONS BLDG,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,4
+Chariton,LIBERTY BILLS,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,113
+Chariton,LIBERTY BILLS,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,1
+Chariton,KOC,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,577
+Chariton,KOC,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,6
+Chariton,WAYLAND TWP BLDG,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,76
+Chariton,WAYLAND TWP BLDG,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,2
+Chariton,ROTHVILLE COMM BLDG,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,95
+Chariton,ROTHVILLE COMM BLDG,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,2
+Chariton,ABSENTEE,Circuit Clerk/Recorder of Deeds,,DEM,Eric Stallo,161
+Chariton,ABSENTEE,Circuit Clerk/Recorder of Deeds,,WI,Write-Ins,0
+Chariton,ST MARY'S,Prosecuting Attorney,,DEM,Cliff Thornburg,88
+Chariton,ST MARY'S,Prosecuting Attorney,,WI,Write-Ins,1
+Chariton,BRUNSWICK LEGION,Prosecuting Attorney,,DEM,Cliff Thornburg,220
+Chariton,BRUNSWICK LEGION,Prosecuting Attorney,,WI,Write-Ins,9
+Chariton,FOREST GREEN,Prosecuting Attorney,,DEM,Cliff Thornburg,70
+Chariton,FOREST GREEN,Prosecuting Attorney,,WI,Write-Ins,0
+Chariton,CLARK TWP BLDG,Prosecuting Attorney,,DEM,Cliff Thornburg,109
+Chariton,CLARK TWP BLDG,Prosecuting Attorney,,WI,Write-Ins,0
+Chariton,SUMMER LEGION,Prosecuting Attorney,,DEM,Cliff Thornburg,47
+Chariton,SUMMER LEGION,Prosecuting Attorney,,WI,Write-Ins,0
+Chariton,COURTHOUSE,Prosecuting Attorney,,DEM,Cliff Thornburg,188
+Chariton,COURTHOUSE,Prosecuting Attorney,,WI,Write-Ins,6
+Chariton,MENDON LIONS BLDG,Prosecuting Attorney,,DEM,Cliff Thornburg,120
+Chariton,MENDON LIONS BLDG,Prosecuting Attorney,,WI,Write-Ins,5
+Chariton,LIBERTY BILLS,Prosecuting Attorney,,DEM,Cliff Thornburg,108
+Chariton,LIBERTY BILLS,Prosecuting Attorney,,WI,Write-Ins,1
+Chariton,KOC,Prosecuting Attorney,,DEM,Cliff Thornburg,558
+Chariton,KOC,Prosecuting Attorney,,WI,Write-Ins,13
+Chariton,WAYLAND TWP BLDG,Prosecuting Attorney,,DEM,Cliff Thornburg,71
+Chariton,WAYLAND TWP BLDG,Prosecuting Attorney,,WI,Write-Ins,1
+Chariton,ROTHVILLE COMM BLDG,Prosecuting Attorney,,DEM,Cliff Thornburg,90
+Chariton,ROTHVILLE COMM BLDG,Prosecuting Attorney,,WI,Write-Ins,4
+Chariton,ABSENTEE,Prosecuting Attorney,,DEM,Cliff Thornburg,146
+Chariton,ABSENTEE,Prosecuting Attorney,,WI,Write-Ins,2
+Chariton,ST MARY'S,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,63
+Chariton,ST MARY'S,Missouri Supreme Court,,No Votes,Paul C. Wilson,49
+Chariton,BRUNSWICK LEGION,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,180
+Chariton,BRUNSWICK LEGION,Missouri Supreme Court,,No Votes,Paul C. Wilson,126
+Chariton,FOREST GREEN,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,56
+Chariton,FOREST GREEN,Missouri Supreme Court,,No Votes,Paul C. Wilson,36
+Chariton,CLARK TWP BLDG,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,88
+Chariton,CLARK TWP BLDG,Missouri Supreme Court,,No Votes,Paul C. Wilson,52
+Chariton,SUMMER LEGION,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,37
+Chariton,SUMMER LEGION,Missouri Supreme Court,,No Votes,Paul C. Wilson,22
+Chariton,COURTHOUSE,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,148
+Chariton,COURTHOUSE,Missouri Supreme Court,,No Votes,Paul C. Wilson,90
+Chariton,MENDON LIONS BLDG,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,84
+Chariton,MENDON LIONS BLDG,Missouri Supreme Court,,No Votes,Paul C. Wilson,68
+Chariton,LIBERTY BILLS,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,84
+Chariton,LIBERTY BILLS,Missouri Supreme Court,,No Votes,Paul C. Wilson,37
+Chariton,KOC,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,398
+Chariton,KOC,Missouri Supreme Court,,No Votes,Paul C. Wilson,274
+Chariton,WAYLAND TWP BLDG,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,57
+Chariton,WAYLAND TWP BLDG,Missouri Supreme Court,,No Votes,Paul C. Wilson,41
+Chariton,ROTHVILLE COMM BLDG,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,70
+Chariton,ROTHVILLE COMM BLDG,Missouri Supreme Court,,No Votes,Paul C. Wilson,40
+Chariton,ABSENTEE,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,96
+Chariton,ABSENTEE,Missouri Supreme Court,,No Votes,Paul C. Wilson,64
+Chariton,ST MARY'S,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,72
+Chariton,ST MARY'S,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,39
+Chariton,BRUNSWICK LEGION,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,197
+Chariton,BRUNSWICK LEGION,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,105
+Chariton,FOREST GREEN,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,61
+Chariton,FOREST GREEN,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,27
+Chariton,CLARK TWP BLDG,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,90
+Chariton,CLARK TWP BLDG,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,46
+Chariton,SUMMER LEGION,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,40
+Chariton,SUMMER LEGION,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,19
+Chariton,COURTHOUSE,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,160
+Chariton,COURTHOUSE,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,77
+Chariton,MENDON LIONS BLDG,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,95
+Chariton,MENDON LIONS BLDG,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,56
+Chariton,LIBERTY BILLS,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,84
+Chariton,LIBERTY BILLS,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,37
+Chariton,KOC,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,459
+Chariton,KOC,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,209
+Chariton,WAYLAND TWP BLDG,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,64
+Chariton,WAYLAND TWP BLDG,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,32
+Chariton,ROTHVILLE COMM BLDG,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,74
+Chariton,ROTHVILLE COMM BLDG,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,35
+Chariton,ABSENTEE,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,108
+Chariton,ABSENTEE,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,51
+Chariton,ST MARY'S,Constitutional Amendment 3,,,Yes,97
+Chariton,ST MARY'S,Constitutional Amendment 3,,,No,28
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 3,,,Yes,216
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 3,,,No,155
+Chariton,FOREST GREEN,Constitutional Amendment 3,,,Yes,61
+Chariton,FOREST GREEN,Constitutional Amendment 3,,,No,38
+Chariton,CLARK TWP BLDG,Constitutional Amendment 3,,,Yes,108
+Chariton,CLARK TWP BLDG,Constitutional Amendment 3,,,No,51
+Chariton,SUMMER LEGION,Constitutional Amendment 3,,,Yes,47
+Chariton,SUMMER LEGION,Constitutional Amendment 3,,,No,23
+Chariton,COURTHOUSE,Constitutional Amendment 3,,,Yes,154
+Chariton,COURTHOUSE,Constitutional Amendment 3,,,No,118
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 3,,,Yes,103
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 3,,,No,64
+Chariton,LIBERTY BILLS,Constitutional Amendment 3,,,Yes,74
+Chariton,LIBERTY BILLS,Constitutional Amendment 3,,,No,63
+Chariton,KOC,Constitutional Amendment 3,,,Yes,495
+Chariton,KOC,Constitutional Amendment 3,,,No,253
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 3,,,Yes,75
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 3,,,No,33
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 3,,,Yes,78
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 3,,,No,42
+Chariton,ABSENTEE,Constitutional Amendment 3,,,Yes,83
+Chariton,ABSENTEE,Constitutional Amendment 3,,,No,97
+Chariton,ST MARY'S,Constitutional Amendment 6,,,Yes,41
+Chariton,ST MARY'S,Constitutional Amendment 6,,,No,82
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 6,,,Yes,181
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 6,,,No,190
+Chariton,FOREST GREEN,Constitutional Amendment 6,,,Yes,37
+Chariton,FOREST GREEN,Constitutional Amendment 6,,,No,61
+Chariton,CLARK TWP BLDG,Constitutional Amendment 6,,,Yes,64
+Chariton,CLARK TWP BLDG,Constitutional Amendment 6,,,No,94
+Chariton,SUMMER LEGION,Constitutional Amendment 6,,,Yes,21
+Chariton,SUMMER LEGION,Constitutional Amendment 6,,,No,45
+Chariton,COURTHOUSE,Constitutional Amendment 6,,,Yes,119
+Chariton,COURTHOUSE,Constitutional Amendment 6,,,No,149
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 6,,,Yes,57
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 6,,,No,108
+Chariton,LIBERTY BILLS,Constitutional Amendment 6,,,Yes,70
+Chariton,LIBERTY BILLS,Constitutional Amendment 6,,,No,63
+Chariton,KOC,Constitutional Amendment 6,,,Yes,302
+Chariton,KOC,Constitutional Amendment 6,,,No,442
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 6,,,Yes,51
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 6,,,No,56
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 6,,,Yes,50
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 6,,,No,70
+Chariton,ABSENTEE,Constitutional Amendment 6,,,Yes,92
+Chariton,ABSENTEE,Constitutional Amendment 6,,,No,91
+Chariton,ST MARY'S,Constitutional Amendment 7,,,Yes,59
+Chariton,ST MARY'S,Constitutional Amendment 7,,,No,64
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 7,,,Yes,143
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 7,,,No,221
+Chariton,FOREST GREEN,Constitutional Amendment 7,,,Yes,34
+Chariton,FOREST GREEN,Constitutional Amendment 7,,,No,65
+Chariton,CLARK TWP BLDG,Constitutional Amendment 7,,,Yes,80
+Chariton,CLARK TWP BLDG,Constitutional Amendment 7,,,No,76
+Chariton,SUMMER LEGION,Constitutional Amendment 7,,,Yes,30
+Chariton,SUMMER LEGION,Constitutional Amendment 7,,,No,38
+Chariton,COURTHOUSE,Constitutional Amendment 7,,,Yes,96
+Chariton,COURTHOUSE,Constitutional Amendment 7,,,No,168
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 7,,,Yes,85
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 7,,,No,79
+Chariton,LIBERTY BILLS,Constitutional Amendment 7,,,Yes,57
+Chariton,LIBERTY BILLS,Constitutional Amendment 7,,,No,76
+Chariton,KOC,Constitutional Amendment 7,,,Yes,313
+Chariton,KOC,Constitutional Amendment 7,,,No,421
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 7,,,Yes,36
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 7,,,No,70
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 7,,,Yes,45
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 7,,,No,74
+Chariton,ABSENTEE,Constitutional Amendment 7,,,Yes,66
+Chariton,ABSENTEE,Constitutional Amendment 7,,,No,118
+Chariton,ST MARY'S,Constitutional Amendment 8,,,Yes,83
+Chariton,ST MARY'S,Constitutional Amendment 8,,,No,41
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 8,,,Yes,208
+Chariton,BRUNSWICK LEGION,Constitutional Amendment 8,,,No,158
+Chariton,FOREST GREEN,Constitutional Amendment 8,,,Yes,51
+Chariton,FOREST GREEN,Constitutional Amendment 8,,,No,48
+Chariton,CLARK TWP BLDG,Constitutional Amendment 8,,,Yes,105
+Chariton,CLARK TWP BLDG,Constitutional Amendment 8,,,No,50
+Chariton,SUMMER LEGION,Constitutional Amendment 8,,,Yes,44
+Chariton,SUMMER LEGION,Constitutional Amendment 8,,,No,24
+Chariton,COURTHOUSE,Constitutional Amendment 8,,,Yes,146
+Chariton,COURTHOUSE,Constitutional Amendment 8,,,No,119
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 8,,,Yes,109
+Chariton,MENDON LIONS BLDG,Constitutional Amendment 8,,,No,54
+Chariton,LIBERTY BILLS,Constitutional Amendment 8,,,Yes,78
+Chariton,LIBERTY BILLS,Constitutional Amendment 8,,,No,56
+Chariton,KOC,Constitutional Amendment 8,,,Yes,452
+Chariton,KOC,Constitutional Amendment 8,,,No,284
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 8,,,Yes,56
+Chariton,WAYLAND TWP BLDG,Constitutional Amendment 8,,,No,51
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 8,,,Yes,65
+Chariton,ROTHVILLE COMM BLDG,Constitutional Amendment 8,,,No,54
+Chariton,ABSENTEE,Constitutional Amendment 8,,,Yes,95
+Chariton,ABSENTEE,Constitutional Amendment 8,,,No,87
+Chariton,ST MARY'S,Proposition A,,,Yes,67
+Chariton,ST MARY'S,Proposition A,,,No,56
+Chariton,BRUNSWICK LEGION,Proposition A,,,Yes,159
+Chariton,BRUNSWICK LEGION,Proposition A,,,No,200
+Chariton,FOREST GREEN,Proposition A,,,Yes,42
+Chariton,FOREST GREEN,Proposition A,,,No,58
+Chariton,CLARK TWP BLDG,Proposition A,,,Yes,80
+Chariton,CLARK TWP BLDG,Proposition A,,,No,76
+Chariton,SUMMER LEGION,Proposition A,,,Yes,38
+Chariton,SUMMER LEGION,Proposition A,,,No,30
+Chariton,COURTHOUSE,Proposition A,,,Yes,107
+Chariton,COURTHOUSE,Proposition A,,,No,159
+Chariton,MENDON LIONS BLDG,Proposition A,,,Yes,87
+Chariton,MENDON LIONS BLDG,Proposition A,,,No,76
+Chariton,LIBERTY BILLS,Proposition A,,,Yes,52
+Chariton,LIBERTY BILLS,Proposition A,,,No,81
+Chariton,KOC,Proposition A,,,Yes,370
+Chariton,KOC,Proposition A,,,No,368
+Chariton,WAYLAND TWP BLDG,Proposition A,,,Yes,48
+Chariton,WAYLAND TWP BLDG,Proposition A,,,No,58
+Chariton,ROTHVILLE COMM BLDG,Proposition A,,,Yes,56
+Chariton,ROTHVILLE COMM BLDG,Proposition A,,,No,63
+Chariton,ABSENTEE,Proposition A,,,Yes,62
+Chariton,ABSENTEE,Proposition A,,,No,117

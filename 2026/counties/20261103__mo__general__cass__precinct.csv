@@ -1,0 +1,1437 @@
+county,precinct,office,district,party,candidate,votes
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State Auditor,,REP,Scott Fitzpatrick,775
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State Auditor,,DEM,Quentin Wilson,250
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State Auditor,,LIB,Dustin Coffell,52
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,State Auditor,,REP,Scott Fitzpatrick,609
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,State Auditor,,DEM,Quentin Wilson,203
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,State Auditor,,LIB,Dustin Coffell,34
+Cass,7 DREXEL,State Auditor,,REP,Scott Fitzpatrick,252
+Cass,7 DREXEL,State Auditor,,DEM,Quentin Wilson,96
+Cass,7 DREXEL,State Auditor,,LIB,Dustin Coffell,14
+Cass,8 W DOLAN / 9 DOLAN,State Auditor,,REP,Scott Fitzpatrick,576
+Cass,8 W DOLAN / 9 DOLAN,State Auditor,,DEM,Quentin Wilson,219
+Cass,8 W DOLAN / 9 DOLAN,State Auditor,,LIB,Dustin Coffell,24
+Cass,10 GRAND RIVER RURAL,State Auditor,,REP,Scott Fitzpatrick,652
+Cass,10 GRAND RIVER RURAL,State Auditor,,DEM,Quentin Wilson,215
+Cass,10 GRAND RIVER RURAL,State Auditor,,LIB,Dustin Coffell,35
+Cass,11 HARRISONVILLE W1,State Auditor,,REP,Scott Fitzpatrick,453
+Cass,11 HARRISONVILLE W1,State Auditor,,DEM,Quentin Wilson,186
+Cass,11 HARRISONVILLE W1,State Auditor,,LIB,Dustin Coffell,28
+Cass,12 HARRISONVILLE W2,State Auditor,,REP,Scott Fitzpatrick,355
+Cass,12 HARRISONVILLE W2,State Auditor,,DEM,Quentin Wilson,140
+Cass,12 HARRISONVILLE W2,State Auditor,,LIB,Dustin Coffell,32
+Cass,13 HARRISONVILLE W3,State Auditor,,REP,Scott Fitzpatrick,304
+Cass,13 HARRISONVILLE W3,State Auditor,,DEM,Quentin Wilson,175
+Cass,13 HARRISONVILLE W3,State Auditor,,LIB,Dustin Coffell,30
+Cass,14 HARRISONVILLE W4,State Auditor,,REP,Scott Fitzpatrick,403
+Cass,14 HARRISONVILLE W4,State Auditor,,DEM,Quentin Wilson,260
+Cass,14 HARRISONVILLE W4,State Auditor,,LIB,Dustin Coffell,37
+Cass,16 E LYNNE / 18 GUNN CITY,State Auditor,,REP,Scott Fitzpatrick,445
+Cass,16 E LYNNE / 18 GUNN CITY,State Auditor,,DEM,Quentin Wilson,141
+Cass,16 E LYNNE / 18 GUNN CITY,State Auditor,,LIB,Dustin Coffell,23
+Cass,19 POLK,State Auditor,,REP,Scott Fitzpatrick,517
+Cass,19 POLK,State Auditor,,DEM,Quentin Wilson,216
+Cass,19 POLK,State Auditor,,LIB,Dustin Coffell,33
+Cass,20 PLEASANT HILL,State Auditor,,REP,Scott Fitzpatrick,588
+Cass,20 PLEASANT HILL,State Auditor,,DEM,Quentin Wilson,293
+Cass,20 PLEASANT HILL,State Auditor,,LIB,Dustin Coffell,37
+Cass,21 PLEASANT HILL,State Auditor,,REP,Scott Fitzpatrick,610
+Cass,21 PLEASANT HILL,State Auditor,,DEM,Quentin Wilson,266
+Cass,21 PLEASANT HILL,State Auditor,,LIB,Dustin Coffell,31
+Cass,22 PLEASANT HILL,State Auditor,,REP,Scott Fitzpatrick,382
+Cass,22 PLEASANT HILL,State Auditor,,DEM,Quentin Wilson,237
+Cass,22 PLEASANT HILL,State Auditor,,LIB,Dustin Coffell,37
+Cass,23 PLEASANT HILL RURAL,State Auditor,,REP,Scott Fitzpatrick,286
+Cass,23 PLEASANT HILL RURAL,State Auditor,,DEM,Quentin Wilson,105
+Cass,23 PLEASANT HILL RURAL,State Auditor,,LIB,Dustin Coffell,13
+Cass,24 PECULIAR RURAL,State Auditor,,REP,Scott Fitzpatrick,421
+Cass,24 PECULIAR RURAL,State Auditor,,DEM,Quentin Wilson,150
+Cass,24 PECULIAR RURAL,State Auditor,,LIB,Dustin Coffell,23
+Cass,25 W PECULIAR RURAL,State Auditor,,REP,Scott Fitzpatrick,686
+Cass,25 W PECULIAR RURAL,State Auditor,,DEM,Quentin Wilson,244
+Cass,25 W PECULIAR RURAL,State Auditor,,LIB,Dustin Coffell,43
+Cass,26 W PECULIAR CITY,State Auditor,,REP,Scott Fitzpatrick,1038
+Cass,26 W PECULIAR CITY,State Auditor,,DEM,Quentin Wilson,610
+Cass,26 W PECULIAR CITY,State Auditor,,LIB,Dustin Coffell,72
+Cass,27 UNION,State Auditor,,REP,Scott Fitzpatrick,465
+Cass,27 UNION,State Auditor,,DEM,Quentin Wilson,182
+Cass,27 UNION,State Auditor,,LIB,Dustin Coffell,19
+Cass,28 BIG CREEK RURAL,State Auditor,,REP,Scott Fitzpatrick,519
+Cass,28 BIG CREEK RURAL,State Auditor,,DEM,Quentin Wilson,207
+Cass,28 BIG CREEK RURAL,State Auditor,,LIB,Dustin Coffell,27
+Cass,29 WINNEBAGO,State Auditor,,REP,Scott Fitzpatrick,1127
+Cass,29 WINNEBAGO,State Auditor,,DEM,Quentin Wilson,530
+Cass,29 WINNEBAGO,State Auditor,,LIB,Dustin Coffell,39
+Cass,30 RAYMORE RURAL,State Auditor,,REP,Scott Fitzpatrick,351
+Cass,30 RAYMORE RURAL,State Auditor,,DEM,Quentin Wilson,165
+Cass,30 RAYMORE RURAL,State Auditor,,LIB,Dustin Coffell,12
+Cass,31 RAYMORE WARD 3,State Auditor,,REP,Scott Fitzpatrick,450
+Cass,31 RAYMORE WARD 3,State Auditor,,DEM,Quentin Wilson,289
+Cass,31 RAYMORE WARD 3,State Auditor,,LIB,Dustin Coffell,14
+Cass,32 RAYMORE WARD 2,State Auditor,,REP,Scott Fitzpatrick,406
+Cass,32 RAYMORE WARD 2,State Auditor,,DEM,Quentin Wilson,322
+Cass,32 RAYMORE WARD 2,State Auditor,,LIB,Dustin Coffell,33
+Cass,33 RAYMORE WARD 2,State Auditor,,REP,Scott Fitzpatrick,426
+Cass,33 RAYMORE WARD 2,State Auditor,,DEM,Quentin Wilson,355
+Cass,33 RAYMORE WARD 2,State Auditor,,LIB,Dustin Coffell,25
+Cass,34 RAYMORE WARD 3/4,State Auditor,,REP,Scott Fitzpatrick,1054
+Cass,34 RAYMORE WARD 3/4,State Auditor,,DEM,Quentin Wilson,800
+Cass,34 RAYMORE WARD 3/4,State Auditor,,LIB,Dustin Coffell,46
+Cass,35 RAYMORE WARD 4,State Auditor,,REP,Scott Fitzpatrick,571
+Cass,35 RAYMORE WARD 4,State Auditor,,DEM,Quentin Wilson,429
+Cass,35 RAYMORE WARD 4,State Auditor,,LIB,Dustin Coffell,38
+Cass,36 MT. PLEASANT RURAL,State Auditor,,REP,Scott Fitzpatrick,529
+Cass,36 MT. PLEASANT RURAL,State Auditor,,DEM,Quentin Wilson,180
+Cass,36 MT. PLEASANT RURAL,State Auditor,,LIB,Dustin Coffell,12
+Cass,37 PLEASANT PRAIRIE,State Auditor,,REP,Scott Fitzpatrick,242
+Cass,37 PLEASANT PRAIRIE,State Auditor,,DEM,Quentin Wilson,109
+Cass,37 PLEASANT PRAIRIE,State Auditor,,LIB,Dustin Coffell,9
+Cass,38 BELTON W1,State Auditor,,REP,Scott Fitzpatrick,533
+Cass,38 BELTON W1,State Auditor,,DEM,Quentin Wilson,395
+Cass,38 BELTON W1,State Auditor,,LIB,Dustin Coffell,28
+Cass,39 BELTON W1,State Auditor,,REP,Scott Fitzpatrick,383
+Cass,39 BELTON W1,State Auditor,,DEM,Quentin Wilson,450
+Cass,39 BELTON W1,State Auditor,,LIB,Dustin Coffell,31
+Cass,40 BELTON W2,State Auditor,,REP,Scott Fitzpatrick,400
+Cass,40 BELTON W2,State Auditor,,DEM,Quentin Wilson,367
+Cass,40 BELTON W2,State Auditor,,LIB,Dustin Coffell,28
+Cass,41 BELTON W2,State Auditor,,REP,Scott Fitzpatrick,305
+Cass,41 BELTON W2,State Auditor,,DEM,Quentin Wilson,315
+Cass,41 BELTON W2,State Auditor,,LIB,Dustin Coffell,26
+Cass,42 BELTON W3,State Auditor,,REP,Scott Fitzpatrick,445
+Cass,42 BELTON W3,State Auditor,,DEM,Quentin Wilson,480
+Cass,42 BELTON W3,State Auditor,,LIB,Dustin Coffell,42
+Cass,43 BELTON W3,State Auditor,,REP,Scott Fitzpatrick,218
+Cass,43 BELTON W3,State Auditor,,DEM,Quentin Wilson,187
+Cass,43 BELTON W3,State Auditor,,LIB,Dustin Coffell,18
+Cass,44 BELTON W4,State Auditor,,REP,Scott Fitzpatrick,421
+Cass,44 BELTON W4,State Auditor,,DEM,Quentin Wilson,557
+Cass,44 BELTON W4,State Auditor,,LIB,Dustin Coffell,39
+Cass,45 BELTON W4,State Auditor,,REP,Scott Fitzpatrick,204
+Cass,45 BELTON W4,State Auditor,,DEM,Quentin Wilson,263
+Cass,45 BELTON W4,State Auditor,,LIB,Dustin Coffell,25
+Cass,46 EAST CREEK,State Auditor,,REP,Scott Fitzpatrick,358
+Cass,46 EAST CREEK,State Auditor,,DEM,Quentin Wilson,190
+Cass,46 EAST CREEK,State Auditor,,LIB,Dustin Coffell,20
+Cass,47 RAYMORE W1,State Auditor,,REP,Scott Fitzpatrick,810
+Cass,47 RAYMORE W1,State Auditor,,DEM,Quentin Wilson,851
+Cass,47 RAYMORE W1,State Auditor,,LIB,Dustin Coffell,74
+Cass,Absentee,State Auditor,,REP,Scott Fitzpatrick,3863
+Cass,Absentee,State Auditor,,DEM,Quentin Wilson,4794
+Cass,Absentee,State Auditor,,LIB,Dustin Coffell,166
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",U.S. House,4,REP,Mark Alford,780
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",U.S. House,4,DEM,Jordan Herrera,277
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",U.S. House,4,LIB,Thomas Holbrook,31
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,U.S. House,4,REP,Mark Alford,603
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,U.S. House,4,DEM,Jordan Herrera,231
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,U.S. House,4,LIB,Thomas Holbrook,23
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,7 DREXEL,U.S. House,4,REP,Mark Alford,262
+Cass,7 DREXEL,U.S. House,4,DEM,Jordan Herrera,95
+Cass,7 DREXEL,U.S. House,4,LIB,Thomas Holbrook,11
+Cass,7 DREXEL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,8 W DOLAN / 9 DOLAN,U.S. House,4,REP,Mark Alford,584
+Cass,8 W DOLAN / 9 DOLAN,U.S. House,4,DEM,Jordan Herrera,234
+Cass,8 W DOLAN / 9 DOLAN,U.S. House,4,LIB,Thomas Holbrook,18
+Cass,8 W DOLAN / 9 DOLAN,U.S. House,4,WI,Kathleenmae Rogers,1
+Cass,10 GRAND RIVER RURAL,U.S. House,4,REP,Mark Alford,637
+Cass,10 GRAND RIVER RURAL,U.S. House,4,DEM,Jordan Herrera,244
+Cass,10 GRAND RIVER RURAL,U.S. House,4,LIB,Thomas Holbrook,28
+Cass,10 GRAND RIVER RURAL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,11 HARRISONVILLE W1,U.S. House,4,REP,Mark Alford,449
+Cass,11 HARRISONVILLE W1,U.S. House,4,DEM,Jordan Herrera,204
+Cass,11 HARRISONVILLE W1,U.S. House,4,LIB,Thomas Holbrook,20
+Cass,11 HARRISONVILLE W1,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,12 HARRISONVILLE W2,U.S. House,4,REP,Mark Alford,351
+Cass,12 HARRISONVILLE W2,U.S. House,4,DEM,Jordan Herrera,155
+Cass,12 HARRISONVILLE W2,U.S. House,4,LIB,Thomas Holbrook,21
+Cass,12 HARRISONVILLE W2,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,13 HARRISONVILLE W3,U.S. House,4,REP,Mark Alford,303
+Cass,13 HARRISONVILLE W3,U.S. House,4,DEM,Jordan Herrera,192
+Cass,13 HARRISONVILLE W3,U.S. House,4,LIB,Thomas Holbrook,19
+Cass,13 HARRISONVILLE W3,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,14 HARRISONVILLE W4,U.S. House,4,REP,Mark Alford,404
+Cass,14 HARRISONVILLE W4,U.S. House,4,DEM,Jordan Herrera,279
+Cass,14 HARRISONVILLE W4,U.S. House,4,LIB,Thomas Holbrook,18
+Cass,14 HARRISONVILLE W4,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,16 E LYNNE / 18 GUNN CITY,U.S. House,4,REP,Mark Alford,442
+Cass,16 E LYNNE / 18 GUNN CITY,U.S. House,4,DEM,Jordan Herrera,154
+Cass,16 E LYNNE / 18 GUNN CITY,U.S. House,4,LIB,Thomas Holbrook,14
+Cass,16 E LYNNE / 18 GUNN CITY,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,19 POLK,U.S. House,4,REP,Mark Alford,508
+Cass,19 POLK,U.S. House,4,DEM,Jordan Herrera,232
+Cass,19 POLK,U.S. House,4,LIB,Thomas Holbrook,36
+Cass,19 POLK,U.S. House,4,WI,Kathleenmae Rogers,1
+Cass,20 PLEASANT HILL,U.S. House,4,REP,Mark Alford,600
+Cass,20 PLEASANT HILL,U.S. House,4,DEM,Jordan Herrera,300
+Cass,20 PLEASANT HILL,U.S. House,4,LIB,Thomas Holbrook,24
+Cass,20 PLEASANT HILL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,21 PLEASANT HILL,U.S. House,4,REP,Mark Alford,613
+Cass,21 PLEASANT HILL,U.S. House,4,DEM,Jordan Herrera,271
+Cass,21 PLEASANT HILL,U.S. House,4,LIB,Thomas Holbrook,33
+Cass,21 PLEASANT HILL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,22 PLEASANT HILL,U.S. House,4,REP,Mark Alford,391
+Cass,22 PLEASANT HILL,U.S. House,4,DEM,Jordan Herrera,241
+Cass,22 PLEASANT HILL,U.S. House,4,LIB,Thomas Holbrook,28
+Cass,22 PLEASANT HILL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,23 PLEASANT HILL RURAL,U.S. House,4,REP,Mark Alford,285
+Cass,23 PLEASANT HILL RURAL,U.S. House,4,DEM,Jordan Herrera,117
+Cass,23 PLEASANT HILL RURAL,U.S. House,4,LIB,Thomas Holbrook,10
+Cass,23 PLEASANT HILL RURAL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,24 PECULIAR RURAL,U.S. House,4,REP,Mark Alford,408
+Cass,24 PECULIAR RURAL,U.S. House,4,DEM,Jordan Herrera,171
+Cass,24 PECULIAR RURAL,U.S. House,4,LIB,Thomas Holbrook,21
+Cass,24 PECULIAR RURAL,U.S. House,4,WI,Kathleenmae Rogers,1
+Cass,25 W PECULIAR RURAL,U.S. House,4,REP,Mark Alford,686
+Cass,25 W PECULIAR RURAL,U.S. House,4,DEM,Jordan Herrera,262
+Cass,25 W PECULIAR RURAL,U.S. House,4,LIB,Thomas Holbrook,30
+Cass,25 W PECULIAR RURAL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,26 W PECULIAR CITY,U.S. House,4,REP,Mark Alford,1018
+Cass,26 W PECULIAR CITY,U.S. House,4,DEM,Jordan Herrera,659
+Cass,26 W PECULIAR CITY,U.S. House,4,LIB,Thomas Holbrook,63
+Cass,26 W PECULIAR CITY,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,27 UNION,U.S. House,4,REP,Mark Alford,467
+Cass,27 UNION,U.S. House,4,DEM,Jordan Herrera,191
+Cass,27 UNION,U.S. House,4,LIB,Thomas Holbrook,18
+Cass,27 UNION,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,28 BIG CREEK RURAL,U.S. House,4,REP,Mark Alford,516
+Cass,28 BIG CREEK RURAL,U.S. House,4,DEM,Jordan Herrera,218
+Cass,28 BIG CREEK RURAL,U.S. House,4,LIB,Thomas Holbrook,18
+Cass,28 BIG CREEK RURAL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,29 WINNEBAGO,U.S. House,4,REP,Mark Alford,1123
+Cass,29 WINNEBAGO,U.S. House,4,DEM,Jordan Herrera,567
+Cass,29 WINNEBAGO,U.S. House,4,LIB,Thomas Holbrook,27
+Cass,29 WINNEBAGO,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,30 RAYMORE RURAL,U.S. House,4,REP,Mark Alford,332
+Cass,30 RAYMORE RURAL,U.S. House,4,DEM,Jordan Herrera,178
+Cass,30 RAYMORE RURAL,U.S. House,4,LIB,Thomas Holbrook,23
+Cass,30 RAYMORE RURAL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,31 RAYMORE WARD 3,U.S. House,4,REP,Mark Alford,447
+Cass,31 RAYMORE WARD 3,U.S. House,4,DEM,Jordan Herrera,304
+Cass,31 RAYMORE WARD 3,U.S. House,4,LIB,Thomas Holbrook,16
+Cass,31 RAYMORE WARD 3,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,32 RAYMORE WARD 2,U.S. House,4,REP,Mark Alford,403
+Cass,32 RAYMORE WARD 2,U.S. House,4,DEM,Jordan Herrera,343
+Cass,32 RAYMORE WARD 2,U.S. House,4,LIB,Thomas Holbrook,24
+Cass,32 RAYMORE WARD 2,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,33 RAYMORE WARD 2,U.S. House,4,REP,Mark Alford,423
+Cass,33 RAYMORE WARD 2,U.S. House,4,DEM,Jordan Herrera,362
+Cass,33 RAYMORE WARD 2,U.S. House,4,LIB,Thomas Holbrook,25
+Cass,33 RAYMORE WARD 2,U.S. House,4,WI,Kathleenmae Rogers,1
+Cass,34 RAYMORE WARD 3/4,U.S. House,4,REP,Mark Alford,1036
+Cass,34 RAYMORE WARD 3/4,U.S. House,4,DEM,Jordan Herrera,834
+Cass,34 RAYMORE WARD 3/4,U.S. House,4,LIB,Thomas Holbrook,48
+Cass,34 RAYMORE WARD 3/4,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,35 RAYMORE WARD 4,U.S. House,4,REP,Mark Alford,572
+Cass,35 RAYMORE WARD 4,U.S. House,4,DEM,Jordan Herrera,455
+Cass,35 RAYMORE WARD 4,U.S. House,4,LIB,Thomas Holbrook,25
+Cass,35 RAYMORE WARD 4,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,36 MT. PLEASANT RURAL,U.S. House,4,REP,Mark Alford,526
+Cass,36 MT. PLEASANT RURAL,U.S. House,4,DEM,Jordan Herrera,190
+Cass,36 MT. PLEASANT RURAL,U.S. House,4,LIB,Thomas Holbrook,12
+Cass,36 MT. PLEASANT RURAL,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,37 PLEASANT PRAIRIE,U.S. House,4,REP,Mark Alford,241
+Cass,37 PLEASANT PRAIRIE,U.S. House,4,DEM,Jordan Herrera,117
+Cass,37 PLEASANT PRAIRIE,U.S. House,4,LIB,Thomas Holbrook,9
+Cass,37 PLEASANT PRAIRIE,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,38 BELTON W1,U.S. House,4,REP,Mark Alford,517
+Cass,38 BELTON W1,U.S. House,4,DEM,Jordan Herrera,423
+Cass,38 BELTON W1,U.S. House,4,LIB,Thomas Holbrook,24
+Cass,38 BELTON W1,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,39 BELTON W1,U.S. House,4,REP,Mark Alford,387
+Cass,39 BELTON W1,U.S. House,4,DEM,Jordan Herrera,461
+Cass,39 BELTON W1,U.S. House,4,LIB,Thomas Holbrook,25
+Cass,39 BELTON W1,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,40 BELTON W2,U.S. House,4,REP,Mark Alford,390
+Cass,40 BELTON W2,U.S. House,4,DEM,Jordan Herrera,389
+Cass,40 BELTON W2,U.S. House,4,LIB,Thomas Holbrook,21
+Cass,40 BELTON W2,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,41 BELTON W2,U.S. House,4,REP,Mark Alford,287
+Cass,41 BELTON W2,U.S. House,4,DEM,Jordan Herrera,337
+Cass,41 BELTON W2,U.S. House,4,LIB,Thomas Holbrook,26
+Cass,41 BELTON W2,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,42 BELTON W3,U.S. House,4,REP,Mark Alford,435
+Cass,42 BELTON W3,U.S. House,4,DEM,Jordan Herrera,519
+Cass,42 BELTON W3,U.S. House,4,LIB,Thomas Holbrook,23
+Cass,42 BELTON W3,U.S. House,4,WI,Kathleenmae Rogers,1
+Cass,43 BELTON W3,U.S. House,4,REP,Mark Alford,217
+Cass,43 BELTON W3,U.S. House,4,DEM,Jordan Herrera,197
+Cass,43 BELTON W3,U.S. House,4,LIB,Thomas Holbrook,17
+Cass,43 BELTON W3,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,44 BELTON W4,U.S. House,4,REP,Mark Alford,413
+Cass,44 BELTON W4,U.S. House,4,DEM,Jordan Herrera,577
+Cass,44 BELTON W4,U.S. House,4,LIB,Thomas Holbrook,29
+Cass,44 BELTON W4,U.S. House,4,WI,Kathleenmae Rogers,2
+Cass,45 BELTON W4,U.S. House,4,REP,Mark Alford,207
+Cass,45 BELTON W4,U.S. House,4,DEM,Jordan Herrera,275
+Cass,45 BELTON W4,U.S. House,4,LIB,Thomas Holbrook,11
+Cass,45 BELTON W4,U.S. House,4,WI,Kathleenmae Rogers,1
+Cass,46 EAST CREEK,U.S. House,4,REP,Mark Alford,352
+Cass,46 EAST CREEK,U.S. House,4,DEM,Jordan Herrera,201
+Cass,46 EAST CREEK,U.S. House,4,LIB,Thomas Holbrook,18
+Cass,46 EAST CREEK,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,47 RAYMORE W1,U.S. House,4,REP,Mark Alford,812
+Cass,47 RAYMORE W1,U.S. House,4,DEM,Jordan Herrera,901
+Cass,47 RAYMORE W1,U.S. House,4,LIB,Thomas Holbrook,47
+Cass,47 RAYMORE W1,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,Absentee,U.S. House,4,REP,Mark Alford,3809
+Cass,Absentee,U.S. House,4,DEM,Jordan Herrera,4942
+Cass,Absentee,U.S. House,4,LIB,Thomas Holbrook,122
+Cass,Absentee,U.S. House,4,WI,Kathleenmae Rogers,0
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State House,55,REP,William (Bill) Irwin,0
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State House,55,DEM,Jon Pennell,0
+Cass,10 GRAND RIVER RURAL,State House,55,REP,William (Bill) Irwin,71
+Cass,10 GRAND RIVER RURAL,State House,55,DEM,Jon Pennell,28
+Cass,11 HARRISONVILLE W1,State House,55,REP,William (Bill) Irwin,457
+Cass,11 HARRISONVILLE W1,State House,55,DEM,Jon Pennell,210
+Cass,12 HARRISONVILLE W2,State House,55,REP,William (Bill) Irwin,365
+Cass,12 HARRISONVILLE W2,State House,55,DEM,Jon Pennell,160
+Cass,13 HARRISONVILLE W3,State House,55,REP,William (Bill) Irwin,314
+Cass,13 HARRISONVILLE W3,State House,55,DEM,Jon Pennell,196
+Cass,14 HARRISONVILLE W4,State House,55,REP,William (Bill) Irwin,410
+Cass,14 HARRISONVILLE W4,State House,55,DEM,Jon Pennell,280
+Cass,16 E LYNNE / 18 GUNN CITY,State House,55,REP,William (Bill) Irwin,394
+Cass,16 E LYNNE / 18 GUNN CITY,State House,55,DEM,Jon Pennell,134
+Cass,19 POLK,State House,55,REP,William (Bill) Irwin,511
+Cass,19 POLK,State House,55,DEM,Jon Pennell,251
+Cass,20 PLEASANT HILL,State House,55,REP,William (Bill) Irwin,605
+Cass,20 PLEASANT HILL,State House,55,DEM,Jon Pennell,310
+Cass,21 PLEASANT HILL,State House,55,REP,William (Bill) Irwin,617
+Cass,21 PLEASANT HILL,State House,55,DEM,Jon Pennell,287
+Cass,22 PLEASANT HILL,State House,55,REP,William (Bill) Irwin,402
+Cass,22 PLEASANT HILL,State House,55,DEM,Jon Pennell,253
+Cass,23 PLEASANT HILL RURAL,State House,55,REP,William (Bill) Irwin,294
+Cass,23 PLEASANT HILL RURAL,State House,55,DEM,Jon Pennell,112
+Cass,24 PECULIAR RURAL,State House,55,REP,William (Bill) Irwin,413
+Cass,24 PECULIAR RURAL,State House,55,DEM,Jon Pennell,173
+Cass,25 W PECULIAR RURAL,State House,55,REP,William (Bill) Irwin,221
+Cass,25 W PECULIAR RURAL,State House,55,DEM,Jon Pennell,95
+Cass,28 BIG CREEK RURAL,State House,55,REP,William (Bill) Irwin,524
+Cass,28 BIG CREEK RURAL,State House,55,DEM,Jon Pennell,222
+Cass,29 WINNEBAGO,State House,55,REP,William (Bill) Irwin,1128
+Cass,29 WINNEBAGO,State House,55,DEM,Jon Pennell,568
+Cass,30 RAYMORE RURAL,State House,55,REP,William (Bill) Irwin,339
+Cass,30 RAYMORE RURAL,State House,55,DEM,Jon Pennell,185
+Cass,34 RAYMORE WARD 3/4,State House,55,REP,William (Bill) Irwin,194
+Cass,34 RAYMORE WARD 3/4,State House,55,DEM,Jon Pennell,125
+Cass,35 RAYMORE WARD 4,State House,55,REP,William (Bill) Irwin,574
+Cass,35 RAYMORE WARD 4,State House,55,DEM,Jon Pennell,458
+Cass,47 RAYMORE W1,State House,55,REP,William (Bill) Irwin,0
+Cass,47 RAYMORE W1,State House,55,DEM,Jon Pennell,0
+Cass,Absentee,State House,55,REP,William (Bill) Irwin,1639
+Cass,Absentee,State House,55,DEM,Jon Pennell,1843
+Cass,31 RAYMORE WARD 3,State House,56,REP,Steve Baker,454
+Cass,31 RAYMORE WARD 3,State House,56,DEM,Staci Czar,303
+Cass,32 RAYMORE WARD 2,State House,56,REP,Steve Baker,247
+Cass,32 RAYMORE WARD 2,State House,56,DEM,Staci Czar,158
+Cass,33 RAYMORE WARD 2,State House,56,REP,Steve Baker,295
+Cass,33 RAYMORE WARD 2,State House,56,DEM,Staci Czar,240
+Cass,34 RAYMORE WARD 3/4,State House,56,REP,Steve Baker,880
+Cass,34 RAYMORE WARD 3/4,State House,56,DEM,Staci Czar,708
+Cass,36 MT. PLEASANT RURAL,State House,56,REP,Steve Baker,3
+Cass,36 MT. PLEASANT RURAL,State House,56,DEM,Staci Czar,2
+Cass,38 BELTON W1,State House,56,REP,Steve Baker,523
+Cass,38 BELTON W1,State House,56,DEM,Staci Czar,438
+Cass,39 BELTON W1,State House,56,REP,Steve Baker,405
+Cass,39 BELTON W1,State House,56,DEM,Staci Czar,465
+Cass,40 BELTON W2,State House,56,REP,Steve Baker,406
+Cass,40 BELTON W2,State House,56,DEM,Staci Czar,391
+Cass,41 BELTON W2,State House,56,REP,Steve Baker,307
+Cass,41 BELTON W2,State House,56,DEM,Staci Czar,342
+Cass,42 BELTON W3,State House,56,REP,Steve Baker,441
+Cass,42 BELTON W3,State House,56,DEM,Staci Czar,529
+Cass,43 BELTON W3,State House,56,REP,Steve Baker,214
+Cass,43 BELTON W3,State House,56,DEM,Staci Czar,209
+Cass,44 BELTON W4,State House,56,REP,Steve Baker,440
+Cass,44 BELTON W4,State House,56,DEM,Staci Czar,584
+Cass,45 BELTON W4,State House,56,REP,Steve Baker,210
+Cass,45 BELTON W4,State House,56,DEM,Staci Czar,283
+Cass,46 EAST CREEK,State House,56,REP,Steve Baker,0
+Cass,46 EAST CREEK,State House,56,DEM,Staci Czar,1
+Cass,47 RAYMORE W1,State House,56,REP,Steve Baker,448
+Cass,47 RAYMORE W1,State House,56,DEM,Staci Czar,557
+Cass,Absentee,State House,56,REP,Steve Baker,978
+Cass,Absentee,State House,56,DEM,Staci Czar,1755
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State House,62,REP,Sherri Gallick,806
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",State House,62,DEM,Liz Davenport,269
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,State House,62,REP,Sherri Gallick,630
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,State House,62,DEM,Liz Davenport,227
+Cass,7 DREXEL,State House,62,REP,Sherri Gallick,258
+Cass,7 DREXEL,State House,62,DEM,Liz Davenport,101
+Cass,8 W DOLAN / 9 DOLAN,State House,62,REP,Sherri Gallick,585
+Cass,8 W DOLAN / 9 DOLAN,State House,62,DEM,Liz Davenport,237
+Cass,10 GRAND RIVER RURAL,State House,62,REP,Sherri Gallick,601
+Cass,10 GRAND RIVER RURAL,State House,62,DEM,Liz Davenport,205
+Cass,16 E LYNNE / 18 GUNN CITY,State House,62,REP,Sherri Gallick,58
+Cass,16 E LYNNE / 18 GUNN CITY,State House,62,DEM,Liz Davenport,17
+Cass,24 PECULIAR RURAL,State House,62,REP,Sherri Gallick,5
+Cass,24 PECULIAR RURAL,State House,62,DEM,Liz Davenport,2
+Cass,25 W PECULIAR RURAL,State House,62,REP,Sherri Gallick,469
+Cass,25 W PECULIAR RURAL,State House,62,DEM,Liz Davenport,179
+Cass,26 W PECULIAR CITY,State House,62,REP,Sherri Gallick,1064
+Cass,26 W PECULIAR CITY,State House,62,DEM,Liz Davenport,662
+Cass,27 UNION,State House,62,REP,Sherri Gallick,464
+Cass,27 UNION,State House,62,DEM,Liz Davenport,199
+Cass,32 RAYMORE WARD 2,State House,62,REP,Sherri Gallick,177
+Cass,32 RAYMORE WARD 2,State House,62,DEM,Liz Davenport,187
+Cass,33 RAYMORE WARD 2,State House,62,REP,Sherri Gallick,135
+Cass,33 RAYMORE WARD 2,State House,62,DEM,Liz Davenport,132
+Cass,36 MT. PLEASANT RURAL,State House,62,REP,Sherri Gallick,550
+Cass,36 MT. PLEASANT RURAL,State House,62,DEM,Liz Davenport,166
+Cass,37 PLEASANT PRAIRIE,State House,62,REP,Sherri Gallick,241
+Cass,37 PLEASANT PRAIRIE,State House,62,DEM,Liz Davenport,124
+Cass,46 EAST CREEK,State House,62,REP,Sherri Gallick,361
+Cass,46 EAST CREEK,State House,62,DEM,Liz Davenport,204
+Cass,47 RAYMORE W1,State House,62,REP,Sherri Gallick,379
+Cass,47 RAYMORE W1,State House,62,DEM,Liz Davenport,367
+Cass,Absentee,State House,62,REP,Sherri Gallick,1300
+Cass,Absentee,State House,62,DEM,Liz Davenport,1312
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Associate Circuit Judge Division 3,,,James G. Eftink,892
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Associate Circuit Judge Division 3,,,James G. Eftink,701
+Cass,7 DREXEL,Associate Circuit Judge Division 3,,,James G. Eftink,289
+Cass,8 W DOLAN / 9 DOLAN,Associate Circuit Judge Division 3,,,James G. Eftink,634
+Cass,10 GRAND RIVER RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,732
+Cass,11 HARRISONVILLE W1,Associate Circuit Judge Division 3,,,James G. Eftink,536
+Cass,12 HARRISONVILLE W2,Associate Circuit Judge Division 3,,,James G. Eftink,435
+Cass,13 HARRISONVILLE W3,Associate Circuit Judge Division 3,,,James G. Eftink,410
+Cass,14 HARRISONVILLE W4,Associate Circuit Judge Division 3,,,James G. Eftink,522
+Cass,16 E LYNNE / 18 GUNN CITY,Associate Circuit Judge Division 3,,,James G. Eftink,505
+Cass,19 POLK,Associate Circuit Judge Division 3,,,James G. Eftink,607
+Cass,20 PLEASANT HILL,Associate Circuit Judge Division 3,,,James G. Eftink,696
+Cass,21 PLEASANT HILL,Associate Circuit Judge Division 3,,,James G. Eftink,728
+Cass,22 PLEASANT HILL,Associate Circuit Judge Division 3,,,James G. Eftink,512
+Cass,23 PLEASANT HILL RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,322
+Cass,24 PECULIAR RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,479
+Cass,25 W PECULIAR RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,783
+Cass,26 W PECULIAR CITY,Associate Circuit Judge Division 3,,,James G. Eftink,1336
+Cass,27 UNION,Associate Circuit Judge Division 3,,,James G. Eftink,514
+Cass,28 BIG CREEK RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,589
+Cass,29 WINNEBAGO,Associate Circuit Judge Division 3,,,James G. Eftink,1334
+Cass,30 RAYMORE RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,414
+Cass,31 RAYMORE WARD 3,Associate Circuit Judge Division 3,,,James G. Eftink,570
+Cass,32 RAYMORE WARD 2,Associate Circuit Judge Division 3,,,James G. Eftink,583
+Cass,33 RAYMORE WARD 2,Associate Circuit Judge Division 3,,,James G. Eftink,586
+Cass,34 RAYMORE WARD 3/4,Associate Circuit Judge Division 3,,,James G. Eftink,1372
+Cass,35 RAYMORE WARD 4,Associate Circuit Judge Division 3,,,James G. Eftink,755
+Cass,36 MT. PLEASANT RURAL,Associate Circuit Judge Division 3,,,James G. Eftink,572
+Cass,37 PLEASANT PRAIRIE,Associate Circuit Judge Division 3,,,James G. Eftink,278
+Cass,38 BELTON W1,Associate Circuit Judge Division 3,,,James G. Eftink,692
+Cass,39 BELTON W1,Associate Circuit Judge Division 3,,,James G. Eftink,592
+Cass,40 BELTON W2,Associate Circuit Judge Division 3,,,James G. Eftink,557
+Cass,41 BELTON W2,Associate Circuit Judge Division 3,,,James G. Eftink,453
+Cass,42 BELTON W3,Associate Circuit Judge Division 3,,,James G. Eftink,695
+Cass,43 BELTON W3,Associate Circuit Judge Division 3,,,James G. Eftink,310
+Cass,44 BELTON W4,Associate Circuit Judge Division 3,,,James G. Eftink,675
+Cass,45 BELTON W4,Associate Circuit Judge Division 3,,,James G. Eftink,309
+Cass,46 EAST CREEK,Associate Circuit Judge Division 3,,,James G. Eftink,426
+Cass,47 RAYMORE W1,Associate Circuit Judge Division 3,,,James G. Eftink,1200
+Cass,Absentee,Associate Circuit Judge Division 3,,,James G. Eftink,5671
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Associate Circuit Judge Division 4,,,Derek Spencer,877
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Associate Circuit Judge Division 4,,,Derek Spencer,706
+Cass,7 DREXEL,Associate Circuit Judge Division 4,,,Derek Spencer,288
+Cass,8 W DOLAN / 9 DOLAN,Associate Circuit Judge Division 4,,,Derek Spencer,633
+Cass,10 GRAND RIVER RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,734
+Cass,11 HARRISONVILLE W1,Associate Circuit Judge Division 4,,,Derek Spencer,532
+Cass,12 HARRISONVILLE W2,Associate Circuit Judge Division 4,,,Derek Spencer,436
+Cass,13 HARRISONVILLE W3,Associate Circuit Judge Division 4,,,Derek Spencer,404
+Cass,14 HARRISONVILLE W4,Associate Circuit Judge Division 4,,,Derek Spencer,519
+Cass,16 E LYNNE / 18 GUNN CITY,Associate Circuit Judge Division 4,,,Derek Spencer,498
+Cass,19 POLK,Associate Circuit Judge Division 4,,,Derek Spencer,599
+Cass,20 PLEASANT HILL,Associate Circuit Judge Division 4,,,Derek Spencer,702
+Cass,21 PLEASANT HILL,Associate Circuit Judge Division 4,,,Derek Spencer,723
+Cass,22 PLEASANT HILL,Associate Circuit Judge Division 4,,,Derek Spencer,506
+Cass,23 PLEASANT HILL RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,326
+Cass,24 PECULIAR RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,472
+Cass,25 W PECULIAR RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,782
+Cass,26 W PECULIAR CITY,Associate Circuit Judge Division 4,,,Derek Spencer,1329
+Cass,27 UNION,Associate Circuit Judge Division 4,,,Derek Spencer,513
+Cass,28 BIG CREEK RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,587
+Cass,29 WINNEBAGO,Associate Circuit Judge Division 4,,,Derek Spencer,1331
+Cass,30 RAYMORE RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,409
+Cass,31 RAYMORE WARD 3,Associate Circuit Judge Division 4,,,Derek Spencer,566
+Cass,32 RAYMORE WARD 2,Associate Circuit Judge Division 4,,,Derek Spencer,572
+Cass,33 RAYMORE WARD 2,Associate Circuit Judge Division 4,,,Derek Spencer,577
+Cass,34 RAYMORE WARD 3/4,Associate Circuit Judge Division 4,,,Derek Spencer,1352
+Cass,35 RAYMORE WARD 4,Associate Circuit Judge Division 4,,,Derek Spencer,746
+Cass,36 MT. PLEASANT RURAL,Associate Circuit Judge Division 4,,,Derek Spencer,571
+Cass,37 PLEASANT PRAIRIE,Associate Circuit Judge Division 4,,,Derek Spencer,272
+Cass,38 BELTON W1,Associate Circuit Judge Division 4,,,Derek Spencer,688
+Cass,39 BELTON W1,Associate Circuit Judge Division 4,,,Derek Spencer,599
+Cass,40 BELTON W2,Associate Circuit Judge Division 4,,,Derek Spencer,559
+Cass,41 BELTON W2,Associate Circuit Judge Division 4,,,Derek Spencer,448
+Cass,42 BELTON W3,Associate Circuit Judge Division 4,,,Derek Spencer,701
+Cass,43 BELTON W3,Associate Circuit Judge Division 4,,,Derek Spencer,313
+Cass,44 BELTON W4,Associate Circuit Judge Division 4,,,Derek Spencer,677
+Cass,45 BELTON W4,Associate Circuit Judge Division 4,,,Derek Spencer,307
+Cass,46 EAST CREEK,Associate Circuit Judge Division 4,,,Derek Spencer,430
+Cass,47 RAYMORE W1,Associate Circuit Judge Division 4,,,Derek Spencer,1213
+Cass,Absentee,Associate Circuit Judge Division 4,,,Derek Spencer,5581
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Associate Circuit Judge Division 5,,,Tiffany Tschudi,909
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Associate Circuit Judge Division 5,,,Tiffany Tschudi,713
+Cass,7 DREXEL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,292
+Cass,8 W DOLAN / 9 DOLAN,Associate Circuit Judge Division 5,,,Tiffany Tschudi,640
+Cass,10 GRAND RIVER RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,745
+Cass,11 HARRISONVILLE W1,Associate Circuit Judge Division 5,,,Tiffany Tschudi,540
+Cass,12 HARRISONVILLE W2,Associate Circuit Judge Division 5,,,Tiffany Tschudi,432
+Cass,13 HARRISONVILLE W3,Associate Circuit Judge Division 5,,,Tiffany Tschudi,410
+Cass,14 HARRISONVILLE W4,Associate Circuit Judge Division 5,,,Tiffany Tschudi,525
+Cass,16 E LYNNE / 18 GUNN CITY,Associate Circuit Judge Division 5,,,Tiffany Tschudi,507
+Cass,19 POLK,Associate Circuit Judge Division 5,,,Tiffany Tschudi,609
+Cass,20 PLEASANT HILL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,704
+Cass,21 PLEASANT HILL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,737
+Cass,22 PLEASANT HILL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,515
+Cass,23 PLEASANT HILL RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,327
+Cass,24 PECULIAR RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,478
+Cass,25 W PECULIAR RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,785
+Cass,26 W PECULIAR CITY,Associate Circuit Judge Division 5,,,Tiffany Tschudi,1339
+Cass,27 UNION,Associate Circuit Judge Division 5,,,Tiffany Tschudi,507
+Cass,28 BIG CREEK RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,592
+Cass,29 WINNEBAGO,Associate Circuit Judge Division 5,,,Tiffany Tschudi,1332
+Cass,30 RAYMORE RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,411
+Cass,31 RAYMORE WARD 3,Associate Circuit Judge Division 5,,,Tiffany Tschudi,569
+Cass,32 RAYMORE WARD 2,Associate Circuit Judge Division 5,,,Tiffany Tschudi,578
+Cass,33 RAYMORE WARD 2,Associate Circuit Judge Division 5,,,Tiffany Tschudi,573
+Cass,34 RAYMORE WARD 3/4,Associate Circuit Judge Division 5,,,Tiffany Tschudi,1366
+Cass,35 RAYMORE WARD 4,Associate Circuit Judge Division 5,,,Tiffany Tschudi,758
+Cass,36 MT. PLEASANT RURAL,Associate Circuit Judge Division 5,,,Tiffany Tschudi,568
+Cass,37 PLEASANT PRAIRIE,Associate Circuit Judge Division 5,,,Tiffany Tschudi,277
+Cass,38 BELTON W1,Associate Circuit Judge Division 5,,,Tiffany Tschudi,691
+Cass,39 BELTON W1,Associate Circuit Judge Division 5,,,Tiffany Tschudi,599
+Cass,40 BELTON W2,Associate Circuit Judge Division 5,,,Tiffany Tschudi,562
+Cass,41 BELTON W2,Associate Circuit Judge Division 5,,,Tiffany Tschudi,450
+Cass,42 BELTON W3,Associate Circuit Judge Division 5,,,Tiffany Tschudi,703
+Cass,43 BELTON W3,Associate Circuit Judge Division 5,,,Tiffany Tschudi,311
+Cass,44 BELTON W4,Associate Circuit Judge Division 5,,,Tiffany Tschudi,686
+Cass,45 BELTON W4,Associate Circuit Judge Division 5,,,Tiffany Tschudi,304
+Cass,46 EAST CREEK,Associate Circuit Judge Division 5,,,Tiffany Tschudi,434
+Cass,47 RAYMORE W1,Associate Circuit Judge Division 5,,,Tiffany Tschudi,1221
+Cass,Absentee,Associate Circuit Judge Division 5,,,Tiffany Tschudi,5661
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Associate Circuit Judge Division 6,,,Jason M. Howell,875
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Associate Circuit Judge Division 6,,,Jason M. Howell,699
+Cass,7 DREXEL,Associate Circuit Judge Division 6,,,Jason M. Howell,285
+Cass,8 W DOLAN / 9 DOLAN,Associate Circuit Judge Division 6,,,Jason M. Howell,628
+Cass,10 GRAND RIVER RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,727
+Cass,11 HARRISONVILLE W1,Associate Circuit Judge Division 6,,,Jason M. Howell,532
+Cass,12 HARRISONVILLE W2,Associate Circuit Judge Division 6,,,Jason M. Howell,430
+Cass,13 HARRISONVILLE W3,Associate Circuit Judge Division 6,,,Jason M. Howell,401
+Cass,14 HARRISONVILLE W4,Associate Circuit Judge Division 6,,,Jason M. Howell,511
+Cass,16 E LYNNE / 18 GUNN CITY,Associate Circuit Judge Division 6,,,Jason M. Howell,502
+Cass,19 POLK,Associate Circuit Judge Division 6,,,Jason M. Howell,595
+Cass,20 PLEASANT HILL,Associate Circuit Judge Division 6,,,Jason M. Howell,693
+Cass,21 PLEASANT HILL,Associate Circuit Judge Division 6,,,Jason M. Howell,720
+Cass,22 PLEASANT HILL,Associate Circuit Judge Division 6,,,Jason M. Howell,511
+Cass,23 PLEASANT HILL RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,323
+Cass,24 PECULIAR RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,473
+Cass,25 W PECULIAR RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,774
+Cass,26 W PECULIAR CITY,Associate Circuit Judge Division 6,,,Jason M. Howell,1327
+Cass,27 UNION,Associate Circuit Judge Division 6,,,Jason M. Howell,503
+Cass,28 BIG CREEK RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,585
+Cass,29 WINNEBAGO,Associate Circuit Judge Division 6,,,Jason M. Howell,1313
+Cass,30 RAYMORE RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,408
+Cass,31 RAYMORE WARD 3,Associate Circuit Judge Division 6,,,Jason M. Howell,560
+Cass,32 RAYMORE WARD 2,Associate Circuit Judge Division 6,,,Jason M. Howell,570
+Cass,33 RAYMORE WARD 2,Associate Circuit Judge Division 6,,,Jason M. Howell,571
+Cass,34 RAYMORE WARD 3/4,Associate Circuit Judge Division 6,,,Jason M. Howell,1337
+Cass,35 RAYMORE WARD 4,Associate Circuit Judge Division 6,,,Jason M. Howell,740
+Cass,36 MT. PLEASANT RURAL,Associate Circuit Judge Division 6,,,Jason M. Howell,568
+Cass,37 PLEASANT PRAIRIE,Associate Circuit Judge Division 6,,,Jason M. Howell,274
+Cass,38 BELTON W1,Associate Circuit Judge Division 6,,,Jason M. Howell,688
+Cass,39 BELTON W1,Associate Circuit Judge Division 6,,,Jason M. Howell,592
+Cass,40 BELTON W2,Associate Circuit Judge Division 6,,,Jason M. Howell,550
+Cass,41 BELTON W2,Associate Circuit Judge Division 6,,,Jason M. Howell,445
+Cass,42 BELTON W3,Associate Circuit Judge Division 6,,,Jason M. Howell,693
+Cass,43 BELTON W3,Associate Circuit Judge Division 6,,,Jason M. Howell,308
+Cass,44 BELTON W4,Associate Circuit Judge Division 6,,,Jason M. Howell,679
+Cass,45 BELTON W4,Associate Circuit Judge Division 6,,,Jason M. Howell,302
+Cass,46 EAST CREEK,Associate Circuit Judge Division 6,,,Jason M. Howell,424
+Cass,47 RAYMORE W1,Associate Circuit Judge Division 6,,,Jason M. Howell,1202
+Cass,Absentee,Associate Circuit Judge Division 6,,,Jason M. Howell,5544
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Presiding Commissioner,,,Bob Huston,898
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Presiding Commissioner,,,Bob Huston,713
+Cass,7 DREXEL,Presiding Commissioner,,,Bob Huston,287
+Cass,8 W DOLAN / 9 DOLAN,Presiding Commissioner,,,Bob Huston,656
+Cass,10 GRAND RIVER RURAL,Presiding Commissioner,,,Bob Huston,752
+Cass,11 HARRISONVILLE W1,Presiding Commissioner,,,Bob Huston,541
+Cass,12 HARRISONVILLE W2,Presiding Commissioner,,,Bob Huston,440
+Cass,13 HARRISONVILLE W3,Presiding Commissioner,,,Bob Huston,409
+Cass,14 HARRISONVILLE W4,Presiding Commissioner,,,Bob Huston,523
+Cass,16 E LYNNE / 18 GUNN CITY,Presiding Commissioner,,,Bob Huston,509
+Cass,19 POLK,Presiding Commissioner,,,Bob Huston,598
+Cass,20 PLEASANT HILL,Presiding Commissioner,,,Bob Huston,704
+Cass,21 PLEASANT HILL,Presiding Commissioner,,,Bob Huston,731
+Cass,22 PLEASANT HILL,Presiding Commissioner,,,Bob Huston,516
+Cass,23 PLEASANT HILL RURAL,Presiding Commissioner,,,Bob Huston,328
+Cass,24 PECULIAR RURAL,Presiding Commissioner,,,Bob Huston,483
+Cass,25 W PECULIAR RURAL,Presiding Commissioner,,,Bob Huston,781
+Cass,26 W PECULIAR CITY,Presiding Commissioner,,,Bob Huston,1342
+Cass,27 UNION,Presiding Commissioner,,,Bob Huston,509
+Cass,28 BIG CREEK RURAL,Presiding Commissioner,,,Bob Huston,581
+Cass,29 WINNEBAGO,Presiding Commissioner,,,Bob Huston,1327
+Cass,30 RAYMORE RURAL,Presiding Commissioner,,,Bob Huston,415
+Cass,31 RAYMORE WARD 3,Presiding Commissioner,,,Bob Huston,570
+Cass,32 RAYMORE WARD 2,Presiding Commissioner,,,Bob Huston,570
+Cass,33 RAYMORE WARD 2,Presiding Commissioner,,,Bob Huston,575
+Cass,34 RAYMORE WARD 3/4,Presiding Commissioner,,,Bob Huston,1362
+Cass,35 RAYMORE WARD 4,Presiding Commissioner,,,Bob Huston,761
+Cass,36 MT. PLEASANT RURAL,Presiding Commissioner,,,Bob Huston,577
+Cass,37 PLEASANT PRAIRIE,Presiding Commissioner,,,Bob Huston,278
+Cass,38 BELTON W1,Presiding Commissioner,,,Bob Huston,689
+Cass,39 BELTON W1,Presiding Commissioner,,,Bob Huston,588
+Cass,40 BELTON W2,Presiding Commissioner,,,Bob Huston,560
+Cass,41 BELTON W2,Presiding Commissioner,,,Bob Huston,447
+Cass,42 BELTON W3,Presiding Commissioner,,,Bob Huston,695
+Cass,43 BELTON W3,Presiding Commissioner,,,Bob Huston,313
+Cass,44 BELTON W4,Presiding Commissioner,,,Bob Huston,673
+Cass,45 BELTON W4,Presiding Commissioner,,,Bob Huston,306
+Cass,46 EAST CREEK,Presiding Commissioner,,,Bob Huston,425
+Cass,47 RAYMORE W1,Presiding Commissioner,,,Bob Huston,1206
+Cass,Absentee,Presiding Commissioner,,,Bob Huston,5666
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",County Clerk,,,Kathy Lambertz,890
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,County Clerk,,,Kathy Lambertz,699
+Cass,7 DREXEL,County Clerk,,,Kathy Lambertz,293
+Cass,8 W DOLAN / 9 DOLAN,County Clerk,,,Kathy Lambertz,649
+Cass,10 GRAND RIVER RURAL,County Clerk,,,Kathy Lambertz,744
+Cass,11 HARRISONVILLE W1,County Clerk,,,Kathy Lambertz,531
+Cass,12 HARRISONVILLE W2,County Clerk,,,Kathy Lambertz,432
+Cass,13 HARRISONVILLE W3,County Clerk,,,Kathy Lambertz,415
+Cass,14 HARRISONVILLE W4,County Clerk,,,Kathy Lambertz,521
+Cass,16 E LYNNE / 18 GUNN CITY,County Clerk,,,Kathy Lambertz,513
+Cass,19 POLK,County Clerk,,,Kathy Lambertz,604
+Cass,20 PLEASANT HILL,County Clerk,,,Kathy Lambertz,699
+Cass,21 PLEASANT HILL,County Clerk,,,Kathy Lambertz,733
+Cass,22 PLEASANT HILL,County Clerk,,,Kathy Lambertz,517
+Cass,23 PLEASANT HILL RURAL,County Clerk,,,Kathy Lambertz,325
+Cass,24 PECULIAR RURAL,County Clerk,,,Kathy Lambertz,478
+Cass,25 W PECULIAR RURAL,County Clerk,,,Kathy Lambertz,784
+Cass,26 W PECULIAR CITY,County Clerk,,,Kathy Lambertz,1325
+Cass,27 UNION,County Clerk,,,Kathy Lambertz,511
+Cass,28 BIG CREEK RURAL,County Clerk,,,Kathy Lambertz,586
+Cass,29 WINNEBAGO,County Clerk,,,Kathy Lambertz,1329
+Cass,30 RAYMORE RURAL,County Clerk,,,Kathy Lambertz,410
+Cass,31 RAYMORE WARD 3,County Clerk,,,Kathy Lambertz,566
+Cass,32 RAYMORE WARD 2,County Clerk,,,Kathy Lambertz,568
+Cass,33 RAYMORE WARD 2,County Clerk,,,Kathy Lambertz,574
+Cass,34 RAYMORE WARD 3/4,County Clerk,,,Kathy Lambertz,1352
+Cass,35 RAYMORE WARD 4,County Clerk,,,Kathy Lambertz,755
+Cass,36 MT. PLEASANT RURAL,County Clerk,,,Kathy Lambertz,579
+Cass,37 PLEASANT PRAIRIE,County Clerk,,,Kathy Lambertz,280
+Cass,38 BELTON W1,County Clerk,,,Kathy Lambertz,691
+Cass,39 BELTON W1,County Clerk,,,Kathy Lambertz,592
+Cass,40 BELTON W2,County Clerk,,,Kathy Lambertz,558
+Cass,41 BELTON W2,County Clerk,,,Kathy Lambertz,453
+Cass,42 BELTON W3,County Clerk,,,Kathy Lambertz,703
+Cass,43 BELTON W3,County Clerk,,,Kathy Lambertz,311
+Cass,44 BELTON W4,County Clerk,,,Kathy Lambertz,673
+Cass,45 BELTON W4,County Clerk,,,Kathy Lambertz,309
+Cass,46 EAST CREEK,County Clerk,,,Kathy Lambertz,434
+Cass,47 RAYMORE W1,County Clerk,,,Kathy Lambertz,1206
+Cass,Absentee,County Clerk,,,Kathy Lambertz,5708
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Circuit Clerk,,,Sandy Massa,883
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Circuit Clerk,,,Sandy Massa,708
+Cass,7 DREXEL,Circuit Clerk,,,Sandy Massa,289
+Cass,8 W DOLAN / 9 DOLAN,Circuit Clerk,,,Sandy Massa,636
+Cass,10 GRAND RIVER RURAL,Circuit Clerk,,,Sandy Massa,742
+Cass,11 HARRISONVILLE W1,Circuit Clerk,,,Sandy Massa,530
+Cass,12 HARRISONVILLE W2,Circuit Clerk,,,Sandy Massa,432
+Cass,13 HARRISONVILLE W3,Circuit Clerk,,,Sandy Massa,413
+Cass,14 HARRISONVILLE W4,Circuit Clerk,,,Sandy Massa,510
+Cass,16 E LYNNE / 18 GUNN CITY,Circuit Clerk,,,Sandy Massa,500
+Cass,19 POLK,Circuit Clerk,,,Sandy Massa,600
+Cass,20 PLEASANT HILL,Circuit Clerk,,,Sandy Massa,696
+Cass,21 PLEASANT HILL,Circuit Clerk,,,Sandy Massa,731
+Cass,22 PLEASANT HILL,Circuit Clerk,,,Sandy Massa,513
+Cass,23 PLEASANT HILL RURAL,Circuit Clerk,,,Sandy Massa,323
+Cass,24 PECULIAR RURAL,Circuit Clerk,,,Sandy Massa,474
+Cass,25 W PECULIAR RURAL,Circuit Clerk,,,Sandy Massa,778
+Cass,26 W PECULIAR CITY,Circuit Clerk,,,Sandy Massa,1319
+Cass,27 UNION,Circuit Clerk,,,Sandy Massa,513
+Cass,28 BIG CREEK RURAL,Circuit Clerk,,,Sandy Massa,588
+Cass,29 WINNEBAGO,Circuit Clerk,,,Sandy Massa,1324
+Cass,30 RAYMORE RURAL,Circuit Clerk,,,Sandy Massa,408
+Cass,31 RAYMORE WARD 3,Circuit Clerk,,,Sandy Massa,563
+Cass,32 RAYMORE WARD 2,Circuit Clerk,,,Sandy Massa,563
+Cass,33 RAYMORE WARD 2,Circuit Clerk,,,Sandy Massa,570
+Cass,34 RAYMORE WARD 3/4,Circuit Clerk,,,Sandy Massa,1349
+Cass,35 RAYMORE WARD 4,Circuit Clerk,,,Sandy Massa,748
+Cass,36 MT. PLEASANT RURAL,Circuit Clerk,,,Sandy Massa,572
+Cass,37 PLEASANT PRAIRIE,Circuit Clerk,,,Sandy Massa,275
+Cass,38 BELTON W1,Circuit Clerk,,,Sandy Massa,688
+Cass,39 BELTON W1,Circuit Clerk,,,Sandy Massa,589
+Cass,40 BELTON W2,Circuit Clerk,,,Sandy Massa,560
+Cass,41 BELTON W2,Circuit Clerk,,,Sandy Massa,454
+Cass,42 BELTON W3,Circuit Clerk,,,Sandy Massa,695
+Cass,43 BELTON W3,Circuit Clerk,,,Sandy Massa,314
+Cass,44 BELTON W4,Circuit Clerk,,,Sandy Massa,673
+Cass,45 BELTON W4,Circuit Clerk,,,Sandy Massa,312
+Cass,46 EAST CREEK,Circuit Clerk,,,Sandy Massa,428
+Cass,47 RAYMORE W1,Circuit Clerk,,,Sandy Massa,1200
+Cass,Absentee,Circuit Clerk,,,Sandy Massa,5596
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Recorder of Deeds,,,Mike Medsker,795
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Recorder of Deeds,,,Art Ruiz,263
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Recorder of Deeds,,,Mike Medsker,621
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Recorder of Deeds,,,Art Ruiz,218
+Cass,7 DREXEL,Recorder of Deeds,,,Mike Medsker,251
+Cass,7 DREXEL,Recorder of Deeds,,,Art Ruiz,101
+Cass,8 W DOLAN / 9 DOLAN,Recorder of Deeds,,,Mike Medsker,575
+Cass,8 W DOLAN / 9 DOLAN,Recorder of Deeds,,,Art Ruiz,224
+Cass,10 GRAND RIVER RURAL,Recorder of Deeds,,,Mike Medsker,654
+Cass,10 GRAND RIVER RURAL,Recorder of Deeds,,,Art Ruiz,240
+Cass,11 HARRISONVILLE W1,Recorder of Deeds,,,Mike Medsker,463
+Cass,11 HARRISONVILLE W1,Recorder of Deeds,,,Art Ruiz,197
+Cass,12 HARRISONVILLE W2,Recorder of Deeds,,,Mike Medsker,353
+Cass,12 HARRISONVILLE W2,Recorder of Deeds,,,Art Ruiz,155
+Cass,13 HARRISONVILLE W3,Recorder of Deeds,,,Mike Medsker,326
+Cass,13 HARRISONVILLE W3,Recorder of Deeds,,,Art Ruiz,180
+Cass,14 HARRISONVILLE W4,Recorder of Deeds,,,Mike Medsker,415
+Cass,14 HARRISONVILLE W4,Recorder of Deeds,,,Art Ruiz,255
+Cass,16 E LYNNE / 18 GUNN CITY,Recorder of Deeds,,,Mike Medsker,457
+Cass,16 E LYNNE / 18 GUNN CITY,Recorder of Deeds,,,Art Ruiz,139
+Cass,19 POLK,Recorder of Deeds,,,Mike Medsker,519
+Cass,19 POLK,Recorder of Deeds,,,Art Ruiz,222
+Cass,20 PLEASANT HILL,Recorder of Deeds,,,Mike Medsker,610
+Cass,20 PLEASANT HILL,Recorder of Deeds,,,Art Ruiz,288
+Cass,21 PLEASANT HILL,Recorder of Deeds,,,Mike Medsker,626
+Cass,21 PLEASANT HILL,Recorder of Deeds,,,Art Ruiz,263
+Cass,22 PLEASANT HILL,Recorder of Deeds,,,Mike Medsker,401
+Cass,22 PLEASANT HILL,Recorder of Deeds,,,Art Ruiz,240
+Cass,23 PLEASANT HILL RURAL,Recorder of Deeds,,,Mike Medsker,292
+Cass,23 PLEASANT HILL RURAL,Recorder of Deeds,,,Art Ruiz,106
+Cass,24 PECULIAR RURAL,Recorder of Deeds,,,Mike Medsker,414
+Cass,24 PECULIAR RURAL,Recorder of Deeds,,,Art Ruiz,170
+Cass,25 W PECULIAR RURAL,Recorder of Deeds,,,Mike Medsker,700
+Cass,25 W PECULIAR RURAL,Recorder of Deeds,,,Art Ruiz,246
+Cass,26 W PECULIAR CITY,Recorder of Deeds,,,Mike Medsker,1052
+Cass,26 W PECULIAR CITY,Recorder of Deeds,,,Art Ruiz,634
+Cass,27 UNION,Recorder of Deeds,,,Mike Medsker,459
+Cass,27 UNION,Recorder of Deeds,,,Art Ruiz,185
+Cass,28 BIG CREEK RURAL,Recorder of Deeds,,,Mike Medsker,520
+Cass,28 BIG CREEK RURAL,Recorder of Deeds,,,Art Ruiz,209
+Cass,29 WINNEBAGO,Recorder of Deeds,,,Mike Medsker,1134
+Cass,29 WINNEBAGO,Recorder of Deeds,,,Art Ruiz,511
+Cass,30 RAYMORE RURAL,Recorder of Deeds,,,Mike Medsker,351
+Cass,30 RAYMORE RURAL,Recorder of Deeds,,,Art Ruiz,172
+Cass,31 RAYMORE WARD 3,Recorder of Deeds,,,Mike Medsker,439
+Cass,31 RAYMORE WARD 3,Recorder of Deeds,,,Art Ruiz,292
+Cass,32 RAYMORE WARD 2,Recorder of Deeds,,,Mike Medsker,417
+Cass,32 RAYMORE WARD 2,Recorder of Deeds,,,Art Ruiz,333
+Cass,33 RAYMORE WARD 2,Recorder of Deeds,,,Mike Medsker,438
+Cass,33 RAYMORE WARD 2,Recorder of Deeds,,,Art Ruiz,345
+Cass,34 RAYMORE WARD 3/4,Recorder of Deeds,,,Mike Medsker,1048
+Cass,34 RAYMORE WARD 3/4,Recorder of Deeds,,,Art Ruiz,821
+Cass,35 RAYMORE WARD 4,Recorder of Deeds,,,Mike Medsker,586
+Cass,35 RAYMORE WARD 4,Recorder of Deeds,,,Art Ruiz,433
+Cass,36 MT. PLEASANT RURAL,Recorder of Deeds,,,Mike Medsker,520
+Cass,36 MT. PLEASANT RURAL,Recorder of Deeds,,,Art Ruiz,177
+Cass,37 PLEASANT PRAIRIE,Recorder of Deeds,,,Mike Medsker,244
+Cass,37 PLEASANT PRAIRIE,Recorder of Deeds,,,Art Ruiz,116
+Cass,38 BELTON W1,Recorder of Deeds,,,Mike Medsker,521
+Cass,38 BELTON W1,Recorder of Deeds,,,Art Ruiz,413
+Cass,39 BELTON W1,Recorder of Deeds,,,Mike Medsker,408
+Cass,39 BELTON W1,Recorder of Deeds,,,Art Ruiz,434
+Cass,40 BELTON W2,Recorder of Deeds,,,Mike Medsker,411
+Cass,40 BELTON W2,Recorder of Deeds,,,Art Ruiz,365
+Cass,41 BELTON W2,Recorder of Deeds,,,Mike Medsker,298
+Cass,41 BELTON W2,Recorder of Deeds,,,Art Ruiz,331
+Cass,42 BELTON W3,Recorder of Deeds,,,Mike Medsker,443
+Cass,42 BELTON W3,Recorder of Deeds,,,Art Ruiz,508
+Cass,43 BELTON W3,Recorder of Deeds,,,Mike Medsker,218
+Cass,43 BELTON W3,Recorder of Deeds,,,Art Ruiz,195
+Cass,44 BELTON W4,Recorder of Deeds,,,Mike Medsker,441
+Cass,44 BELTON W4,Recorder of Deeds,,,Art Ruiz,557
+Cass,45 BELTON W4,Recorder of Deeds,,,Mike Medsker,216
+Cass,45 BELTON W4,Recorder of Deeds,,,Art Ruiz,268
+Cass,46 EAST CREEK,Recorder of Deeds,,,Mike Medsker,358
+Cass,46 EAST CREEK,Recorder of Deeds,,,Art Ruiz,195
+Cass,47 RAYMORE W1,Recorder of Deeds,,,Mike Medsker,836
+Cass,47 RAYMORE W1,Recorder of Deeds,,,Art Ruiz,876
+Cass,Absentee,Recorder of Deeds,,,Mike Medsker,4026
+Cass,Absentee,Recorder of Deeds,,,Art Ruiz,4588
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Prosecuting Attorney,,,Ben Butler,877
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Prosecuting Attorney,,,Ben Butler,692
+Cass,7 DREXEL,Prosecuting Attorney,,,Ben Butler,293
+Cass,8 W DOLAN / 9 DOLAN,Prosecuting Attorney,,,Ben Butler,636
+Cass,10 GRAND RIVER RURAL,Prosecuting Attorney,,,Ben Butler,726
+Cass,11 HARRISONVILLE W1,Prosecuting Attorney,,,Ben Butler,520
+Cass,12 HARRISONVILLE W2,Prosecuting Attorney,,,Ben Butler,427
+Cass,13 HARRISONVILLE W3,Prosecuting Attorney,,,Ben Butler,397
+Cass,14 HARRISONVILLE W4,Prosecuting Attorney,,,Ben Butler,509
+Cass,16 E LYNNE / 18 GUNN CITY,Prosecuting Attorney,,,Ben Butler,501
+Cass,19 POLK,Prosecuting Attorney,,,Ben Butler,597
+Cass,20 PLEASANT HILL,Prosecuting Attorney,,,Ben Butler,691
+Cass,21 PLEASANT HILL,Prosecuting Attorney,,,Ben Butler,725
+Cass,22 PLEASANT HILL,Prosecuting Attorney,,,Ben Butler,515
+Cass,23 PLEASANT HILL RURAL,Prosecuting Attorney,,,Ben Butler,329
+Cass,24 PECULIAR RURAL,Prosecuting Attorney,,,Ben Butler,471
+Cass,25 W PECULIAR RURAL,Prosecuting Attorney,,,Ben Butler,770
+Cass,26 W PECULIAR CITY,Prosecuting Attorney,,,Ben Butler,1316
+Cass,27 UNION,Prosecuting Attorney,,,Ben Butler,502
+Cass,28 BIG CREEK RURAL,Prosecuting Attorney,,,Ben Butler,586
+Cass,29 WINNEBAGO,Prosecuting Attorney,,,Ben Butler,1324
+Cass,30 RAYMORE RURAL,Prosecuting Attorney,,,Ben Butler,409
+Cass,31 RAYMORE WARD 3,Prosecuting Attorney,,,Ben Butler,567
+Cass,32 RAYMORE WARD 2,Prosecuting Attorney,,,Ben Butler,567
+Cass,33 RAYMORE WARD 2,Prosecuting Attorney,,,Ben Butler,571
+Cass,34 RAYMORE WARD 3/4,Prosecuting Attorney,,,Ben Butler,1348
+Cass,35 RAYMORE WARD 4,Prosecuting Attorney,,,Ben Butler,739
+Cass,36 MT. PLEASANT RURAL,Prosecuting Attorney,,,Ben Butler,565
+Cass,37 PLEASANT PRAIRIE,Prosecuting Attorney,,,Ben Butler,265
+Cass,38 BELTON W1,Prosecuting Attorney,,,Ben Butler,678
+Cass,39 BELTON W1,Prosecuting Attorney,,,Ben Butler,587
+Cass,40 BELTON W2,Prosecuting Attorney,,,Ben Butler,544
+Cass,41 BELTON W2,Prosecuting Attorney,,,Ben Butler,448
+Cass,42 BELTON W3,Prosecuting Attorney,,,Ben Butler,686
+Cass,43 BELTON W3,Prosecuting Attorney,,,Ben Butler,310
+Cass,44 BELTON W4,Prosecuting Attorney,,,Ben Butler,666
+Cass,45 BELTON W4,Prosecuting Attorney,,,Ben Butler,310
+Cass,46 EAST CREEK,Prosecuting Attorney,,,Ben Butler,426
+Cass,47 RAYMORE W1,Prosecuting Attorney,,,Ben Butler,1188
+Cass,Absentee,Prosecuting Attorney,,,Ben Butler,5560
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Collector of Revenue,,,Chris Molendorp,905
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Collector of Revenue,,,Chris Molendorp,714
+Cass,7 DREXEL,Collector of Revenue,,,Chris Molendorp,296
+Cass,8 W DOLAN / 9 DOLAN,Collector of Revenue,,,Chris Molendorp,662
+Cass,10 GRAND RIVER RURAL,Collector of Revenue,,,Chris Molendorp,762
+Cass,11 HARRISONVILLE W1,Collector of Revenue,,,Chris Molendorp,540
+Cass,12 HARRISONVILLE W2,Collector of Revenue,,,Chris Molendorp,441
+Cass,13 HARRISONVILLE W3,Collector of Revenue,,,Chris Molendorp,412
+Cass,14 HARRISONVILLE W4,Collector of Revenue,,,Chris Molendorp,528
+Cass,16 E LYNNE / 18 GUNN CITY,Collector of Revenue,,,Chris Molendorp,506
+Cass,19 POLK,Collector of Revenue,,,Chris Molendorp,619
+Cass,20 PLEASANT HILL,Collector of Revenue,,,Chris Molendorp,713
+Cass,21 PLEASANT HILL,Collector of Revenue,,,Chris Molendorp,737
+Cass,22 PLEASANT HILL,Collector of Revenue,,,Chris Molendorp,522
+Cass,23 PLEASANT HILL RURAL,Collector of Revenue,,,Chris Molendorp,336
+Cass,24 PECULIAR RURAL,Collector of Revenue,,,Chris Molendorp,483
+Cass,25 W PECULIAR RURAL,Collector of Revenue,,,Chris Molendorp,796
+Cass,26 W PECULIAR CITY,Collector of Revenue,,,Chris Molendorp,1368
+Cass,27 UNION,Collector of Revenue,,,Chris Molendorp,527
+Cass,28 BIG CREEK RURAL,Collector of Revenue,,,Chris Molendorp,610
+Cass,29 WINNEBAGO,Collector of Revenue,,,Chris Molendorp,1353
+Cass,30 RAYMORE RURAL,Collector of Revenue,,,Chris Molendorp,425
+Cass,31 RAYMORE WARD 3,Collector of Revenue,,,Chris Molendorp,585
+Cass,32 RAYMORE WARD 2,Collector of Revenue,,,Chris Molendorp,582
+Cass,33 RAYMORE WARD 2,Collector of Revenue,,,Chris Molendorp,598
+Cass,34 RAYMORE WARD 3/4,Collector of Revenue,,,Chris Molendorp,1374
+Cass,35 RAYMORE WARD 4,Collector of Revenue,,,Chris Molendorp,777
+Cass,36 MT. PLEASANT RURAL,Collector of Revenue,,,Chris Molendorp,597
+Cass,37 PLEASANT PRAIRIE,Collector of Revenue,,,Chris Molendorp,285
+Cass,38 BELTON W1,Collector of Revenue,,,Chris Molendorp,706
+Cass,39 BELTON W1,Collector of Revenue,,,Chris Molendorp,608
+Cass,40 BELTON W2,Collector of Revenue,,,Chris Molendorp,581
+Cass,41 BELTON W2,Collector of Revenue,,,Chris Molendorp,465
+Cass,42 BELTON W3,Collector of Revenue,,,Chris Molendorp,715
+Cass,43 BELTON W3,Collector of Revenue,,,Chris Molendorp,323
+Cass,44 BELTON W4,Collector of Revenue,,,Chris Molendorp,688
+Cass,45 BELTON W4,Collector of Revenue,,,Chris Molendorp,321
+Cass,46 EAST CREEK,Collector of Revenue,,,Chris Molendorp,444
+Cass,47 RAYMORE W1,Collector of Revenue,,,Chris Molendorp,1240
+Cass,Absentee,Collector of Revenue,,,Chris Molendorp,5945
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",County Auditor,,,Jack Bondon,884
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,County Auditor,,,Jack Bondon,702
+Cass,7 DREXEL,County Auditor,,,Jack Bondon,290
+Cass,8 W DOLAN / 9 DOLAN,County Auditor,,,Jack Bondon,646
+Cass,10 GRAND RIVER RURAL,County Auditor,,,Jack Bondon,735
+Cass,11 HARRISONVILLE W1,County Auditor,,,Jack Bondon,531
+Cass,12 HARRISONVILLE W2,County Auditor,,,Jack Bondon,430
+Cass,13 HARRISONVILLE W3,County Auditor,,,Jack Bondon,403
+Cass,14 HARRISONVILLE W4,County Auditor,,,Jack Bondon,507
+Cass,16 E LYNNE / 18 GUNN CITY,County Auditor,,,Jack Bondon,498
+Cass,19 POLK,County Auditor,,,Jack Bondon,606
+Cass,20 PLEASANT HILL,County Auditor,,,Jack Bondon,698
+Cass,21 PLEASANT HILL,County Auditor,,,Jack Bondon,733
+Cass,22 PLEASANT HILL,County Auditor,,,Jack Bondon,510
+Cass,23 PLEASANT HILL RURAL,County Auditor,,,Jack Bondon,323
+Cass,24 PECULIAR RURAL,County Auditor,,,Jack Bondon,473
+Cass,25 W PECULIAR RURAL,County Auditor,,,Jack Bondon,779
+Cass,26 W PECULIAR CITY,County Auditor,,,Jack Bondon,1335
+Cass,27 UNION,County Auditor,,,Jack Bondon,512
+Cass,28 BIG CREEK RURAL,County Auditor,,,Jack Bondon,590
+Cass,29 WINNEBAGO,County Auditor,,,Jack Bondon,1326
+Cass,30 RAYMORE RURAL,County Auditor,,,Jack Bondon,412
+Cass,31 RAYMORE WARD 3,County Auditor,,,Jack Bondon,566
+Cass,32 RAYMORE WARD 2,County Auditor,,,Jack Bondon,569
+Cass,33 RAYMORE WARD 2,County Auditor,,,Jack Bondon,573
+Cass,34 RAYMORE WARD 3/4,County Auditor,,,Jack Bondon,1334
+Cass,35 RAYMORE WARD 4,County Auditor,,,Jack Bondon,757
+Cass,36 MT. PLEASANT RURAL,County Auditor,,,Jack Bondon,584
+Cass,37 PLEASANT PRAIRIE,County Auditor,,,Jack Bondon,274
+Cass,38 BELTON W1,County Auditor,,,Jack Bondon,685
+Cass,39 BELTON W1,County Auditor,,,Jack Bondon,587
+Cass,40 BELTON W2,County Auditor,,,Jack Bondon,561
+Cass,41 BELTON W2,County Auditor,,,Jack Bondon,453
+Cass,42 BELTON W3,County Auditor,,,Jack Bondon,693
+Cass,43 BELTON W3,County Auditor,,,Jack Bondon,312
+Cass,44 BELTON W4,County Auditor,,,Jack Bondon,668
+Cass,45 BELTON W4,County Auditor,,,Jack Bondon,311
+Cass,46 EAST CREEK,County Auditor,,,Jack Bondon,421
+Cass,47 RAYMORE W1,County Auditor,,,Jack Bondon,1203
+Cass,Absentee,County Auditor,,,Jack Bondon,5628
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Missouri Supreme Court,,Yes Votes,Paul C. Wilson,589
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Missouri Supreme Court,,No Votes,Paul C. Wilson,406
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,473
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Missouri Supreme Court,,No Votes,Paul C. Wilson,278
+Cass,7 DREXEL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,195
+Cass,7 DREXEL,Missouri Supreme Court,,No Votes,Paul C. Wilson,137
+Cass,8 W DOLAN / 9 DOLAN,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,453
+Cass,8 W DOLAN / 9 DOLAN,Missouri Supreme Court,,No Votes,Paul C. Wilson,270
+Cass,10 GRAND RIVER RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,507
+Cass,10 GRAND RIVER RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,317
+Cass,11 HARRISONVILLE W1,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,355
+Cass,11 HARRISONVILLE W1,Missouri Supreme Court,,No Votes,Paul C. Wilson,250
+Cass,12 HARRISONVILLE W2,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,316
+Cass,12 HARRISONVILLE W2,Missouri Supreme Court,,No Votes,Paul C. Wilson,163
+Cass,13 HARRISONVILLE W3,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,290
+Cass,13 HARRISONVILLE W3,Missouri Supreme Court,,No Votes,Paul C. Wilson,179
+Cass,14 HARRISONVILLE W4,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,385
+Cass,14 HARRISONVILLE W4,Missouri Supreme Court,,No Votes,Paul C. Wilson,242
+Cass,16 E LYNNE / 18 GUNN CITY,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,309
+Cass,16 E LYNNE / 18 GUNN CITY,Missouri Supreme Court,,No Votes,Paul C. Wilson,238
+Cass,19 POLK,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,399
+Cass,19 POLK,Missouri Supreme Court,,No Votes,Paul C. Wilson,300
+Cass,20 PLEASANT HILL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,482
+Cass,20 PLEASANT HILL,Missouri Supreme Court,,No Votes,Paul C. Wilson,346
+Cass,21 PLEASANT HILL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,483
+Cass,21 PLEASANT HILL,Missouri Supreme Court,,No Votes,Paul C. Wilson,324
+Cass,22 PLEASANT HILL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,357
+Cass,22 PLEASANT HILL,Missouri Supreme Court,,No Votes,Paul C. Wilson,244
+Cass,23 PLEASANT HILL RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,202
+Cass,23 PLEASANT HILL RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,165
+Cass,24 PECULIAR RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,341
+Cass,24 PECULIAR RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,200
+Cass,25 W PECULIAR RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,547
+Cass,25 W PECULIAR RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,340
+Cass,26 W PECULIAR CITY,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,1012
+Cass,26 W PECULIAR CITY,Missouri Supreme Court,,No Votes,Paul C. Wilson,554
+Cass,27 UNION,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,379
+Cass,27 UNION,Missouri Supreme Court,,No Votes,Paul C. Wilson,212
+Cass,28 BIG CREEK RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,401
+Cass,28 BIG CREEK RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,285
+Cass,29 WINNEBAGO,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,986
+Cass,29 WINNEBAGO,Missouri Supreme Court,,No Votes,Paul C. Wilson,509
+Cass,30 RAYMORE RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,317
+Cass,30 RAYMORE RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,160
+Cass,31 RAYMORE WARD 3,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,504
+Cass,31 RAYMORE WARD 3,Missouri Supreme Court,,No Votes,Paul C. Wilson,186
+Cass,32 RAYMORE WARD 2,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,431
+Cass,32 RAYMORE WARD 2,Missouri Supreme Court,,No Votes,Paul C. Wilson,277
+Cass,33 RAYMORE WARD 2,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,471
+Cass,33 RAYMORE WARD 2,Missouri Supreme Court,,No Votes,Paul C. Wilson,269
+Cass,34 RAYMORE WARD 3/4,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,1076
+Cass,34 RAYMORE WARD 3/4,Missouri Supreme Court,,No Votes,Paul C. Wilson,628
+Cass,35 RAYMORE WARD 4,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,576
+Cass,35 RAYMORE WARD 4,Missouri Supreme Court,,No Votes,Paul C. Wilson,358
+Cass,36 MT. PLEASANT RURAL,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,444
+Cass,36 MT. PLEASANT RURAL,Missouri Supreme Court,,No Votes,Paul C. Wilson,197
+Cass,37 PLEASANT PRAIRIE,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,203
+Cass,37 PLEASANT PRAIRIE,Missouri Supreme Court,,No Votes,Paul C. Wilson,123
+Cass,38 BELTON W1,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,528
+Cass,38 BELTON W1,Missouri Supreme Court,,No Votes,Paul C. Wilson,343
+Cass,39 BELTON W1,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,489
+Cass,39 BELTON W1,Missouri Supreme Court,,No Votes,Paul C. Wilson,289
+Cass,40 BELTON W2,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,453
+Cass,40 BELTON W2,Missouri Supreme Court,,No Votes,Paul C. Wilson,255
+Cass,41 BELTON W2,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,368
+Cass,41 BELTON W2,Missouri Supreme Court,,No Votes,Paul C. Wilson,225
+Cass,42 BELTON W3,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,548
+Cass,42 BELTON W3,Missouri Supreme Court,,No Votes,Paul C. Wilson,345
+Cass,43 BELTON W3,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,245
+Cass,43 BELTON W3,Missouri Supreme Court,,No Votes,Paul C. Wilson,139
+Cass,44 BELTON W4,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,574
+Cass,44 BELTON W4,Missouri Supreme Court,,No Votes,Paul C. Wilson,328
+Cass,45 BELTON W4,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,273
+Cass,45 BELTON W4,Missouri Supreme Court,,No Votes,Paul C. Wilson,173
+Cass,46 EAST CREEK,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,336
+Cass,46 EAST CREEK,Missouri Supreme Court,,No Votes,Paul C. Wilson,179
+Cass,47 RAYMORE W1,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,975
+Cass,47 RAYMORE W1,Missouri Supreme Court,,No Votes,Paul C. Wilson,598
+Cass,Absentee,Missouri Supreme Court,,Yes Votes,Paul C. Wilson,5187
+Cass,Absentee,Missouri Supreme Court,,No Votes,Paul C. Wilson,2751
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,623
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Court of Appeals - Western District,,No Votes,Lisa White Hardwick,371
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,488
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,251
+Cass,7 DREXEL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,197
+Cass,7 DREXEL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,133
+Cass,8 W DOLAN / 9 DOLAN,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,463
+Cass,8 W DOLAN / 9 DOLAN,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,255
+Cass,10 GRAND RIVER RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,519
+Cass,10 GRAND RIVER RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,296
+Cass,11 HARRISONVILLE W1,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,366
+Cass,11 HARRISONVILLE W1,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,233
+Cass,12 HARRISONVILLE W2,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,329
+Cass,12 HARRISONVILLE W2,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,145
+Cass,13 HARRISONVILLE W3,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,296
+Cass,13 HARRISONVILLE W3,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,174
+Cass,14 HARRISONVILLE W4,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,403
+Cass,14 HARRISONVILLE W4,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,224
+Cass,16 E LYNNE / 18 GUNN CITY,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,313
+Cass,16 E LYNNE / 18 GUNN CITY,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,229
+Cass,19 POLK,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,416
+Cass,19 POLK,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,283
+Cass,20 PLEASANT HILL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,495
+Cass,20 PLEASANT HILL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,327
+Cass,21 PLEASANT HILL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,507
+Cass,21 PLEASANT HILL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,294
+Cass,22 PLEASANT HILL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,373
+Cass,22 PLEASANT HILL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,218
+Cass,23 PLEASANT HILL RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,223
+Cass,23 PLEASANT HILL RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,142
+Cass,24 PECULIAR RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,343
+Cass,24 PECULIAR RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,188
+Cass,25 W PECULIAR RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,561
+Cass,25 W PECULIAR RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,320
+Cass,26 W PECULIAR CITY,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,1033
+Cass,26 W PECULIAR CITY,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,527
+Cass,27 UNION,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,381
+Cass,27 UNION,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,200
+Cass,28 BIG CREEK RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,413
+Cass,28 BIG CREEK RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,271
+Cass,29 WINNEBAGO,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,983
+Cass,29 WINNEBAGO,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,494
+Cass,30 RAYMORE RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,322
+Cass,30 RAYMORE RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,154
+Cass,31 RAYMORE WARD 3,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,526
+Cass,31 RAYMORE WARD 3,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,159
+Cass,32 RAYMORE WARD 2,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,458
+Cass,32 RAYMORE WARD 2,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,244
+Cass,33 RAYMORE WARD 2,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,491
+Cass,33 RAYMORE WARD 2,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,243
+Cass,34 RAYMORE WARD 3/4,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,1109
+Cass,34 RAYMORE WARD 3/4,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,574
+Cass,35 RAYMORE WARD 4,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,615
+Cass,35 RAYMORE WARD 4,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,319
+Cass,36 MT. PLEASANT RURAL,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,456
+Cass,36 MT. PLEASANT RURAL,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,175
+Cass,37 PLEASANT PRAIRIE,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,214
+Cass,37 PLEASANT PRAIRIE,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,108
+Cass,38 BELTON W1,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,534
+Cass,38 BELTON W1,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,324
+Cass,39 BELTON W1,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,532
+Cass,39 BELTON W1,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,243
+Cass,40 BELTON W2,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,461
+Cass,40 BELTON W2,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,234
+Cass,41 BELTON W2,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,396
+Cass,41 BELTON W2,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,194
+Cass,42 BELTON W3,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,581
+Cass,42 BELTON W3,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,306
+Cass,43 BELTON W3,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,254
+Cass,43 BELTON W3,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,131
+Cass,44 BELTON W4,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,596
+Cass,44 BELTON W4,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,298
+Cass,45 BELTON W4,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,288
+Cass,45 BELTON W4,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,156
+Cass,46 EAST CREEK,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,345
+Cass,46 EAST CREEK,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,167
+Cass,47 RAYMORE W1,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,1011
+Cass,47 RAYMORE W1,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,543
+Cass,Absentee,Court of Appeals - Western District,,Yes Votes,Lisa White Hardwick,5426
+Cass,Absentee,Court of Appeals - Western District,,No Votes,Lisa White Hardwick,2492
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 3,,,Yes,675
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 3,,,No,417
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 3,,,Yes,532
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 3,,,No,333
+Cass,7 DREXEL,Constitutional Amendment 3,,,Yes,213
+Cass,7 DREXEL,Constitutional Amendment 3,,,No,157
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 3,,,Yes,492
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 3,,,No,353
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 3,,,Yes,568
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 3,,,No,352
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 3,,,Yes,399
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 3,,,No,278
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 3,,,Yes,289
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 3,,,No,244
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 3,,,Yes,279
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 3,,,No,240
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 3,,,Yes,358
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 3,,,No,345
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 3,,,Yes,394
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 3,,,No,229
+Cass,19 POLK,Constitutional Amendment 3,,,Yes,435
+Cass,19 POLK,Constitutional Amendment 3,,,No,348
+Cass,20 PLEASANT HILL,Constitutional Amendment 3,,,Yes,545
+Cass,20 PLEASANT HILL,Constitutional Amendment 3,,,No,385
+Cass,21 PLEASANT HILL,Constitutional Amendment 3,,,Yes,529
+Cass,21 PLEASANT HILL,Constitutional Amendment 3,,,No,399
+Cass,22 PLEASANT HILL,Constitutional Amendment 3,,,Yes,311
+Cass,22 PLEASANT HILL,Constitutional Amendment 3,,,No,352
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 3,,,Yes,250
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 3,,,No,162
+Cass,24 PECULIAR RURAL,Constitutional Amendment 3,,,Yes,362
+Cass,24 PECULIAR RURAL,Constitutional Amendment 3,,,No,243
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 3,,,Yes,599
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 3,,,No,390
+Cass,26 W PECULIAR CITY,Constitutional Amendment 3,,,Yes,864
+Cass,26 W PECULIAR CITY,Constitutional Amendment 3,,,No,892
+Cass,27 UNION,Constitutional Amendment 3,,,Yes,409
+Cass,27 UNION,Constitutional Amendment 3,,,No,269
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 3,,,Yes,476
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 3,,,No,286
+Cass,29 WINNEBAGO,Constitutional Amendment 3,,,Yes,957
+Cass,29 WINNEBAGO,Constitutional Amendment 3,,,No,772
+Cass,30 RAYMORE RURAL,Constitutional Amendment 3,,,Yes,298
+Cass,30 RAYMORE RURAL,Constitutional Amendment 3,,,No,237
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 3,,,Yes,386
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 3,,,No,390
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 3,,,Yes,371
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 3,,,No,410
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 3,,,Yes,385
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 3,,,No,447
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 3,,,Yes,951
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 3,,,No,987
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 3,,,Yes,520
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 3,,,No,543
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 3,,,Yes,428
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 3,,,No,295
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 3,,,Yes,196
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 3,,,No,173
+Cass,38 BELTON W1,Constitutional Amendment 3,,,Yes,462
+Cass,38 BELTON W1,Constitutional Amendment 3,,,No,507
+Cass,39 BELTON W1,Constitutional Amendment 3,,,Yes,325
+Cass,39 BELTON W1,Constitutional Amendment 3,,,No,550
+Cass,40 BELTON W2,Constitutional Amendment 3,,,Yes,341
+Cass,40 BELTON W2,Constitutional Amendment 3,,,No,463
+Cass,41 BELTON W2,Constitutional Amendment 3,,,Yes,272
+Cass,41 BELTON W2,Constitutional Amendment 3,,,No,387
+Cass,42 BELTON W3,Constitutional Amendment 3,,,Yes,394
+Cass,42 BELTON W3,Constitutional Amendment 3,,,No,591
+Cass,43 BELTON W3,Constitutional Amendment 3,,,Yes,188
+Cass,43 BELTON W3,Constitutional Amendment 3,,,No,245
+Cass,44 BELTON W4,Constitutional Amendment 3,,,Yes,394
+Cass,44 BELTON W4,Constitutional Amendment 3,,,No,641
+Cass,45 BELTON W4,Constitutional Amendment 3,,,Yes,188
+Cass,45 BELTON W4,Constitutional Amendment 3,,,No,312
+Cass,46 EAST CREEK,Constitutional Amendment 3,,,Yes,283
+Cass,46 EAST CREEK,Constitutional Amendment 3,,,No,291
+Cass,47 RAYMORE W1,Constitutional Amendment 3,,,Yes,750
+Cass,47 RAYMORE W1,Constitutional Amendment 3,,,No,1024
+Cass,Absentee,Constitutional Amendment 3,,,Yes,3453
+Cass,Absentee,Constitutional Amendment 3,,,No,5437
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 6,,,Yes,499
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 6,,,No,578
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 6,,,Yes,410
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 6,,,No,431
+Cass,7 DREXEL,Constitutional Amendment 6,,,Yes,184
+Cass,7 DREXEL,Constitutional Amendment 6,,,No,178
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 6,,,Yes,392
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 6,,,No,445
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 6,,,Yes,412
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 6,,,No,502
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 6,,,Yes,345
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 6,,,No,327
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 6,,,Yes,278
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 6,,,No,253
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 6,,,Yes,277
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 6,,,No,240
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 6,,,Yes,370
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 6,,,No,323
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 6,,,Yes,271
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 6,,,No,345
+Cass,19 POLK,Constitutional Amendment 6,,,Yes,391
+Cass,19 POLK,Constitutional Amendment 6,,,No,381
+Cass,20 PLEASANT HILL,Constitutional Amendment 6,,,Yes,442
+Cass,20 PLEASANT HILL,Constitutional Amendment 6,,,No,475
+Cass,21 PLEASANT HILL,Constitutional Amendment 6,,,Yes,464
+Cass,21 PLEASANT HILL,Constitutional Amendment 6,,,No,449
+Cass,22 PLEASANT HILL,Constitutional Amendment 6,,,Yes,378
+Cass,22 PLEASANT HILL,Constitutional Amendment 6,,,No,277
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 6,,,Yes,174
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 6,,,No,234
+Cass,24 PECULIAR RURAL,Constitutional Amendment 6,,,Yes,290
+Cass,24 PECULIAR RURAL,Constitutional Amendment 6,,,No,305
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 6,,,Yes,467
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 6,,,No,514
+Cass,26 W PECULIAR CITY,Constitutional Amendment 6,,,Yes,997
+Cass,26 W PECULIAR CITY,Constitutional Amendment 6,,,No,720
+Cass,27 UNION,Constitutional Amendment 6,,,Yes,320
+Cass,27 UNION,Constitutional Amendment 6,,,No,340
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 6,,,Yes,358
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 6,,,No,394
+Cass,29 WINNEBAGO,Constitutional Amendment 6,,,Yes,873
+Cass,29 WINNEBAGO,Constitutional Amendment 6,,,No,836
+Cass,30 RAYMORE RURAL,Constitutional Amendment 6,,,Yes,277
+Cass,30 RAYMORE RURAL,Constitutional Amendment 6,,,No,255
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 6,,,Yes,441
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 6,,,No,314
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 6,,,Yes,447
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 6,,,No,319
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 6,,,Yes,462
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 6,,,No,349
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 6,,,Yes,1157
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 6,,,No,750
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 6,,,Yes,593
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 6,,,No,452
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 6,,,Yes,388
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 6,,,No,316
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 6,,,Yes,178
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 6,,,No,184
+Cass,38 BELTON W1,Constitutional Amendment 6,,,Yes,558
+Cass,38 BELTON W1,Constitutional Amendment 6,,,No,413
+Cass,39 BELTON W1,Constitutional Amendment 6,,,Yes,573
+Cass,39 BELTON W1,Constitutional Amendment 6,,,No,302
+Cass,40 BELTON W2,Constitutional Amendment 6,,,Yes,466
+Cass,40 BELTON W2,Constitutional Amendment 6,,,No,328
+Cass,41 BELTON W2,Constitutional Amendment 6,,,Yes,440
+Cass,41 BELTON W2,Constitutional Amendment 6,,,No,214
+Cass,42 BELTON W3,Constitutional Amendment 6,,,Yes,621
+Cass,42 BELTON W3,Constitutional Amendment 6,,,No,356
+Cass,43 BELTON W3,Constitutional Amendment 6,,,Yes,264
+Cass,43 BELTON W3,Constitutional Amendment 6,,,No,158
+Cass,44 BELTON W4,Constitutional Amendment 6,,,Yes,683
+Cass,44 BELTON W4,Constitutional Amendment 6,,,No,333
+Cass,45 BELTON W4,Constitutional Amendment 6,,,Yes,325
+Cass,45 BELTON W4,Constitutional Amendment 6,,,No,169
+Cass,46 EAST CREEK,Constitutional Amendment 6,,,Yes,295
+Cass,46 EAST CREEK,Constitutional Amendment 6,,,No,269
+Cass,47 RAYMORE W1,Constitutional Amendment 6,,,Yes,1128
+Cass,47 RAYMORE W1,Constitutional Amendment 6,,,No,628
+Cass,Absentee,Constitutional Amendment 6,,,Yes,5669
+Cass,Absentee,Constitutional Amendment 6,,,No,3101
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 7,,,Yes,542
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 7,,,No,524
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 7,,,Yes,400
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 7,,,No,433
+Cass,7 DREXEL,Constitutional Amendment 7,,,Yes,189
+Cass,7 DREXEL,Constitutional Amendment 7,,,No,168
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 7,,,Yes,401
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 7,,,No,426
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 7,,,Yes,461
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 7,,,No,451
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 7,,,Yes,323
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 7,,,No,335
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 7,,,Yes,274
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 7,,,No,250
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 7,,,Yes,256
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 7,,,No,253
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 7,,,Yes,327
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 7,,,No,365
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 7,,,Yes,288
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 7,,,No,326
+Cass,19 POLK,Constitutional Amendment 7,,,Yes,364
+Cass,19 POLK,Constitutional Amendment 7,,,No,398
+Cass,20 PLEASANT HILL,Constitutional Amendment 7,,,Yes,475
+Cass,20 PLEASANT HILL,Constitutional Amendment 7,,,No,433
+Cass,21 PLEASANT HILL,Constitutional Amendment 7,,,Yes,475
+Cass,21 PLEASANT HILL,Constitutional Amendment 7,,,No,425
+Cass,22 PLEASANT HILL,Constitutional Amendment 7,,,Yes,297
+Cass,22 PLEASANT HILL,Constitutional Amendment 7,,,No,350
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 7,,,Yes,195
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 7,,,No,208
+Cass,24 PECULIAR RURAL,Constitutional Amendment 7,,,Yes,310
+Cass,24 PECULIAR RURAL,Constitutional Amendment 7,,,No,271
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 7,,,Yes,495
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 7,,,No,477
+Cass,26 W PECULIAR CITY,Constitutional Amendment 7,,,Yes,802
+Cass,26 W PECULIAR CITY,Constitutional Amendment 7,,,No,922
+Cass,27 UNION,Constitutional Amendment 7,,,Yes,297
+Cass,27 UNION,Constitutional Amendment 7,,,No,368
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 7,,,Yes,419
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 7,,,No,330
+Cass,29 WINNEBAGO,Constitutional Amendment 7,,,Yes,844
+Cass,29 WINNEBAGO,Constitutional Amendment 7,,,No,843
+Cass,30 RAYMORE RURAL,Constitutional Amendment 7,,,Yes,262
+Cass,30 RAYMORE RURAL,Constitutional Amendment 7,,,No,264
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 7,,,Yes,365
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 7,,,No,395
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 7,,,Yes,353
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 7,,,No,413
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 7,,,Yes,360
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 7,,,No,452
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 7,,,Yes,896
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 7,,,No,1001
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 7,,,Yes,464
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 7,,,No,571
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 7,,,Yes,421
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 7,,,No,284
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 7,,,Yes,156
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 7,,,No,205
+Cass,38 BELTON W1,Constitutional Amendment 7,,,Yes,434
+Cass,38 BELTON W1,Constitutional Amendment 7,,,No,530
+Cass,39 BELTON W1,Constitutional Amendment 7,,,Yes,350
+Cass,39 BELTON W1,Constitutional Amendment 7,,,No,521
+Cass,40 BELTON W2,Constitutional Amendment 7,,,Yes,336
+Cass,40 BELTON W2,Constitutional Amendment 7,,,No,454
+Cass,41 BELTON W2,Constitutional Amendment 7,,,Yes,309
+Cass,41 BELTON W2,Constitutional Amendment 7,,,No,345
+Cass,42 BELTON W3,Constitutional Amendment 7,,,Yes,399
+Cass,42 BELTON W3,Constitutional Amendment 7,,,No,571
+Cass,43 BELTON W3,Constitutional Amendment 7,,,Yes,185
+Cass,43 BELTON W3,Constitutional Amendment 7,,,No,233
+Cass,44 BELTON W4,Constitutional Amendment 7,,,Yes,451
+Cass,44 BELTON W4,Constitutional Amendment 7,,,No,562
+Cass,45 BELTON W4,Constitutional Amendment 7,,,Yes,200
+Cass,45 BELTON W4,Constitutional Amendment 7,,,No,295
+Cass,46 EAST CREEK,Constitutional Amendment 7,,,Yes,276
+Cass,46 EAST CREEK,Constitutional Amendment 7,,,No,282
+Cass,47 RAYMORE W1,Constitutional Amendment 7,,,Yes,720
+Cass,47 RAYMORE W1,Constitutional Amendment 7,,,No,1023
+Cass,Absentee,Constitutional Amendment 7,,,Yes,3444
+Cass,Absentee,Constitutional Amendment 7,,,No,5337
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 8,,,Yes,682
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Constitutional Amendment 8,,,No,383
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 8,,,Yes,537
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Constitutional Amendment 8,,,No,305
+Cass,7 DREXEL,Constitutional Amendment 8,,,Yes,220
+Cass,7 DREXEL,Constitutional Amendment 8,,,No,137
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 8,,,Yes,525
+Cass,8 W DOLAN / 9 DOLAN,Constitutional Amendment 8,,,No,304
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 8,,,Yes,599
+Cass,10 GRAND RIVER RURAL,Constitutional Amendment 8,,,No,312
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 8,,,Yes,416
+Cass,11 HARRISONVILLE W1,Constitutional Amendment 8,,,No,244
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 8,,,Yes,335
+Cass,12 HARRISONVILLE W2,Constitutional Amendment 8,,,No,189
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 8,,,Yes,320
+Cass,13 HARRISONVILLE W3,Constitutional Amendment 8,,,No,189
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 8,,,Yes,390
+Cass,14 HARRISONVILLE W4,Constitutional Amendment 8,,,No,303
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 8,,,Yes,372
+Cass,16 E LYNNE / 18 GUNN CITY,Constitutional Amendment 8,,,No,241
+Cass,19 POLK,Constitutional Amendment 8,,,Yes,490
+Cass,19 POLK,Constitutional Amendment 8,,,No,272
+Cass,20 PLEASANT HILL,Constitutional Amendment 8,,,Yes,593
+Cass,20 PLEASANT HILL,Constitutional Amendment 8,,,No,322
+Cass,21 PLEASANT HILL,Constitutional Amendment 8,,,Yes,564
+Cass,21 PLEASANT HILL,Constitutional Amendment 8,,,No,340
+Cass,22 PLEASANT HILL,Constitutional Amendment 8,,,Yes,372
+Cass,22 PLEASANT HILL,Constitutional Amendment 8,,,No,280
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 8,,,Yes,269
+Cass,23 PLEASANT HILL RURAL,Constitutional Amendment 8,,,No,134
+Cass,24 PECULIAR RURAL,Constitutional Amendment 8,,,Yes,376
+Cass,24 PECULIAR RURAL,Constitutional Amendment 8,,,No,213
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 8,,,Yes,625
+Cass,25 W PECULIAR RURAL,Constitutional Amendment 8,,,No,343
+Cass,26 W PECULIAR CITY,Constitutional Amendment 8,,,Yes,998
+Cass,26 W PECULIAR CITY,Constitutional Amendment 8,,,No,732
+Cass,27 UNION,Constitutional Amendment 8,,,Yes,393
+Cass,27 UNION,Constitutional Amendment 8,,,No,271
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 8,,,Yes,485
+Cass,28 BIG CREEK RURAL,Constitutional Amendment 8,,,No,265
+Cass,29 WINNEBAGO,Constitutional Amendment 8,,,Yes,1077
+Cass,29 WINNEBAGO,Constitutional Amendment 8,,,No,614
+Cass,30 RAYMORE RURAL,Constitutional Amendment 8,,,Yes,322
+Cass,30 RAYMORE RURAL,Constitutional Amendment 8,,,No,207
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 8,,,Yes,454
+Cass,31 RAYMORE WARD 3,Constitutional Amendment 8,,,No,297
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 8,,,Yes,444
+Cass,32 RAYMORE WARD 2,Constitutional Amendment 8,,,No,320
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 8,,,Yes,447
+Cass,33 RAYMORE WARD 2,Constitutional Amendment 8,,,No,362
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 8,,,Yes,1041
+Cass,34 RAYMORE WARD 3/4,Constitutional Amendment 8,,,No,854
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 8,,,Yes,575
+Cass,35 RAYMORE WARD 4,Constitutional Amendment 8,,,No,466
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 8,,,Yes,498
+Cass,36 MT. PLEASANT RURAL,Constitutional Amendment 8,,,No,202
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 8,,,Yes,224
+Cass,37 PLEASANT PRAIRIE,Constitutional Amendment 8,,,No,139
+Cass,38 BELTON W1,Constitutional Amendment 8,,,Yes,548
+Cass,38 BELTON W1,Constitutional Amendment 8,,,No,419
+Cass,39 BELTON W1,Constitutional Amendment 8,,,Yes,452
+Cass,39 BELTON W1,Constitutional Amendment 8,,,No,423
+Cass,40 BELTON W2,Constitutional Amendment 8,,,Yes,403
+Cass,40 BELTON W2,Constitutional Amendment 8,,,No,383
+Cass,41 BELTON W2,Constitutional Amendment 8,,,Yes,343
+Cass,41 BELTON W2,Constitutional Amendment 8,,,No,305
+Cass,42 BELTON W3,Constitutional Amendment 8,,,Yes,495
+Cass,42 BELTON W3,Constitutional Amendment 8,,,No,485
+Cass,43 BELTON W3,Constitutional Amendment 8,,,Yes,230
+Cass,43 BELTON W3,Constitutional Amendment 8,,,No,193
+Cass,44 BELTON W4,Constitutional Amendment 8,,,Yes,503
+Cass,44 BELTON W4,Constitutional Amendment 8,,,No,504
+Cass,45 BELTON W4,Constitutional Amendment 8,,,Yes,240
+Cass,45 BELTON W4,Constitutional Amendment 8,,,No,256
+Cass,46 EAST CREEK,Constitutional Amendment 8,,,Yes,359
+Cass,46 EAST CREEK,Constitutional Amendment 8,,,No,206
+Cass,47 RAYMORE W1,Constitutional Amendment 8,,,Yes,892
+Cass,47 RAYMORE W1,Constitutional Amendment 8,,,No,855
+Cass,Absentee,Constitutional Amendment 8,,,Yes,4482
+Cass,Absentee,Constitutional Amendment 8,,,No,4276
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Proposition A,,,Yes,558
+Cass,"1 SHERMAN, 2 DAYTON, 3 GC, 15 CBG, 17 INDEX",Proposition A,,,No,518
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Proposition A,,,Yes,425
+Cass,4 AUSTIN / 5 ARCHIE / 6 EVERTT,Proposition A,,,No,408
+Cass,7 DREXEL,Proposition A,,,Yes,191
+Cass,7 DREXEL,Proposition A,,,No,170
+Cass,8 W DOLAN / 9 DOLAN,Proposition A,,,Yes,441
+Cass,8 W DOLAN / 9 DOLAN,Proposition A,,,No,385
+Cass,10 GRAND RIVER RURAL,Proposition A,,,Yes,503
+Cass,10 GRAND RIVER RURAL,Proposition A,,,No,399
+Cass,11 HARRISONVILLE W1,Proposition A,,,Yes,349
+Cass,11 HARRISONVILLE W1,Proposition A,,,No,319
+Cass,12 HARRISONVILLE W2,Proposition A,,,Yes,251
+Cass,12 HARRISONVILLE W2,Proposition A,,,No,273
+Cass,13 HARRISONVILLE W3,Proposition A,,,Yes,243
+Cass,13 HARRISONVILLE W3,Proposition A,,,No,265
+Cass,14 HARRISONVILLE W4,Proposition A,,,Yes,304
+Cass,14 HARRISONVILLE W4,Proposition A,,,No,379
+Cass,16 E LYNNE / 18 GUNN CITY,Proposition A,,,Yes,330
+Cass,16 E LYNNE / 18 GUNN CITY,Proposition A,,,No,284
+Cass,19 POLK,Proposition A,,,Yes,391
+Cass,19 POLK,Proposition A,,,No,369
+Cass,20 PLEASANT HILL,Proposition A,,,Yes,478
+Cass,20 PLEASANT HILL,Proposition A,,,No,431
+Cass,21 PLEASANT HILL,Proposition A,,,Yes,442
+Cass,21 PLEASANT HILL,Proposition A,,,No,451
+Cass,22 PLEASANT HILL,Proposition A,,,Yes,281
+Cass,22 PLEASANT HILL,Proposition A,,,No,363
+Cass,23 PLEASANT HILL RURAL,Proposition A,,,Yes,210
+Cass,23 PLEASANT HILL RURAL,Proposition A,,,No,193
+Cass,24 PECULIAR RURAL,Proposition A,,,Yes,320
+Cass,24 PECULIAR RURAL,Proposition A,,,No,266
+Cass,25 W PECULIAR RURAL,Proposition A,,,Yes,516
+Cass,25 W PECULIAR RURAL,Proposition A,,,No,455
+Cass,26 W PECULIAR CITY,Proposition A,,,Yes,767
+Cass,26 W PECULIAR CITY,Proposition A,,,No,951
+Cass,27 UNION,Proposition A,,,Yes,342
+Cass,27 UNION,Proposition A,,,No,315
+Cass,28 BIG CREEK RURAL,Proposition A,,,Yes,425
+Cass,28 BIG CREEK RURAL,Proposition A,,,No,312
+Cass,29 WINNEBAGO,Proposition A,,,Yes,878
+Cass,29 WINNEBAGO,Proposition A,,,No,812
+Cass,30 RAYMORE RURAL,Proposition A,,,Yes,257
+Cass,30 RAYMORE RURAL,Proposition A,,,No,272
+Cass,31 RAYMORE WARD 3,Proposition A,,,Yes,354
+Cass,31 RAYMORE WARD 3,Proposition A,,,No,406
+Cass,32 RAYMORE WARD 2,Proposition A,,,Yes,334
+Cass,32 RAYMORE WARD 2,Proposition A,,,No,426
+Cass,33 RAYMORE WARD 2,Proposition A,,,Yes,357
+Cass,33 RAYMORE WARD 2,Proposition A,,,No,456
+Cass,34 RAYMORE WARD 3/4,Proposition A,,,Yes,830
+Cass,34 RAYMORE WARD 3/4,Proposition A,,,No,1058
+Cass,35 RAYMORE WARD 4,Proposition A,,,Yes,446
+Cass,35 RAYMORE WARD 4,Proposition A,,,No,589
+Cass,36 MT. PLEASANT RURAL,Proposition A,,,Yes,412
+Cass,36 MT. PLEASANT RURAL,Proposition A,,,No,285
+Cass,37 PLEASANT PRAIRIE,Proposition A,,,Yes,169
+Cass,37 PLEASANT PRAIRIE,Proposition A,,,No,192
+Cass,38 BELTON W1,Proposition A,,,Yes,413
+Cass,38 BELTON W1,Proposition A,,,No,550
+Cass,39 BELTON W1,Proposition A,,,Yes,317
+Cass,39 BELTON W1,Proposition A,,,No,556
+Cass,40 BELTON W2,Proposition A,,,Yes,313
+Cass,40 BELTON W2,Proposition A,,,No,475
+Cass,41 BELTON W2,Proposition A,,,Yes,255
+Cass,41 BELTON W2,Proposition A,,,No,394
+Cass,42 BELTON W3,Proposition A,,,Yes,380
+Cass,42 BELTON W3,Proposition A,,,No,598
+Cass,43 BELTON W3,Proposition A,,,Yes,159
+Cass,43 BELTON W3,Proposition A,,,No,262
+Cass,44 BELTON W4,Proposition A,,,Yes,378
+Cass,44 BELTON W4,Proposition A,,,No,625
+Cass,45 BELTON W4,Proposition A,,,Yes,180
+Cass,45 BELTON W4,Proposition A,,,No,313
+Cass,46 EAST CREEK,Proposition A,,,Yes,273
+Cass,46 EAST CREEK,Proposition A,,,No,289
+Cass,47 RAYMORE W1,Proposition A,,,Yes,690
+Cass,47 RAYMORE W1,Proposition A,,,No,1056
+Cass,Absentee,Proposition A,,,Yes,3183
+Cass,Absentee,Proposition A,,,No,5611
+Cass,7 DREXEL,Question: Drexel,,,Yes,145
+Cass,7 DREXEL,Question: Drexel,,,No,69
+Cass,Absentee,Question: Drexel,,,Yes,2
+Cass,Absentee,Question: Drexel,,,No,4
+Cass,29 WINNEBAGO,Question: Lee'S Summit,,,Yes,335
+Cass,29 WINNEBAGO,Question: Lee'S Summit,,,No,622
+Cass,Absentee,Question: Lee'S Summit,,,Yes,279
+Cass,Absentee,Question: Lee'S Summit,,,No,348

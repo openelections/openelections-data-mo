@@ -1,1 +1,4 @@
 *.pyc
+.paddleocr_token
+sources/
+.DS_Store

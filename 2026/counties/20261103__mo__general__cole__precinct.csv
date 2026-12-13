@@ -1,0 +1,1467 @@
+county,precinct,office,district,party,candidate,votes
+Cole,Ward 1 Precinct 1,State Auditor,,REP,Scott Fitzpatrick,243
+Cole,Ward 1 Precinct 1,State Auditor,,DEM,Quentin Wilson,371
+Cole,Ward 1 Precinct 1,State Auditor,,LIB,Dustin Coffell,48
+Cole,Ward 1 Precinct 1,State Auditor,,WI,Write-Ins,1
+Cole,Ward 1 Precinct 2,State Auditor,,REP,Scott Fitzpatrick,437
+Cole,Ward 1 Precinct 2,State Auditor,,DEM,Quentin Wilson,315
+Cole,Ward 1 Precinct 2,State Auditor,,LIB,Dustin Coffell,24
+Cole,Ward 1 Precinct 2,State Auditor,,WI,Write-Ins,1
+Cole,Ward 1 Precinct 3,State Auditor,,REP,Scott Fitzpatrick,517
+Cole,Ward 1 Precinct 3,State Auditor,,DEM,Quentin Wilson,260
+Cole,Ward 1 Precinct 3,State Auditor,,LIB,Dustin Coffell,24
+Cole,Ward 1 Precinct 3,State Auditor,,WI,Write-Ins,0
+Cole,Ward 2 Precinct 1,State Auditor,,REP,Scott Fitzpatrick,143
+Cole,Ward 2 Precinct 1,State Auditor,,DEM,Quentin Wilson,217
+Cole,Ward 2 Precinct 1,State Auditor,,LIB,Dustin Coffell,20
+Cole,Ward 2 Precinct 1,State Auditor,,WI,Write-Ins,0
+Cole,Ward 2 Precinct 2,State Auditor,,REP,Scott Fitzpatrick,309
+Cole,Ward 2 Precinct 2,State Auditor,,DEM,Quentin Wilson,317
+Cole,Ward 2 Precinct 2,State Auditor,,LIB,Dustin Coffell,26
+Cole,Ward 2 Precinct 2,State Auditor,,WI,Write-Ins,0
+Cole,Ward 2 Precinct 3,State Auditor,,REP,Scott Fitzpatrick,223
+Cole,Ward 2 Precinct 3,State Auditor,,DEM,Quentin Wilson,208
+Cole,Ward 2 Precinct 3,State Auditor,,LIB,Dustin Coffell,17
+Cole,Ward 2 Precinct 3,State Auditor,,WI,Write-Ins,1
+Cole,Ward 3 Precinct 1,State Auditor,,REP,Scott Fitzpatrick,530
+Cole,Ward 3 Precinct 1,State Auditor,,DEM,Quentin Wilson,363
+Cole,Ward 3 Precinct 1,State Auditor,,LIB,Dustin Coffell,26
+Cole,Ward 3 Precinct 1,State Auditor,,WI,Write-Ins,1
+Cole,Ward 3 Precinct 2,State Auditor,,REP,Scott Fitzpatrick,438
+Cole,Ward 3 Precinct 2,State Auditor,,DEM,Quentin Wilson,307
+Cole,Ward 3 Precinct 2,State Auditor,,LIB,Dustin Coffell,43
+Cole,Ward 3 Precinct 2,State Auditor,,WI,Write-Ins,0
+Cole,Ward 3 Precinct 3,State Auditor,,REP,Scott Fitzpatrick,582
+Cole,Ward 3 Precinct 3,State Auditor,,DEM,Quentin Wilson,385
+Cole,Ward 3 Precinct 3,State Auditor,,LIB,Dustin Coffell,39
+Cole,Ward 3 Precinct 3,State Auditor,,WI,Write-Ins,2
+Cole,Ward 4 Precinct 1,State Auditor,,REP,Scott Fitzpatrick,813
+Cole,Ward 4 Precinct 1,State Auditor,,DEM,Quentin Wilson,515
+Cole,Ward 4 Precinct 1,State Auditor,,LIB,Dustin Coffell,37
+Cole,Ward 4 Precinct 1,State Auditor,,WI,Write-Ins,1
+Cole,Ward 4 Precinct 2,State Auditor,,REP,Scott Fitzpatrick,928
+Cole,Ward 4 Precinct 2,State Auditor,,DEM,Quentin Wilson,481
+Cole,Ward 4 Precinct 2,State Auditor,,LIB,Dustin Coffell,38
+Cole,Ward 4 Precinct 2,State Auditor,,WI,Write-Ins,0
+Cole,Ward 5 Precinct 1,State Auditor,,REP,Scott Fitzpatrick,474
+Cole,Ward 5 Precinct 1,State Auditor,,DEM,Quentin Wilson,462
+Cole,Ward 5 Precinct 1,State Auditor,,LIB,Dustin Coffell,36
+Cole,Ward 5 Precinct 1,State Auditor,,WI,Write-Ins,0
+Cole,Ward 5 Precinct 2,State Auditor,,REP,Scott Fitzpatrick,487
+Cole,Ward 5 Precinct 2,State Auditor,,DEM,Quentin Wilson,302
+Cole,Ward 5 Precinct 2,State Auditor,,LIB,Dustin Coffell,35
+Cole,Ward 5 Precinct 2,State Auditor,,WI,Write-Ins,1
+Cole,Ward 5 Precinct 3,State Auditor,,REP,Scott Fitzpatrick,202
+Cole,Ward 5 Precinct 3,State Auditor,,DEM,Quentin Wilson,130
+Cole,Ward 5 Precinct 3,State Auditor,,LIB,Dustin Coffell,10
+Cole,Ward 5 Precinct 3,State Auditor,,WI,Write-Ins,0
+Cole,CLARK / BRAZITO,State Auditor,,REP,Scott Fitzpatrick,637
+Cole,CLARK / BRAZITO,State Auditor,,DEM,Quentin Wilson,144
+Cole,CLARK / BRAZITO,State Auditor,,LIB,Dustin Coffell,15
+Cole,CLARK / BRAZITO,State Auditor,,WI,Write-Ins,0
+Cole,CLARK / EUGENE,State Auditor,,REP,Scott Fitzpatrick,416
+Cole,CLARK / EUGENE,State Auditor,,DEM,Quentin Wilson,91
+Cole,CLARK / EUGENE,State Auditor,,LIB,Dustin Coffell,10
+Cole,CLARK / EUGENE,State Auditor,,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,State Auditor,,REP,Scott Fitzpatrick,802
+Cole,JEFFERSON / APACHE FLATS,State Auditor,,DEM,Quentin Wilson,492
+Cole,JEFFERSON / APACHE FLATS,State Auditor,,LIB,Dustin Coffell,40
+Cole,JEFFERSON / APACHE FLATS,State Auditor,,WI,Write-Ins,1
+Cole,JEFFERSON / CC GENERAL,State Auditor,,REP,Scott Fitzpatrick,703
+Cole,JEFFERSON / CC GENERAL,State Auditor,,DEM,Quentin Wilson,302
+Cole,JEFFERSON / CC GENERAL,State Auditor,,LIB,Dustin Coffell,41
+Cole,JEFFERSON / CC GENERAL,State Auditor,,WI,Write-Ins,1
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Auditor,,REP,Scott Fitzpatrick,176
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Auditor,,DEM,Quentin Wilson,85
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Auditor,,LIB,Dustin Coffell,5
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Auditor,,WI,Write-Ins,0
+Cole,JEFFERSON / JC FAIRGROUNDS,State Auditor,,REP,Scott Fitzpatrick,606
+Cole,JEFFERSON / JC FAIRGROUNDS,State Auditor,,DEM,Quentin Wilson,383
+Cole,JEFFERSON / JC FAIRGROUNDS,State Auditor,,LIB,Dustin Coffell,27
+Cole,JEFFERSON / JC FAIRGROUNDS,State Auditor,,WI,Write-Ins,0
+Cole,JEFFERSON / SCOTT STATION,State Auditor,,REP,Scott Fitzpatrick,858
+Cole,JEFFERSON / SCOTT STATION,State Auditor,,DEM,Quentin Wilson,353
+Cole,JEFFERSON / SCOTT STATION,State Auditor,,LIB,Dustin Coffell,33
+Cole,JEFFERSON / SCOTT STATION,State Auditor,,WI,Write-Ins,1
+Cole,LIBERTY / TAOS,State Auditor,,REP,Scott Fitzpatrick,1153
+Cole,LIBERTY / TAOS,State Auditor,,DEM,Quentin Wilson,311
+Cole,LIBERTY / TAOS,State Auditor,,LIB,Dustin Coffell,37
+Cole,LIBERTY / TAOS,State Auditor,,WI,Write-Ins,0
+Cole,MARION / CENTERTOWN,State Auditor,,REP,Scott Fitzpatrick,358
+Cole,MARION / CENTERTOWN,State Auditor,,DEM,Quentin Wilson,102
+Cole,MARION / CENTERTOWN,State Auditor,,LIB,Dustin Coffell,24
+Cole,MARION / CENTERTOWN,State Auditor,,WI,Write-Ins,0
+Cole,MARION / ST. MARTINS,State Auditor,,REP,Scott Fitzpatrick,806
+Cole,MARION / ST. MARTINS,State Auditor,,DEM,Quentin Wilson,235
+Cole,MARION / ST. MARTINS,State Auditor,,LIB,Dustin Coffell,35
+Cole,MARION / ST. MARTINS,State Auditor,,WI,Write-Ins,1
+Cole,MOREAU / LOHMAN,State Auditor,,REP,Scott Fitzpatrick,299
+Cole,MOREAU / LOHMAN,State Auditor,,DEM,Quentin Wilson,74
+Cole,MOREAU / LOHMAN,State Auditor,,LIB,Dustin Coffell,4
+Cole,MOREAU / LOHMAN,State Auditor,,WI,Write-Ins,0
+Cole,MOREAU / RUSSELLVILLE,State Auditor,,REP,Scott Fitzpatrick,471
+Cole,MOREAU / RUSSELLVILLE,State Auditor,,DEM,Quentin Wilson,130
+Cole,MOREAU / RUSSELLVILLE,State Auditor,,LIB,Dustin Coffell,18
+Cole,MOREAU / RUSSELLVILLE,State Auditor,,WI,Write-Ins,2
+Cole,OSAGE / ST. THOMAS,State Auditor,,REP,Scott Fitzpatrick,303
+Cole,OSAGE / ST. THOMAS,State Auditor,,DEM,Quentin Wilson,52
+Cole,OSAGE / ST. THOMAS,State Auditor,,LIB,Dustin Coffell,10
+Cole,OSAGE / ST. THOMAS,State Auditor,,WI,Write-Ins,0
+Cole,OSAGE / WARDSVILLE,State Auditor,,REP,Scott Fitzpatrick,1053
+Cole,OSAGE / WARDSVILLE,State Auditor,,DEM,Quentin Wilson,222
+Cole,OSAGE / WARDSVILLE,State Auditor,,LIB,Dustin Coffell,29
+Cole,OSAGE / WARDSVILLE,State Auditor,,WI,Write-Ins,1
+Cole,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,2367
+Cole,ABSENTEE,State Auditor,,DEM,Quentin Wilson,2584
+Cole,ABSENTEE,State Auditor,,LIB,Dustin Coffell,80
+Cole,ABSENTEE,State Auditor,,WI,Write-Ins,3
+Cole,Ward 1 Precinct 1,U.S. House,3,REP,Bob Onder,222
+Cole,Ward 1 Precinct 1,U.S. House,3,DEM,Bethany E Mann,397
+Cole,Ward 1 Precinct 1,U.S. House,3,LIB,Jim Higgins,37
+Cole,Ward 1 Precinct 1,U.S. House,3,WI,Write-Ins,4
+Cole,Ward 1 Precinct 2,U.S. House,3,REP,Bob Onder,403
+Cole,Ward 1 Precinct 2,U.S. House,3,DEM,Bethany E Mann,347
+Cole,Ward 1 Precinct 2,U.S. House,3,LIB,Jim Higgins,24
+Cole,Ward 1 Precinct 2,U.S. House,3,WI,Write-Ins,1
+Cole,Ward 1 Precinct 3,U.S. House,3,REP,Bob Onder,478
+Cole,Ward 1 Precinct 3,U.S. House,3,DEM,Bethany E Mann,290
+Cole,Ward 1 Precinct 3,U.S. House,3,LIB,Jim Higgins,32
+Cole,Ward 1 Precinct 3,U.S. House,3,WI,Write-Ins,0
+Cole,Ward 2 Precinct 1,U.S. House,3,REP,Bob Onder,124
+Cole,Ward 2 Precinct 1,U.S. House,3,DEM,Bethany E Mann,232
+Cole,Ward 2 Precinct 1,U.S. House,3,LIB,Jim Higgins,18
+Cole,Ward 2 Precinct 1,U.S. House,3,WI,Write-Ins,1
+Cole,Ward 2 Precinct 2,U.S. House,3,REP,Bob Onder,290
+Cole,Ward 2 Precinct 2,U.S. House,3,DEM,Bethany E Mann,329
+Cole,Ward 2 Precinct 2,U.S. House,3,LIB,Jim Higgins,33
+Cole,Ward 2 Precinct 2,U.S. House,3,WI,Write-Ins,0
+Cole,Ward 2 Precinct 3,U.S. House,3,REP,Bob Onder,205
+Cole,Ward 2 Precinct 3,U.S. House,3,DEM,Bethany E Mann,224
+Cole,Ward 2 Precinct 3,U.S. House,3,LIB,Jim Higgins,19
+Cole,Ward 2 Precinct 3,U.S. House,3,WI,Write-Ins,1
+Cole,Ward 3 Precinct 1,U.S. House,3,REP,Bob Onder,485
+Cole,Ward 3 Precinct 1,U.S. House,3,DEM,Bethany E Mann,394
+Cole,Ward 3 Precinct 1,U.S. House,3,LIB,Jim Higgins,35
+Cole,Ward 3 Precinct 1,U.S. House,3,WI,Write-Ins,0
+Cole,Ward 3 Precinct 2,U.S. House,3,REP,Bob Onder,403
+Cole,Ward 3 Precinct 2,U.S. House,3,DEM,Bethany E Mann,350
+Cole,Ward 3 Precinct 2,U.S. House,3,LIB,Jim Higgins,36
+Cole,Ward 3 Precinct 2,U.S. House,3,WI,Write-Ins,0
+Cole,Ward 3 Precinct 3,U.S. House,3,REP,Bob Onder,535
+Cole,Ward 3 Precinct 3,U.S. House,3,DEM,Bethany E Mann,423
+Cole,Ward 3 Precinct 3,U.S. House,3,LIB,Jim Higgins,40
+Cole,Ward 3 Precinct 3,U.S. House,3,WI,Write-Ins,2
+Cole,Ward 4 Precinct 1,U.S. House,3,REP,Bob Onder,751
+Cole,Ward 4 Precinct 1,U.S. House,3,DEM,Bethany E Mann,559
+Cole,Ward 4 Precinct 1,U.S. House,3,LIB,Jim Higgins,50
+Cole,Ward 4 Precinct 1,U.S. House,3,WI,Write-Ins,0
+Cole,Ward 4 Precinct 2,U.S. House,3,REP,Bob Onder,852
+Cole,Ward 4 Precinct 2,U.S. House,3,DEM,Bethany E Mann,532
+Cole,Ward 4 Precinct 2,U.S. House,3,LIB,Jim Higgins,50
+Cole,Ward 4 Precinct 2,U.S. House,3,WI,Write-Ins,1
+Cole,Ward 5 Precinct 1,U.S. House,3,REP,Bob Onder,424
+Cole,Ward 5 Precinct 1,U.S. House,3,DEM,Bethany E Mann,512
+Cole,Ward 5 Precinct 1,U.S. House,3,LIB,Jim Higgins,34
+Cole,Ward 5 Precinct 1,U.S. House,3,WI,Write-Ins,1
+Cole,Ward 5 Precinct 2,U.S. House,3,REP,Bob Onder,459
+Cole,Ward 5 Precinct 2,U.S. House,3,DEM,Bethany E Mann,341
+Cole,Ward 5 Precinct 2,U.S. House,3,LIB,Jim Higgins,29
+Cole,Ward 5 Precinct 2,U.S. House,3,WI,Write-Ins,0
+Cole,Ward 5 Precinct 3,U.S. House,3,REP,Bob Onder,183
+Cole,Ward 5 Precinct 3,U.S. House,3,DEM,Bethany E Mann,142
+Cole,Ward 5 Precinct 3,U.S. House,3,LIB,Jim Higgins,14
+Cole,Ward 5 Precinct 3,U.S. House,3,WI,Write-Ins,0
+Cole,CLARK / BRAZITO,U.S. House,3,REP,Bob Onder,617
+Cole,CLARK / BRAZITO,U.S. House,3,DEM,Bethany E Mann,155
+Cole,CLARK / BRAZITO,U.S. House,3,LIB,Jim Higgins,22
+Cole,CLARK / BRAZITO,U.S. House,3,WI,Write-Ins,0
+Cole,CLARK / EUGENE,U.S. House,3,REP,Bob Onder,405
+Cole,CLARK / EUGENE,U.S. House,3,DEM,Bethany E Mann,99
+Cole,CLARK / EUGENE,U.S. House,3,LIB,Jim Higgins,11
+Cole,CLARK / EUGENE,U.S. House,3,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,U.S. House,3,REP,Bob Onder,733
+Cole,JEFFERSON / APACHE FLATS,U.S. House,3,DEM,Bethany E Mann,531
+Cole,JEFFERSON / APACHE FLATS,U.S. House,3,LIB,Jim Higgins,63
+Cole,JEFFERSON / APACHE FLATS,U.S. House,3,WI,Write-Ins,3
+Cole,JEFFERSON / CC GENERAL,U.S. House,3,REP,Bob Onder,686
+Cole,JEFFERSON / CC GENERAL,U.S. House,3,DEM,Bethany E Mann,326
+Cole,JEFFERSON / CC GENERAL,U.S. House,3,LIB,Jim Higgins,37
+Cole,JEFFERSON / CC GENERAL,U.S. House,3,WI,Write-Ins,0
+Cole,JEFFERSON / EXPRESSWAY RENTALS,U.S. House,3,REP,Bob Onder,159
+Cole,JEFFERSON / EXPRESSWAY RENTALS,U.S. House,3,DEM,Bethany E Mann,95
+Cole,JEFFERSON / EXPRESSWAY RENTALS,U.S. House,3,LIB,Jim Higgins,11
+Cole,JEFFERSON / EXPRESSWAY RENTALS,U.S. House,3,WI,Write-Ins,0
+Cole,JEFFERSON / JC FAIRGROUNDS,U.S. House,3,REP,Bob Onder,572
+Cole,JEFFERSON / JC FAIRGROUNDS,U.S. House,3,DEM,Bethany E Mann,408
+Cole,JEFFERSON / JC FAIRGROUNDS,U.S. House,3,LIB,Jim Higgins,30
+Cole,JEFFERSON / JC FAIRGROUNDS,U.S. House,3,WI,Write-Ins,1
+Cole,JEFFERSON / SCOTT STATION,U.S. House,3,REP,Bob Onder,806
+Cole,JEFFERSON / SCOTT STATION,U.S. House,3,DEM,Bethany E Mann,403
+Cole,JEFFERSON / SCOTT STATION,U.S. House,3,LIB,Jim Higgins,34
+Cole,JEFFERSON / SCOTT STATION,U.S. House,3,WI,Write-Ins,0
+Cole,LIBERTY / TAOS,U.S. House,3,REP,Bob Onder,1069
+Cole,LIBERTY / TAOS,U.S. House,3,DEM,Bethany E Mann,367
+Cole,LIBERTY / TAOS,U.S. House,3,LIB,Jim Higgins,50
+Cole,LIBERTY / TAOS,U.S. House,3,WI,Write-Ins,3
+Cole,MARION / CENTERTOWN,U.S. House,3,REP,Bob Onder,351
+Cole,MARION / CENTERTOWN,U.S. House,3,DEM,Bethany E Mann,112
+Cole,MARION / CENTERTOWN,U.S. House,3,LIB,Jim Higgins,23
+Cole,MARION / CENTERTOWN,U.S. House,3,WI,Write-Ins,0
+Cole,MARION / ST. MARTINS,U.S. House,3,REP,Bob Onder,776
+Cole,MARION / ST. MARTINS,U.S. House,3,DEM,Bethany E Mann,255
+Cole,MARION / ST. MARTINS,U.S. House,3,LIB,Jim Higgins,41
+Cole,MARION / ST. MARTINS,U.S. House,3,WI,Write-Ins,2
+Cole,MOREAU / LOHMAN,U.S. House,3,REP,Bob Onder,286
+Cole,MOREAU / LOHMAN,U.S. House,3,DEM,Bethany E Mann,77
+Cole,MOREAU / LOHMAN,U.S. House,3,LIB,Jim Higgins,14
+Cole,MOREAU / LOHMAN,U.S. House,3,WI,Write-Ins,0
+Cole,MOREAU / RUSSELLVILLE,U.S. House,3,REP,Bob Onder,445
+Cole,MOREAU / RUSSELLVILLE,U.S. House,3,DEM,Bethany E Mann,144
+Cole,MOREAU / RUSSELLVILLE,U.S. House,3,LIB,Jim Higgins,26
+Cole,MOREAU / RUSSELLVILLE,U.S. House,3,WI,Write-Ins,1
+Cole,OSAGE / ST. THOMAS,U.S. House,3,REP,Bob Onder,284
+Cole,OSAGE / ST. THOMAS,U.S. House,3,DEM,Bethany E Mann,67
+Cole,OSAGE / ST. THOMAS,U.S. House,3,LIB,Jim Higgins,14
+Cole,OSAGE / ST. THOMAS,U.S. House,3,WI,Write-Ins,0
+Cole,OSAGE / WARDSVILLE,U.S. House,3,REP,Bob Onder,992
+Cole,OSAGE / WARDSVILLE,U.S. House,3,DEM,Bethany E Mann,264
+Cole,OSAGE / WARDSVILLE,U.S. House,3,LIB,Jim Higgins,40
+Cole,OSAGE / WARDSVILLE,U.S. House,3,WI,Write-Ins,3
+Cole,ABSENTEE,U.S. House,3,REP,Bob Onder,2216
+Cole,ABSENTEE,U.S. House,3,DEM,Bethany E Mann,2710
+Cole,ABSENTEE,U.S. House,3,LIB,Jim Higgins,111
+Cole,ABSENTEE,U.S. House,3,WI,Write-Ins,6
+Cole,Ward 1 Precinct 1,State Senate,6,REP,Jake Vogel,256
+Cole,Ward 1 Precinct 1,State Senate,6,DEM,J. Don Salcedo,398
+Cole,Ward 1 Precinct 1,State Senate,6,WI,Write-Ins,3
+Cole,Ward 1 Precinct 2,State Senate,6,REP,Jake Vogel,424
+Cole,Ward 1 Precinct 2,State Senate,6,DEM,J. Don Salcedo,348
+Cole,Ward 1 Precinct 2,State Senate,6,WI,Write-Ins,3
+Cole,Ward 1 Precinct 3,State Senate,6,REP,Jake Vogel,513
+Cole,Ward 1 Precinct 3,State Senate,6,DEM,J. Don Salcedo,295
+Cole,Ward 1 Precinct 3,State Senate,6,WI,Write-Ins,0
+Cole,Ward 2 Precinct 1,State Senate,6,REP,Jake Vogel,138
+Cole,Ward 2 Precinct 1,State Senate,6,DEM,J. Don Salcedo,235
+Cole,Ward 2 Precinct 1,State Senate,6,WI,Write-Ins,1
+Cole,Ward 2 Precinct 2,State Senate,6,REP,Jake Vogel,323
+Cole,Ward 2 Precinct 2,State Senate,6,DEM,J. Don Salcedo,320
+Cole,Ward 2 Precinct 2,State Senate,6,WI,Write-Ins,2
+Cole,Ward 2 Precinct 3,State Senate,6,REP,Jake Vogel,227
+Cole,Ward 2 Precinct 3,State Senate,6,DEM,J. Don Salcedo,215
+Cole,Ward 2 Precinct 3,State Senate,6,WI,Write-Ins,4
+Cole,Ward 3 Precinct 1,State Senate,6,REP,Jake Vogel,540
+Cole,Ward 3 Precinct 1,State Senate,6,DEM,J. Don Salcedo,382
+Cole,Ward 3 Precinct 1,State Senate,6,WI,Write-Ins,0
+Cole,Ward 3 Precinct 2,State Senate,6,REP,Jake Vogel,439
+Cole,Ward 3 Precinct 2,State Senate,6,DEM,J. Don Salcedo,347
+Cole,Ward 3 Precinct 2,State Senate,6,WI,Write-Ins,3
+Cole,Ward 3 Precinct 3,State Senate,6,REP,Jake Vogel,601
+Cole,Ward 3 Precinct 3,State Senate,6,DEM,J. Don Salcedo,402
+Cole,Ward 3 Precinct 3,State Senate,6,WI,Write-Ins,4
+Cole,Ward 4 Precinct 1,State Senate,6,REP,Jake Vogel,813
+Cole,Ward 4 Precinct 1,State Senate,6,DEM,J. Don Salcedo,530
+Cole,Ward 4 Precinct 1,State Senate,6,WI,Write-Ins,3
+Cole,Ward 4 Precinct 2,State Senate,6,REP,Jake Vogel,918
+Cole,Ward 4 Precinct 2,State Senate,6,DEM,J. Don Salcedo,520
+Cole,Ward 4 Precinct 2,State Senate,6,WI,Write-Ins,2
+Cole,Ward 5 Precinct 1,State Senate,6,REP,Jake Vogel,493
+Cole,Ward 5 Precinct 1,State Senate,6,DEM,J. Don Salcedo,482
+Cole,Ward 5 Precinct 1,State Senate,6,WI,Write-Ins,2
+Cole,Ward 5 Precinct 2,State Senate,6,REP,Jake Vogel,491
+Cole,Ward 5 Precinct 2,State Senate,6,DEM,J. Don Salcedo,337
+Cole,Ward 5 Precinct 2,State Senate,6,WI,Write-Ins,0
+Cole,Ward 5 Precinct 3,State Senate,6,REP,Jake Vogel,206
+Cole,Ward 5 Precinct 3,State Senate,6,DEM,J. Don Salcedo,136
+Cole,Ward 5 Precinct 3,State Senate,6,WI,Write-Ins,0
+Cole,CLARK / BRAZITO,State Senate,6,REP,Jake Vogel,637
+Cole,CLARK / BRAZITO,State Senate,6,DEM,J. Don Salcedo,158
+Cole,CLARK / BRAZITO,State Senate,6,WI,Write-Ins,2
+Cole,CLARK / EUGENE,State Senate,6,REP,Jake Vogel,430
+Cole,CLARK / EUGENE,State Senate,6,DEM,J. Don Salcedo,88
+Cole,CLARK / EUGENE,State Senate,6,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,State Senate,6,REP,Jake Vogel,777
+Cole,JEFFERSON / APACHE FLATS,State Senate,6,DEM,J. Don Salcedo,547
+Cole,JEFFERSON / APACHE FLATS,State Senate,6,WI,Write-Ins,6
+Cole,JEFFERSON / CC GENERAL,State Senate,6,REP,Jake Vogel,720
+Cole,JEFFERSON / CC GENERAL,State Senate,6,DEM,J. Don Salcedo,318
+Cole,JEFFERSON / CC GENERAL,State Senate,6,WI,Write-Ins,2
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Senate,6,REP,Jake Vogel,170
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Senate,6,DEM,J. Don Salcedo,96
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State Senate,6,WI,Write-Ins,0
+Cole,JEFFERSON / JC FAIRGROUNDS,State Senate,6,REP,Jake Vogel,607
+Cole,JEFFERSON / JC FAIRGROUNDS,State Senate,6,DEM,J. Don Salcedo,398
+Cole,JEFFERSON / JC FAIRGROUNDS,State Senate,6,WI,Write-Ins,4
+Cole,JEFFERSON / SCOTT STATION,State Senate,6,REP,Jake Vogel,853
+Cole,JEFFERSON / SCOTT STATION,State Senate,6,DEM,J. Don Salcedo,397
+Cole,JEFFERSON / SCOTT STATION,State Senate,6,WI,Write-Ins,2
+Cole,LIBERTY / TAOS,State Senate,6,REP,Jake Vogel,1131
+Cole,LIBERTY / TAOS,State Senate,6,DEM,J. Don Salcedo,360
+Cole,LIBERTY / TAOS,State Senate,6,WI,Write-Ins,4
+Cole,MARION / CENTERTOWN,State Senate,6,REP,Jake Vogel,359
+Cole,MARION / CENTERTOWN,State Senate,6,DEM,J. Don Salcedo,123
+Cole,MARION / CENTERTOWN,State Senate,6,WI,Write-Ins,0
+Cole,MARION / ST. MARTINS,State Senate,6,REP,Jake Vogel,807
+Cole,MARION / ST. MARTINS,State Senate,6,DEM,J. Don Salcedo,270
+Cole,MARION / ST. MARTINS,State Senate,6,WI,Write-Ins,4
+Cole,MOREAU / LOHMAN,State Senate,6,REP,Jake Vogel,303
+Cole,MOREAU / LOHMAN,State Senate,6,DEM,J. Don Salcedo,75
+Cole,MOREAU / LOHMAN,State Senate,6,WI,Write-Ins,1
+Cole,MOREAU / RUSSELLVILLE,State Senate,6,REP,Jake Vogel,464
+Cole,MOREAU / RUSSELLVILLE,State Senate,6,DEM,J. Don Salcedo,152
+Cole,MOREAU / RUSSELLVILLE,State Senate,6,WI,Write-Ins,2
+Cole,OSAGE / ST. THOMAS,State Senate,6,REP,Jake Vogel,284
+Cole,OSAGE / ST. THOMAS,State Senate,6,DEM,J. Don Salcedo,75
+Cole,OSAGE / ST. THOMAS,State Senate,6,WI,Write-Ins,3
+Cole,OSAGE / WARDSVILLE,State Senate,6,REP,Jake Vogel,1035
+Cole,OSAGE / WARDSVILLE,State Senate,6,DEM,J. Don Salcedo,276
+Cole,OSAGE / WARDSVILLE,State Senate,6,WI,Write-Ins,3
+Cole,ABSENTEE,State Senate,6,REP,Jake Vogel,2348
+Cole,ABSENTEE,State Senate,6,DEM,J. Don Salcedo,2663
+Cole,ABSENTEE,State Senate,6,WI,Write-Ins,12
+Cole,Ward 3 Precinct 3,State House,59,REP,Carrie Tergin,50
+Cole,Ward 3 Precinct 3,State House,59,DEM,Becky Kroll,34
+Cole,Ward 3 Precinct 3,State House,59,WI,Write-Ins,3
+Cole,Ward 4 Precinct 1,State House,59,REP,Carrie Tergin,3
+Cole,Ward 4 Precinct 1,State House,59,DEM,Becky Kroll,8
+Cole,Ward 4 Precinct 1,State House,59,WI,Write-Ins,0
+Cole,Ward 4 Precinct 2,State House,59,REP,Carrie Tergin,920
+Cole,Ward 4 Precinct 2,State House,59,DEM,Becky Kroll,503
+Cole,Ward 4 Precinct 2,State House,59,WI,Write-Ins,4
+Cole,Ward 5 Precinct 3,State House,59,REP,Carrie Tergin,1
+Cole,Ward 5 Precinct 3,State House,59,DEM,Becky Kroll,0
+Cole,Ward 5 Precinct 3,State House,59,WI,Write-Ins,0
+Cole,CLARK / BRAZITO,State House,59,REP,Carrie Tergin,597
+Cole,CLARK / BRAZITO,State House,59,DEM,Becky Kroll,180
+Cole,CLARK / BRAZITO,State House,59,WI,Write-Ins,3
+Cole,CLARK / EUGENE,State House,59,REP,Carrie Tergin,398
+Cole,CLARK / EUGENE,State House,59,DEM,Becky Kroll,107
+Cole,CLARK / EUGENE,State House,59,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,State House,59,REP,Carrie Tergin,775
+Cole,JEFFERSON / APACHE FLATS,State House,59,DEM,Becky Kroll,549
+Cole,JEFFERSON / APACHE FLATS,State House,59,WI,Write-Ins,7
+Cole,JEFFERSON / CC GENERAL,State House,59,REP,Carrie Tergin,700
+Cole,JEFFERSON / CC GENERAL,State House,59,DEM,Becky Kroll,332
+Cole,JEFFERSON / CC GENERAL,State House,59,WI,Write-Ins,5
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State House,59,REP,Carrie Tergin,157
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State House,59,DEM,Becky Kroll,104
+Cole,JEFFERSON / EXPRESSWAY RENTALS,State House,59,WI,Write-Ins,3
+Cole,JEFFERSON / JC FAIRGROUNDS,State House,59,REP,Carrie Tergin,609
+Cole,JEFFERSON / JC FAIRGROUNDS,State House,59,DEM,Becky Kroll,400
+Cole,JEFFERSON / JC FAIRGROUNDS,State House,59,WI,Write-Ins,2
+Cole,JEFFERSON / SCOTT STATION,State House,59,REP,Carrie Tergin,802
+Cole,JEFFERSON / SCOTT STATION,State House,59,DEM,Becky Kroll,427
+Cole,JEFFERSON / SCOTT STATION,State House,59,WI,Write-Ins,5
+Cole,LIBERTY / TAOS,State House,59,REP,Carrie Tergin,1069
+Cole,LIBERTY / TAOS,State House,59,DEM,Becky Kroll,413
+Cole,LIBERTY / TAOS,State House,59,WI,Write-Ins,12
+Cole,MARION / CENTERTOWN,State House,59,REP,Carrie Tergin,338
+Cole,MARION / CENTERTOWN,State House,59,DEM,Becky Kroll,141
+Cole,MARION / CENTERTOWN,State House,59,WI,Write-Ins,2
+Cole,MARION / ST. MARTINS,State House,59,REP,Carrie Tergin,757
+Cole,MARION / ST. MARTINS,State House,59,DEM,Becky Kroll,310
+Cole,MARION / ST. MARTINS,State House,59,WI,Write-Ins,6
+Cole,MOREAU / LOHMAN,State House,59,REP,Carrie Tergin,285
+Cole,MOREAU / LOHMAN,State House,59,DEM,Becky Kroll,95
+Cole,MOREAU / LOHMAN,State House,59,WI,Write-Ins,0
+Cole,MOREAU / RUSSELLVILLE,State House,59,REP,Carrie Tergin,423
+Cole,MOREAU / RUSSELLVILLE,State House,59,DEM,Becky Kroll,181
+Cole,MOREAU / RUSSELLVILLE,State House,59,WI,Write-Ins,5
+Cole,OSAGE / ST. THOMAS,State House,59,REP,Carrie Tergin,268
+Cole,OSAGE / ST. THOMAS,State House,59,DEM,Becky Kroll,96
+Cole,OSAGE / ST. THOMAS,State House,59,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,State House,59,REP,Carrie Tergin,980
+Cole,OSAGE / WARDSVILLE,State House,59,DEM,Becky Kroll,313
+Cole,OSAGE / WARDSVILLE,State House,59,WI,Write-Ins,4
+Cole,ABSENTEE,State House,59,REP,Carrie Tergin,1335
+Cole,ABSENTEE,State House,59,DEM,Becky Kroll,1104
+Cole,ABSENTEE,State House,59,WI,Write-Ins,6
+Cole,Ward 1 Precinct 1,State House,60,REP,Shane Kampeter,235
+Cole,Ward 1 Precinct 1,State House,60,DEM,Suzanne Luther,420
+Cole,Ward 1 Precinct 1,State House,60,WI,Write-Ins,3
+Cole,Ward 1 Precinct 2,State House,60,REP,Shane Kampeter,418
+Cole,Ward 1 Precinct 2,State House,60,DEM,Suzanne Luther,363
+Cole,Ward 1 Precinct 2,State House,60,WI,Write-Ins,1
+Cole,Ward 1 Precinct 3,State House,60,REP,Shane Kampeter,520
+Cole,Ward 1 Precinct 3,State House,60,DEM,Suzanne Luther,294
+Cole,Ward 1 Precinct 3,State House,60,WI,Write-Ins,1
+Cole,Ward 2 Precinct 1,State House,60,REP,Shane Kampeter,136
+Cole,Ward 2 Precinct 1,State House,60,DEM,Suzanne Luther,240
+Cole,Ward 2 Precinct 1,State House,60,WI,Write-Ins,0
+Cole,Ward 2 Precinct 2,State House,60,REP,Shane Kampeter,303
+Cole,Ward 2 Precinct 2,State House,60,DEM,Suzanne Luther,353
+Cole,Ward 2 Precinct 2,State House,60,WI,Write-Ins,0
+Cole,Ward 2 Precinct 3,State House,60,REP,Shane Kampeter,217
+Cole,Ward 2 Precinct 3,State House,60,DEM,Suzanne Luther,230
+Cole,Ward 2 Precinct 3,State House,60,WI,Write-Ins,1
+Cole,Ward 3 Precinct 1,State House,60,REP,Shane Kampeter,508
+Cole,Ward 3 Precinct 1,State House,60,DEM,Suzanne Luther,421
+Cole,Ward 3 Precinct 1,State House,60,WI,Write-Ins,0
+Cole,Ward 3 Precinct 2,State House,60,REP,Shane Kampeter,424
+Cole,Ward 3 Precinct 2,State House,60,DEM,Suzanne Luther,364
+Cole,Ward 3 Precinct 2,State House,60,WI,Write-Ins,4
+Cole,Ward 3 Precinct 3,State House,60,REP,Shane Kampeter,495
+Cole,Ward 3 Precinct 3,State House,60,DEM,Suzanne Luther,424
+Cole,Ward 3 Precinct 3,State House,60,WI,Write-Ins,1
+Cole,Ward 4 Precinct 1,State House,60,REP,Shane Kampeter,759
+Cole,Ward 4 Precinct 1,State House,60,DEM,Suzanne Luther,599
+Cole,Ward 4 Precinct 1,State House,60,WI,Write-Ins,0
+Cole,Ward 5 Precinct 1,State House,60,REP,Shane Kampeter,442
+Cole,Ward 5 Precinct 1,State House,60,DEM,Suzanne Luther,533
+Cole,Ward 5 Precinct 1,State House,60,WI,Write-Ins,3
+Cole,Ward 5 Precinct 2,State House,60,REP,Shane Kampeter,476
+Cole,Ward 5 Precinct 2,State House,60,DEM,Suzanne Luther,363
+Cole,Ward 5 Precinct 2,State House,60,WI,Write-Ins,0
+Cole,Ward 5 Precinct 3,State House,60,REP,Shane Kampeter,187
+Cole,Ward 5 Precinct 3,State House,60,DEM,Suzanne Luther,153
+Cole,Ward 5 Precinct 3,State House,60,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,State House,60,REP,Shane Kampeter,0
+Cole,OSAGE / WARDSVILLE,State House,60,DEM,Suzanne Luther,0
+Cole,OSAGE / WARDSVILLE,State House,60,WI,Write-Ins,0
+Cole,ABSENTEE,State House,60,REP,Shane Kampeter,1023
+Cole,ABSENTEE,State House,60,DEM,Suzanne Luther,1586
+Cole,ABSENTEE,State House,60,WI,Write-Ins,2
+Cole,Ward 1 Precinct 1,Circuit Judge,19 Division 2,REP,Daniel Green,430
+Cole,Ward 1 Precinct 1,Circuit Judge,19 Division 2,WI,Write-Ins,46
+Cole,Ward 1 Precinct 2,Circuit Judge,19 Division 2,REP,Daniel Green,577
+Cole,Ward 1 Precinct 2,Circuit Judge,19 Division 2,WI,Write-Ins,34
+Cole,Ward 1 Precinct 3,Circuit Judge,19 Division 2,REP,Daniel Green,656
+Cole,Ward 1 Precinct 3,Circuit Judge,19 Division 2,WI,Write-Ins,12
+Cole,Ward 2 Precinct 1,Circuit Judge,19 Division 2,REP,Daniel Green,245
+Cole,Ward 2 Precinct 1,Circuit Judge,19 Division 2,WI,Write-Ins,25
+Cole,Ward 2 Precinct 2,Circuit Judge,19 Division 2,REP,Daniel Green,429
+Cole,Ward 2 Precinct 2,Circuit Judge,19 Division 2,WI,Write-Ins,18
+Cole,Ward 2 Precinct 3,Circuit Judge,19 Division 2,REP,Daniel Green,333
+Cole,Ward 2 Precinct 3,Circuit Judge,19 Division 2,WI,Write-Ins,25
+Cole,Ward 3 Precinct 1,Circuit Judge,19 Division 2,REP,Daniel Green,666
+Cole,Ward 3 Precinct 1,Circuit Judge,19 Division 2,WI,Write-Ins,13
+Cole,Ward 3 Precinct 2,Circuit Judge,19 Division 2,REP,Daniel Green,590
+Cole,Ward 3 Precinct 2,Circuit Judge,19 Division 2,WI,Write-Ins,25
+Cole,Ward 3 Precinct 3,Circuit Judge,19 Division 2,REP,Daniel Green,764
+Cole,Ward 3 Precinct 3,Circuit Judge,19 Division 2,WI,Write-Ins,26
+Cole,Ward 4 Precinct 1,Circuit Judge,19 Division 2,REP,Daniel Green,1046
+Cole,Ward 4 Precinct 1,Circuit Judge,19 Division 2,WI,Write-Ins,38
+Cole,Ward 4 Precinct 2,Circuit Judge,19 Division 2,REP,Daniel Green,1120
+Cole,Ward 4 Precinct 2,Circuit Judge,19 Division 2,WI,Write-Ins,29
+Cole,Ward 5 Precinct 1,Circuit Judge,19 Division 2,REP,Daniel Green,720
+Cole,Ward 5 Precinct 1,Circuit Judge,19 Division 2,WI,Write-Ins,33
+Cole,Ward 5 Precinct 2,Circuit Judge,19 Division 2,REP,Daniel Green,639
+Cole,Ward 5 Precinct 2,Circuit Judge,19 Division 2,WI,Write-Ins,19
+Cole,Ward 5 Precinct 3,Circuit Judge,19 Division 2,REP,Daniel Green,270
+Cole,Ward 5 Precinct 3,Circuit Judge,19 Division 2,WI,Write-Ins,6
+Cole,CLARK / BRAZITO,Circuit Judge,19 Division 2,REP,Daniel Green,661
+Cole,CLARK / BRAZITO,Circuit Judge,19 Division 2,WI,Write-Ins,9
+Cole,CLARK / EUGENE,Circuit Judge,19 Division 2,REP,Daniel Green,434
+Cole,CLARK / EUGENE,Circuit Judge,19 Division 2,WI,Write-Ins,3
+Cole,JEFFERSON / APACHE FLATS,Circuit Judge,19 Division 2,REP,Daniel Green,1011
+Cole,JEFFERSON / APACHE FLATS,Circuit Judge,19 Division 2,WI,Write-Ins,42
+Cole,JEFFERSON / CC GENERAL,Circuit Judge,19 Division 2,REP,Daniel Green,827
+Cole,JEFFERSON / CC GENERAL,Circuit Judge,19 Division 2,WI,Write-Ins,25
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Circuit Judge,19 Division 2,REP,Daniel Green,203
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Circuit Judge,19 Division 2,WI,Write-Ins,6
+Cole,JEFFERSON / JC FAIRGROUNDS,Circuit Judge,19 Division 2,REP,Daniel Green,791
+Cole,JEFFERSON / JC FAIRGROUNDS,Circuit Judge,19 Division 2,WI,Write-Ins,29
+Cole,JEFFERSON / SCOTT STATION,Circuit Judge,19 Division 2,REP,Daniel Green,977
+Cole,JEFFERSON / SCOTT STATION,Circuit Judge,19 Division 2,WI,Write-Ins,32
+Cole,LIBERTY / TAOS,Circuit Judge,19 Division 2,REP,Daniel Green,1260
+Cole,LIBERTY / TAOS,Circuit Judge,19 Division 2,WI,Write-Ins,16
+Cole,MARION / CENTERTOWN,Circuit Judge,19 Division 2,REP,Daniel Green,403
+Cole,MARION / CENTERTOWN,Circuit Judge,19 Division 2,WI,Write-Ins,11
+Cole,MARION / ST. MARTINS,Circuit Judge,19 Division 2,REP,Daniel Green,887
+Cole,MARION / ST. MARTINS,Circuit Judge,19 Division 2,WI,Write-Ins,21
+Cole,MOREAU / LOHMAN,Circuit Judge,19 Division 2,REP,Daniel Green,320
+Cole,MOREAU / LOHMAN,Circuit Judge,19 Division 2,WI,Write-Ins,5
+Cole,MOREAU / RUSSELLVILLE,Circuit Judge,19 Division 2,REP,Daniel Green,520
+Cole,MOREAU / RUSSELLVILLE,Circuit Judge,19 Division 2,WI,Write-Ins,8
+Cole,OSAGE / ST. THOMAS,Circuit Judge,19 Division 2,REP,Daniel Green,322
+Cole,OSAGE / ST. THOMAS,Circuit Judge,19 Division 2,WI,Write-Ins,2
+Cole,OSAGE / WARDSVILLE,Circuit Judge,19 Division 2,REP,Daniel Green,1106
+Cole,OSAGE / WARDSVILLE,Circuit Judge,19 Division 2,WI,Write-Ins,13
+Cole,ABSENTEE,Circuit Judge,19 Division 2,REP,Daniel Green,3306
+Cole,ABSENTEE,Circuit Judge,19 Division 2,WI,Write-Ins,150
+Cole,Ward 1 Precinct 1,Circuit Judge,19 Division 3,REP,Cotton Walker,464
+Cole,Ward 1 Precinct 1,Circuit Judge,19 Division 3,WI,Write-Ins,32
+Cole,Ward 1 Precinct 2,Circuit Judge,19 Division 3,REP,Cotton Walker,625
+Cole,Ward 1 Precinct 2,Circuit Judge,19 Division 3,WI,Write-Ins,24
+Cole,Ward 1 Precinct 3,Circuit Judge,19 Division 3,REP,Cotton Walker,684
+Cole,Ward 1 Precinct 3,Circuit Judge,19 Division 3,WI,Write-Ins,10
+Cole,Ward 2 Precinct 1,Circuit Judge,19 Division 3,REP,Cotton Walker,266
+Cole,Ward 2 Precinct 1,Circuit Judge,19 Division 3,WI,Write-Ins,16
+Cole,Ward 2 Precinct 2,Circuit Judge,19 Division 3,REP,Cotton Walker,475
+Cole,Ward 2 Precinct 2,Circuit Judge,19 Division 3,WI,Write-Ins,12
+Cole,Ward 2 Precinct 3,Circuit Judge,19 Division 3,REP,Cotton Walker,342
+Cole,Ward 2 Precinct 3,Circuit Judge,19 Division 3,WI,Write-Ins,23
+Cole,Ward 3 Precinct 1,Circuit Judge,19 Division 3,REP,Cotton Walker,705
+Cole,Ward 3 Precinct 1,Circuit Judge,19 Division 3,WI,Write-Ins,11
+Cole,Ward 3 Precinct 2,Circuit Judge,19 Division 3,REP,Cotton Walker,618
+Cole,Ward 3 Precinct 2,Circuit Judge,19 Division 3,WI,Write-Ins,16
+Cole,Ward 3 Precinct 3,Circuit Judge,19 Division 3,REP,Cotton Walker,796
+Cole,Ward 3 Precinct 3,Circuit Judge,19 Division 3,WI,Write-Ins,23
+Cole,Ward 4 Precinct 1,Circuit Judge,19 Division 3,REP,Cotton Walker,1103
+Cole,Ward 4 Precinct 1,Circuit Judge,19 Division 3,WI,Write-Ins,36
+Cole,Ward 4 Precinct 2,Circuit Judge,19 Division 3,REP,Cotton Walker,1160
+Cole,Ward 4 Precinct 2,Circuit Judge,19 Division 3,WI,Write-Ins,28
+Cole,Ward 5 Precinct 1,Circuit Judge,19 Division 3,REP,Cotton Walker,779
+Cole,Ward 5 Precinct 1,Circuit Judge,19 Division 3,WI,Write-Ins,31
+Cole,Ward 5 Precinct 2,Circuit Judge,19 Division 3,REP,Cotton Walker,677
+Cole,Ward 5 Precinct 2,Circuit Judge,19 Division 3,WI,Write-Ins,17
+Cole,Ward 5 Precinct 3,Circuit Judge,19 Division 3,REP,Cotton Walker,280
+Cole,Ward 5 Precinct 3,Circuit Judge,19 Division 3,WI,Write-Ins,6
+Cole,CLARK / BRAZITO,Circuit Judge,19 Division 3,REP,Cotton Walker,688
+Cole,CLARK / BRAZITO,Circuit Judge,19 Division 3,WI,Write-Ins,7
+Cole,CLARK / EUGENE,Circuit Judge,19 Division 3,REP,Cotton Walker,443
+Cole,CLARK / EUGENE,Circuit Judge,19 Division 3,WI,Write-Ins,3
+Cole,JEFFERSON / APACHE FLATS,Circuit Judge,19 Division 3,REP,Cotton Walker,1059
+Cole,JEFFERSON / APACHE FLATS,Circuit Judge,19 Division 3,WI,Write-Ins,41
+Cole,JEFFERSON / CC GENERAL,Circuit Judge,19 Division 3,REP,Cotton Walker,855
+Cole,JEFFERSON / CC GENERAL,Circuit Judge,19 Division 3,WI,Write-Ins,21
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Circuit Judge,19 Division 3,REP,Cotton Walker,214
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Circuit Judge,19 Division 3,WI,Write-Ins,5
+Cole,JEFFERSON / JC FAIRGROUNDS,Circuit Judge,19 Division 3,REP,Cotton Walker,822
+Cole,JEFFERSON / JC FAIRGROUNDS,Circuit Judge,19 Division 3,WI,Write-Ins,25
+Cole,JEFFERSON / SCOTT STATION,Circuit Judge,19 Division 3,REP,Cotton Walker,1046
+Cole,JEFFERSON / SCOTT STATION,Circuit Judge,19 Division 3,WI,Write-Ins,22
+Cole,LIBERTY / TAOS,Circuit Judge,19 Division 3,REP,Cotton Walker,1283
+Cole,LIBERTY / TAOS,Circuit Judge,19 Division 3,WI,Write-Ins,15
+Cole,MARION / CENTERTOWN,Circuit Judge,19 Division 3,REP,Cotton Walker,415
+Cole,MARION / CENTERTOWN,Circuit Judge,19 Division 3,WI,Write-Ins,6
+Cole,MARION / ST. MARTINS,Circuit Judge,19 Division 3,REP,Cotton Walker,913
+Cole,MARION / ST. MARTINS,Circuit Judge,19 Division 3,WI,Write-Ins,16
+Cole,MOREAU / LOHMAN,Circuit Judge,19 Division 3,REP,Cotton Walker,328
+Cole,MOREAU / LOHMAN,Circuit Judge,19 Division 3,WI,Write-Ins,6
+Cole,MOREAU / RUSSELLVILLE,Circuit Judge,19 Division 3,REP,Cotton Walker,525
+Cole,MOREAU / RUSSELLVILLE,Circuit Judge,19 Division 3,WI,Write-Ins,6
+Cole,OSAGE / ST. THOMAS,Circuit Judge,19 Division 3,REP,Cotton Walker,328
+Cole,OSAGE / ST. THOMAS,Circuit Judge,19 Division 3,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,Circuit Judge,19 Division 3,REP,Cotton Walker,1128
+Cole,OSAGE / WARDSVILLE,Circuit Judge,19 Division 3,WI,Write-Ins,10
+Cole,ABSENTEE,Circuit Judge,19 Division 3,REP,Cotton Walker,3690
+Cole,ABSENTEE,Circuit Judge,19 Division 3,WI,Write-Ins,119
+Cole,Ward 1 Precinct 1,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,409
+Cole,Ward 1 Precinct 1,Associate Circuit Judge,19 Division 6,WI,Write-Ins,47
+Cole,Ward 1 Precinct 2,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,554
+Cole,Ward 1 Precinct 2,Associate Circuit Judge,19 Division 6,WI,Write-Ins,30
+Cole,Ward 1 Precinct 3,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,635
+Cole,Ward 1 Precinct 3,Associate Circuit Judge,19 Division 6,WI,Write-Ins,10
+Cole,Ward 2 Precinct 1,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,236
+Cole,Ward 2 Precinct 1,Associate Circuit Judge,19 Division 6,WI,Write-Ins,24
+Cole,Ward 2 Precinct 2,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,416
+Cole,Ward 2 Precinct 2,Associate Circuit Judge,19 Division 6,WI,Write-Ins,14
+Cole,Ward 2 Precinct 3,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,328
+Cole,Ward 2 Precinct 3,Associate Circuit Judge,19 Division 6,WI,Write-Ins,19
+Cole,Ward 3 Precinct 1,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,641
+Cole,Ward 3 Precinct 1,Associate Circuit Judge,19 Division 6,WI,Write-Ins,12
+Cole,Ward 3 Precinct 2,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,583
+Cole,Ward 3 Precinct 2,Associate Circuit Judge,19 Division 6,WI,Write-Ins,22
+Cole,Ward 3 Precinct 3,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,745
+Cole,Ward 3 Precinct 3,Associate Circuit Judge,19 Division 6,WI,Write-Ins,23
+Cole,Ward 4 Precinct 1,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,1040
+Cole,Ward 4 Precinct 1,Associate Circuit Judge,19 Division 6,WI,Write-Ins,31
+Cole,Ward 4 Precinct 2,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,1100
+Cole,Ward 4 Precinct 2,Associate Circuit Judge,19 Division 6,WI,Write-Ins,24
+Cole,Ward 5 Precinct 1,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,702
+Cole,Ward 5 Precinct 1,Associate Circuit Judge,19 Division 6,WI,Write-Ins,33
+Cole,Ward 5 Precinct 2,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,625
+Cole,Ward 5 Precinct 2,Associate Circuit Judge,19 Division 6,WI,Write-Ins,18
+Cole,Ward 5 Precinct 3,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,265
+Cole,Ward 5 Precinct 3,Associate Circuit Judge,19 Division 6,WI,Write-Ins,5
+Cole,CLARK / BRAZITO,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,651
+Cole,CLARK / BRAZITO,Associate Circuit Judge,19 Division 6,WI,Write-Ins,7
+Cole,CLARK / EUGENE,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,427
+Cole,CLARK / EUGENE,Associate Circuit Judge,19 Division 6,WI,Write-Ins,2
+Cole,JEFFERSON / APACHE FLATS,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,1001
+Cole,JEFFERSON / APACHE FLATS,Associate Circuit Judge,19 Division 6,WI,Write-Ins,35
+Cole,JEFFERSON / CC GENERAL,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,816
+Cole,JEFFERSON / CC GENERAL,Associate Circuit Judge,19 Division 6,WI,Write-Ins,24
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,204
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Associate Circuit Judge,19 Division 6,WI,Write-Ins,6
+Cole,JEFFERSON / JC FAIRGROUNDS,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,777
+Cole,JEFFERSON / JC FAIRGROUNDS,Associate Circuit Judge,19 Division 6,WI,Write-Ins,21
+Cole,JEFFERSON / SCOTT STATION,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,959
+Cole,JEFFERSON / SCOTT STATION,Associate Circuit Judge,19 Division 6,WI,Write-Ins,31
+Cole,LIBERTY / TAOS,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,1236
+Cole,LIBERTY / TAOS,Associate Circuit Judge,19 Division 6,WI,Write-Ins,11
+Cole,MARION / CENTERTOWN,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,392
+Cole,MARION / CENTERTOWN,Associate Circuit Judge,19 Division 6,WI,Write-Ins,9
+Cole,MARION / ST. MARTINS,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,866
+Cole,MARION / ST. MARTINS,Associate Circuit Judge,19 Division 6,WI,Write-Ins,19
+Cole,MOREAU / LOHMAN,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,318
+Cole,MOREAU / LOHMAN,Associate Circuit Judge,19 Division 6,WI,Write-Ins,4
+Cole,MOREAU / RUSSELLVILLE,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,511
+Cole,MOREAU / RUSSELLVILLE,Associate Circuit Judge,19 Division 6,WI,Write-Ins,9
+Cole,OSAGE / ST. THOMAS,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,310
+Cole,OSAGE / ST. THOMAS,Associate Circuit Judge,19 Division 6,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,1080
+Cole,OSAGE / WARDSVILLE,Associate Circuit Judge,19 Division 6,WI,Write-Ins,10
+Cole,ABSENTEE,Associate Circuit Judge,19 Division 6,REP,Joseph Shetler,3170
+Cole,ABSENTEE,Associate Circuit Judge,19 Division 6,WI,Write-Ins,146
+Cole,Ward 1 Precinct 1,Presiding Commissioner,,REP,Mike Bernskoetter,273
+Cole,Ward 1 Precinct 1,Presiding Commissioner,,IND,Chuck Steck,317
+Cole,Ward 1 Precinct 1,Presiding Commissioner,,WI,Write-Ins,4
+Cole,Ward 1 Precinct 2,Presiding Commissioner,,REP,Mike Bernskoetter,451
+Cole,Ward 1 Precinct 2,Presiding Commissioner,,IND,Chuck Steck,267
+Cole,Ward 1 Precinct 2,Presiding Commissioner,,WI,Write-Ins,10
+Cole,Ward 1 Precinct 3,Presiding Commissioner,,REP,Mike Bernskoetter,523
+Cole,Ward 1 Precinct 3,Presiding Commissioner,,IND,Chuck Steck,257
+Cole,Ward 1 Precinct 3,Presiding Commissioner,,WI,Write-Ins,2
+Cole,Ward 2 Precinct 1,Presiding Commissioner,,REP,Mike Bernskoetter,153
+Cole,Ward 2 Precinct 1,Presiding Commissioner,,IND,Chuck Steck,185
+Cole,Ward 2 Precinct 1,Presiding Commissioner,,WI,Write-Ins,3
+Cole,Ward 2 Precinct 2,Presiding Commissioner,,REP,Mike Bernskoetter,316
+Cole,Ward 2 Precinct 2,Presiding Commissioner,,IND,Chuck Steck,255
+Cole,Ward 2 Precinct 2,Presiding Commissioner,,WI,Write-Ins,8
+Cole,Ward 2 Precinct 3,Presiding Commissioner,,REP,Mike Bernskoetter,226
+Cole,Ward 2 Precinct 3,Presiding Commissioner,,IND,Chuck Steck,187
+Cole,Ward 2 Precinct 3,Presiding Commissioner,,WI,Write-Ins,4
+Cole,Ward 3 Precinct 1,Presiding Commissioner,,REP,Mike Bernskoetter,536
+Cole,Ward 3 Precinct 1,Presiding Commissioner,,IND,Chuck Steck,325
+Cole,Ward 3 Precinct 1,Presiding Commissioner,,WI,Write-Ins,2
+Cole,Ward 3 Precinct 2,Presiding Commissioner,,REP,Mike Bernskoetter,450
+Cole,Ward 3 Precinct 2,Presiding Commissioner,,IND,Chuck Steck,272
+Cole,Ward 3 Precinct 2,Presiding Commissioner,,WI,Write-Ins,5
+Cole,Ward 3 Precinct 3,Presiding Commissioner,,REP,Mike Bernskoetter,612
+Cole,Ward 3 Precinct 3,Presiding Commissioner,,IND,Chuck Steck,345
+Cole,Ward 3 Precinct 3,Presiding Commissioner,,WI,Write-Ins,3
+Cole,Ward 4 Precinct 1,Presiding Commissioner,,REP,Mike Bernskoetter,826
+Cole,Ward 4 Precinct 1,Presiding Commissioner,,IND,Chuck Steck,467
+Cole,Ward 4 Precinct 1,Presiding Commissioner,,WI,Write-Ins,7
+Cole,Ward 4 Precinct 2,Presiding Commissioner,,REP,Mike Bernskoetter,959
+Cole,Ward 4 Precinct 2,Presiding Commissioner,,IND,Chuck Steck,419
+Cole,Ward 4 Precinct 2,Presiding Commissioner,,WI,Write-Ins,4
+Cole,Ward 5 Precinct 1,Presiding Commissioner,,REP,Mike Bernskoetter,525
+Cole,Ward 5 Precinct 1,Presiding Commissioner,,IND,Chuck Steck,386
+Cole,Ward 5 Precinct 1,Presiding Commissioner,,WI,Write-Ins,13
+Cole,Ward 5 Precinct 2,Presiding Commissioner,,REP,Mike Bernskoetter,517
+Cole,Ward 5 Precinct 2,Presiding Commissioner,,IND,Chuck Steck,268
+Cole,Ward 5 Precinct 2,Presiding Commissioner,,WI,Write-Ins,2
+Cole,Ward 5 Precinct 3,Presiding Commissioner,,REP,Mike Bernskoetter,207
+Cole,Ward 5 Precinct 3,Presiding Commissioner,,IND,Chuck Steck,120
+Cole,Ward 5 Precinct 3,Presiding Commissioner,,WI,Write-Ins,1
+Cole,CLARK / BRAZITO,Presiding Commissioner,,REP,Mike Bernskoetter,562
+Cole,CLARK / BRAZITO,Presiding Commissioner,,IND,Chuck Steck,223
+Cole,CLARK / BRAZITO,Presiding Commissioner,,WI,Write-Ins,1
+Cole,CLARK / EUGENE,Presiding Commissioner,,REP,Mike Bernskoetter,393
+Cole,CLARK / EUGENE,Presiding Commissioner,,IND,Chuck Steck,112
+Cole,CLARK / EUGENE,Presiding Commissioner,,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,Presiding Commissioner,,REP,Mike Bernskoetter,833
+Cole,JEFFERSON / APACHE FLATS,Presiding Commissioner,,IND,Chuck Steck,431
+Cole,JEFFERSON / APACHE FLATS,Presiding Commissioner,,WI,Write-Ins,10
+Cole,JEFFERSON / CC GENERAL,Presiding Commissioner,,REP,Mike Bernskoetter,711
+Cole,JEFFERSON / CC GENERAL,Presiding Commissioner,,IND,Chuck Steck,295
+Cole,JEFFERSON / CC GENERAL,Presiding Commissioner,,WI,Write-Ins,4
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Presiding Commissioner,,REP,Mike Bernskoetter,166
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Presiding Commissioner,,IND,Chuck Steck,93
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Presiding Commissioner,,WI,Write-Ins,0
+Cole,JEFFERSON / JC FAIRGROUNDS,Presiding Commissioner,,REP,Mike Bernskoetter,633
+Cole,JEFFERSON / JC FAIRGROUNDS,Presiding Commissioner,,IND,Chuck Steck,333
+Cole,JEFFERSON / JC FAIRGROUNDS,Presiding Commissioner,,WI,Write-Ins,4
+Cole,JEFFERSON / SCOTT STATION,Presiding Commissioner,,REP,Mike Bernskoetter,778
+Cole,JEFFERSON / SCOTT STATION,Presiding Commissioner,,IND,Chuck Steck,412
+Cole,JEFFERSON / SCOTT STATION,Presiding Commissioner,,WI,Write-Ins,4
+Cole,LIBERTY / TAOS,Presiding Commissioner,,REP,Mike Bernskoetter,1052
+Cole,LIBERTY / TAOS,Presiding Commissioner,,IND,Chuck Steck,430
+Cole,LIBERTY / TAOS,Presiding Commissioner,,WI,Write-Ins,3
+Cole,MARION / CENTERTOWN,Presiding Commissioner,,REP,Mike Bernskoetter,293
+Cole,MARION / CENTERTOWN,Presiding Commissioner,,IND,Chuck Steck,188
+Cole,MARION / CENTERTOWN,Presiding Commissioner,,WI,Write-Ins,1
+Cole,MARION / ST. MARTINS,Presiding Commissioner,,REP,Mike Bernskoetter,693
+Cole,MARION / ST. MARTINS,Presiding Commissioner,,IND,Chuck Steck,360
+Cole,MARION / ST. MARTINS,Presiding Commissioner,,WI,Write-Ins,2
+Cole,MOREAU / LOHMAN,Presiding Commissioner,,REP,Mike Bernskoetter,270
+Cole,MOREAU / LOHMAN,Presiding Commissioner,,IND,Chuck Steck,103
+Cole,MOREAU / LOHMAN,Presiding Commissioner,,WI,Write-Ins,0
+Cole,MOREAU / RUSSELLVILLE,Presiding Commissioner,,REP,Mike Bernskoetter,421
+Cole,MOREAU / RUSSELLVILLE,Presiding Commissioner,,IND,Chuck Steck,178
+Cole,MOREAU / RUSSELLVILLE,Presiding Commissioner,,WI,Write-Ins,0
+Cole,OSAGE / ST. THOMAS,Presiding Commissioner,,REP,Mike Bernskoetter,254
+Cole,OSAGE / ST. THOMAS,Presiding Commissioner,,IND,Chuck Steck,106
+Cole,OSAGE / ST. THOMAS,Presiding Commissioner,,WI,Write-Ins,0
+Cole,OSAGE / WARDSVILLE,Presiding Commissioner,,REP,Mike Bernskoetter,919
+Cole,OSAGE / WARDSVILLE,Presiding Commissioner,,IND,Chuck Steck,374
+Cole,OSAGE / WARDSVILLE,Presiding Commissioner,,WI,Write-Ins,2
+Cole,ABSENTEE,Presiding Commissioner,,REP,Mike Bernskoetter,2555
+Cole,ABSENTEE,Presiding Commissioner,,IND,Chuck Steck,2119
+Cole,ABSENTEE,Presiding Commissioner,,WI,Write-Ins,27
+Cole,Ward 1 Precinct 1,County Clerk,,REP,Dave Griffith,425
+Cole,Ward 1 Precinct 1,County Clerk,,WI,Write-Ins,49
+Cole,Ward 1 Precinct 2,County Clerk,,REP,Dave Griffith,579
+Cole,Ward 1 Precinct 2,County Clerk,,WI,Write-Ins,31
+Cole,Ward 1 Precinct 3,County Clerk,,REP,Dave Griffith,648
+Cole,Ward 1 Precinct 3,County Clerk,,WI,Write-Ins,10
+Cole,Ward 2 Precinct 1,County Clerk,,REP,Dave Griffith,240
+Cole,Ward 2 Precinct 1,County Clerk,,WI,Write-Ins,21
+Cole,Ward 2 Precinct 2,County Clerk,,REP,Dave Griffith,426
+Cole,Ward 2 Precinct 2,County Clerk,,WI,Write-Ins,16
+Cole,Ward 2 Precinct 3,County Clerk,,REP,Dave Griffith,337
+Cole,Ward 2 Precinct 3,County Clerk,,WI,Write-Ins,17
+Cole,Ward 3 Precinct 1,County Clerk,,REP,Dave Griffith,664
+Cole,Ward 3 Precinct 1,County Clerk,,WI,Write-Ins,12
+Cole,Ward 3 Precinct 2,County Clerk,,REP,Dave Griffith,594
+Cole,Ward 3 Precinct 2,County Clerk,,WI,Write-Ins,22
+Cole,Ward 3 Precinct 3,County Clerk,,REP,Dave Griffith,771
+Cole,Ward 3 Precinct 3,County Clerk,,WI,Write-Ins,23
+Cole,Ward 4 Precinct 1,County Clerk,,REP,Dave Griffith,1063
+Cole,Ward 4 Precinct 1,County Clerk,,WI,Write-Ins,33
+Cole,Ward 4 Precinct 2,County Clerk,,REP,Dave Griffith,1119
+Cole,Ward 4 Precinct 2,County Clerk,,WI,Write-Ins,23
+Cole,Ward 5 Precinct 1,County Clerk,,REP,Dave Griffith,714
+Cole,Ward 5 Precinct 1,County Clerk,,WI,Write-Ins,34
+Cole,Ward 5 Precinct 2,County Clerk,,REP,Dave Griffith,640
+Cole,Ward 5 Precinct 2,County Clerk,,WI,Write-Ins,18
+Cole,Ward 5 Precinct 3,County Clerk,,REP,Dave Griffith,267
+Cole,Ward 5 Precinct 3,County Clerk,,WI,Write-Ins,9
+Cole,CLARK / BRAZITO,County Clerk,,REP,Dave Griffith,675
+Cole,CLARK / BRAZITO,County Clerk,,WI,Write-Ins,2
+Cole,CLARK / EUGENE,County Clerk,,REP,Dave Griffith,434
+Cole,CLARK / EUGENE,County Clerk,,WI,Write-Ins,1
+Cole,JEFFERSON / APACHE FLATS,County Clerk,,REP,Dave Griffith,1027
+Cole,JEFFERSON / APACHE FLATS,County Clerk,,WI,Write-Ins,35
+Cole,JEFFERSON / CC GENERAL,County Clerk,,REP,Dave Griffith,825
+Cole,JEFFERSON / CC GENERAL,County Clerk,,WI,Write-Ins,20
+Cole,JEFFERSON / EXPRESSWAY RENTALS,County Clerk,,REP,Dave Griffith,196
+Cole,JEFFERSON / EXPRESSWAY RENTALS,County Clerk,,WI,Write-Ins,7
+Cole,JEFFERSON / JC FAIRGROUNDS,County Clerk,,REP,Dave Griffith,792
+Cole,JEFFERSON / JC FAIRGROUNDS,County Clerk,,WI,Write-Ins,25
+Cole,JEFFERSON / SCOTT STATION,County Clerk,,REP,Dave Griffith,986
+Cole,JEFFERSON / SCOTT STATION,County Clerk,,WI,Write-Ins,28
+Cole,LIBERTY / TAOS,County Clerk,,REP,Dave Griffith,1265
+Cole,LIBERTY / TAOS,County Clerk,,WI,Write-Ins,11
+Cole,MARION / CENTERTOWN,County Clerk,,REP,Dave Griffith,399
+Cole,MARION / CENTERTOWN,County Clerk,,WI,Write-Ins,7
+Cole,MARION / ST. MARTINS,County Clerk,,REP,Dave Griffith,884
+Cole,MARION / ST. MARTINS,County Clerk,,WI,Write-Ins,19
+Cole,MOREAU / LOHMAN,County Clerk,,REP,Dave Griffith,324
+Cole,MOREAU / LOHMAN,County Clerk,,WI,Write-Ins,4
+Cole,MOREAU / RUSSELLVILLE,County Clerk,,REP,Dave Griffith,520
+Cole,MOREAU / RUSSELLVILLE,County Clerk,,WI,Write-Ins,7
+Cole,OSAGE / ST. THOMAS,County Clerk,,REP,Dave Griffith,318
+Cole,OSAGE / ST. THOMAS,County Clerk,,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,County Clerk,,REP,Dave Griffith,1112
+Cole,OSAGE / WARDSVILLE,County Clerk,,WI,Write-Ins,10
+Cole,ABSENTEE,County Clerk,,REP,Dave Griffith,3304
+Cole,ABSENTEE,County Clerk,,WI,Write-Ins,133
+Cole,Ward 1 Precinct 1,Circuit Clerk,,REP,Mark Eichholz,416
+Cole,Ward 1 Precinct 1,Circuit Clerk,,WI,Write-Ins,46
+Cole,Ward 1 Precinct 2,Circuit Clerk,,REP,Mark Eichholz,569
+Cole,Ward 1 Precinct 2,Circuit Clerk,,WI,Write-Ins,32
+Cole,Ward 1 Precinct 3,Circuit Clerk,,REP,Mark Eichholz,639
+Cole,Ward 1 Precinct 3,Circuit Clerk,,WI,Write-Ins,10
+Cole,Ward 2 Precinct 1,Circuit Clerk,,REP,Mark Eichholz,237
+Cole,Ward 2 Precinct 1,Circuit Clerk,,WI,Write-Ins,20
+Cole,Ward 2 Precinct 2,Circuit Clerk,,REP,Mark Eichholz,405
+Cole,Ward 2 Precinct 2,Circuit Clerk,,WI,Write-Ins,18
+Cole,Ward 2 Precinct 3,Circuit Clerk,,REP,Mark Eichholz,332
+Cole,Ward 2 Precinct 3,Circuit Clerk,,WI,Write-Ins,16
+Cole,Ward 3 Precinct 1,Circuit Clerk,,REP,Mark Eichholz,642
+Cole,Ward 3 Precinct 1,Circuit Clerk,,WI,Write-Ins,11
+Cole,Ward 3 Precinct 2,Circuit Clerk,,REP,Mark Eichholz,593
+Cole,Ward 3 Precinct 2,Circuit Clerk,,WI,Write-Ins,19
+Cole,Ward 3 Precinct 3,Circuit Clerk,,REP,Mark Eichholz,754
+Cole,Ward 3 Precinct 3,Circuit Clerk,,WI,Write-Ins,21
+Cole,Ward 4 Precinct 1,Circuit Clerk,,REP,Mark Eichholz,1045
+Cole,Ward 4 Precinct 1,Circuit Clerk,,WI,Write-Ins,31
+Cole,Ward 4 Precinct 2,Circuit Clerk,,REP,Mark Eichholz,1096
+Cole,Ward 4 Precinct 2,Circuit Clerk,,WI,Write-Ins,24
+Cole,Ward 5 Precinct 1,Circuit Clerk,,REP,Mark Eichholz,687
+Cole,Ward 5 Precinct 1,Circuit Clerk,,WI,Write-Ins,37
+Cole,Ward 5 Precinct 2,Circuit Clerk,,REP,Mark Eichholz,630
+Cole,Ward 5 Precinct 2,Circuit Clerk,,WI,Write-Ins,16
+Cole,Ward 5 Precinct 3,Circuit Clerk,,REP,Mark Eichholz,261
+Cole,Ward 5 Precinct 3,Circuit Clerk,,WI,Write-Ins,8
+Cole,CLARK / BRAZITO,Circuit Clerk,,REP,Mark Eichholz,668
+Cole,CLARK / BRAZITO,Circuit Clerk,,WI,Write-Ins,1
+Cole,CLARK / EUGENE,Circuit Clerk,,REP,Mark Eichholz,433
+Cole,CLARK / EUGENE,Circuit Clerk,,WI,Write-Ins,1
+Cole,JEFFERSON / APACHE FLATS,Circuit Clerk,,REP,Mark Eichholz,1012
+Cole,JEFFERSON / APACHE FLATS,Circuit Clerk,,WI,Write-Ins,34
+Cole,JEFFERSON / CC GENERAL,Circuit Clerk,,REP,Mark Eichholz,816
+Cole,JEFFERSON / CC GENERAL,Circuit Clerk,,WI,Write-Ins,19
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Circuit Clerk,,REP,Mark Eichholz,199
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Circuit Clerk,,WI,Write-Ins,5
+Cole,JEFFERSON / JC FAIRGROUNDS,Circuit Clerk,,REP,Mark Eichholz,774
+Cole,JEFFERSON / JC FAIRGROUNDS,Circuit Clerk,,WI,Write-Ins,25
+Cole,JEFFERSON / SCOTT STATION,Circuit Clerk,,REP,Mark Eichholz,969
+Cole,JEFFERSON / SCOTT STATION,Circuit Clerk,,WI,Write-Ins,27
+Cole,LIBERTY / TAOS,Circuit Clerk,,REP,Mark Eichholz,1261
+Cole,LIBERTY / TAOS,Circuit Clerk,,WI,Write-Ins,14
+Cole,MARION / CENTERTOWN,Circuit Clerk,,REP,Mark Eichholz,400
+Cole,MARION / CENTERTOWN,Circuit Clerk,,WI,Write-Ins,7
+Cole,MARION / ST. MARTINS,Circuit Clerk,,REP,Mark Eichholz,879
+Cole,MARION / ST. MARTINS,Circuit Clerk,,WI,Write-Ins,16
+Cole,MOREAU / LOHMAN,Circuit Clerk,,REP,Mark Eichholz,318
+Cole,MOREAU / LOHMAN,Circuit Clerk,,WI,Write-Ins,4
+Cole,MOREAU / RUSSELLVILLE,Circuit Clerk,,REP,Mark Eichholz,515
+Cole,MOREAU / RUSSELLVILLE,Circuit Clerk,,WI,Write-Ins,7
+Cole,OSAGE / ST. THOMAS,Circuit Clerk,,REP,Mark Eichholz,311
+Cole,OSAGE / ST. THOMAS,Circuit Clerk,,WI,Write-Ins,2
+Cole,OSAGE / WARDSVILLE,Circuit Clerk,,REP,Mark Eichholz,1081
+Cole,OSAGE / WARDSVILLE,Circuit Clerk,,WI,Write-Ins,17
+Cole,ABSENTEE,Circuit Clerk,,REP,Mark Eichholz,3198
+Cole,ABSENTEE,Circuit Clerk,,WI,Write-Ins,129
+Cole,Ward 1 Precinct 1,Recorder of Deeds,,REP,Judy K Ridgeway,418
+Cole,Ward 1 Precinct 1,Recorder of Deeds,,WI,Write-Ins,44
+Cole,Ward 1 Precinct 2,Recorder of Deeds,,REP,Judy K Ridgeway,568
+Cole,Ward 1 Precinct 2,Recorder of Deeds,,WI,Write-Ins,29
+Cole,Ward 1 Precinct 3,Recorder of Deeds,,REP,Judy K Ridgeway,639
+Cole,Ward 1 Precinct 3,Recorder of Deeds,,WI,Write-Ins,11
+Cole,Ward 2 Precinct 1,Recorder of Deeds,,REP,Judy K Ridgeway,239
+Cole,Ward 2 Precinct 1,Recorder of Deeds,,WI,Write-Ins,20
+Cole,Ward 2 Precinct 2,Recorder of Deeds,,REP,Judy K Ridgeway,407
+Cole,Ward 2 Precinct 2,Recorder of Deeds,,WI,Write-Ins,16
+Cole,Ward 2 Precinct 3,Recorder of Deeds,,REP,Judy K Ridgeway,330
+Cole,Ward 2 Precinct 3,Recorder of Deeds,,WI,Write-Ins,13
+Cole,Ward 3 Precinct 1,Recorder of Deeds,,REP,Judy K Ridgeway,643
+Cole,Ward 3 Precinct 1,Recorder of Deeds,,WI,Write-Ins,10
+Cole,Ward 3 Precinct 2,Recorder of Deeds,,REP,Judy K Ridgeway,597
+Cole,Ward 3 Precinct 2,Recorder of Deeds,,WI,Write-Ins,14
+Cole,Ward 3 Precinct 3,Recorder of Deeds,,REP,Judy K Ridgeway,751
+Cole,Ward 3 Precinct 3,Recorder of Deeds,,WI,Write-Ins,22
+Cole,Ward 4 Precinct 1,Recorder of Deeds,,REP,Judy K Ridgeway,1039
+Cole,Ward 4 Precinct 1,Recorder of Deeds,,WI,Write-Ins,26
+Cole,Ward 4 Precinct 2,Recorder of Deeds,,REP,Judy K Ridgeway,1095
+Cole,Ward 4 Precinct 2,Recorder of Deeds,,WI,Write-Ins,21
+Cole,Ward 5 Precinct 1,Recorder of Deeds,,REP,Judy K Ridgeway,691
+Cole,Ward 5 Precinct 1,Recorder of Deeds,,WI,Write-Ins,37
+Cole,Ward 5 Precinct 2,Recorder of Deeds,,REP,Judy K Ridgeway,628
+Cole,Ward 5 Precinct 2,Recorder of Deeds,,WI,Write-Ins,14
+Cole,Ward 5 Precinct 3,Recorder of Deeds,,REP,Judy K Ridgeway,264
+Cole,Ward 5 Precinct 3,Recorder of Deeds,,WI,Write-Ins,7
+Cole,CLARK / BRAZITO,Recorder of Deeds,,REP,Judy K Ridgeway,660
+Cole,CLARK / BRAZITO,Recorder of Deeds,,WI,Write-Ins,2
+Cole,CLARK / EUGENE,Recorder of Deeds,,REP,Judy K Ridgeway,429
+Cole,CLARK / EUGENE,Recorder of Deeds,,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,Recorder of Deeds,,REP,Judy K Ridgeway,1014
+Cole,JEFFERSON / APACHE FLATS,Recorder of Deeds,,WI,Write-Ins,33
+Cole,JEFFERSON / CC GENERAL,Recorder of Deeds,,REP,Judy K Ridgeway,817
+Cole,JEFFERSON / CC GENERAL,Recorder of Deeds,,WI,Write-Ins,17
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Recorder of Deeds,,REP,Judy K Ridgeway,199
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Recorder of Deeds,,WI,Write-Ins,5
+Cole,JEFFERSON / JC FAIRGROUNDS,Recorder of Deeds,,REP,Judy K Ridgeway,780
+Cole,JEFFERSON / JC FAIRGROUNDS,Recorder of Deeds,,WI,Write-Ins,20
+Cole,JEFFERSON / SCOTT STATION,Recorder of Deeds,,REP,Judy K Ridgeway,969
+Cole,JEFFERSON / SCOTT STATION,Recorder of Deeds,,WI,Write-Ins,22
+Cole,LIBERTY / TAOS,Recorder of Deeds,,REP,Judy K Ridgeway,1244
+Cole,LIBERTY / TAOS,Recorder of Deeds,,WI,Write-Ins,10
+Cole,MARION / CENTERTOWN,Recorder of Deeds,,REP,Judy K Ridgeway,395
+Cole,MARION / CENTERTOWN,Recorder of Deeds,,WI,Write-Ins,6
+Cole,MARION / ST. MARTINS,Recorder of Deeds,,REP,Judy K Ridgeway,879
+Cole,MARION / ST. MARTINS,Recorder of Deeds,,WI,Write-Ins,16
+Cole,MOREAU / LOHMAN,Recorder of Deeds,,REP,Judy K Ridgeway,317
+Cole,MOREAU / LOHMAN,Recorder of Deeds,,WI,Write-Ins,4
+Cole,MOREAU / RUSSELLVILLE,Recorder of Deeds,,REP,Judy K Ridgeway,512
+Cole,MOREAU / RUSSELLVILLE,Recorder of Deeds,,WI,Write-Ins,6
+Cole,OSAGE / ST. THOMAS,Recorder of Deeds,,REP,Judy K Ridgeway,311
+Cole,OSAGE / ST. THOMAS,Recorder of Deeds,,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,Recorder of Deeds,,REP,Judy K Ridgeway,1088
+Cole,OSAGE / WARDSVILLE,Recorder of Deeds,,WI,Write-Ins,9
+Cole,ABSENTEE,Recorder of Deeds,,REP,Judy K Ridgeway,3216
+Cole,ABSENTEE,Recorder of Deeds,,WI,Write-Ins,125
+Cole,Ward 1 Precinct 1,Prosecuting Attorney,,REP,Locke Thompson,430
+Cole,Ward 1 Precinct 1,Prosecuting Attorney,,WI,Write-Ins,42
+Cole,Ward 1 Precinct 2,Prosecuting Attorney,,REP,Locke Thompson,571
+Cole,Ward 1 Precinct 2,Prosecuting Attorney,,WI,Write-Ins,30
+Cole,Ward 1 Precinct 3,Prosecuting Attorney,,REP,Locke Thompson,646
+Cole,Ward 1 Precinct 3,Prosecuting Attorney,,WI,Write-Ins,9
+Cole,Ward 2 Precinct 1,Prosecuting Attorney,,REP,Locke Thompson,239
+Cole,Ward 2 Precinct 1,Prosecuting Attorney,,WI,Write-Ins,20
+Cole,Ward 2 Precinct 2,Prosecuting Attorney,,REP,Locke Thompson,411
+Cole,Ward 2 Precinct 2,Prosecuting Attorney,,WI,Write-Ins,16
+Cole,Ward 2 Precinct 3,Prosecuting Attorney,,REP,Locke Thompson,323
+Cole,Ward 2 Precinct 3,Prosecuting Attorney,,WI,Write-Ins,21
+Cole,Ward 3 Precinct 1,Prosecuting Attorney,,REP,Locke Thompson,660
+Cole,Ward 3 Precinct 1,Prosecuting Attorney,,WI,Write-Ins,11
+Cole,Ward 3 Precinct 2,Prosecuting Attorney,,REP,Locke Thompson,592
+Cole,Ward 3 Precinct 2,Prosecuting Attorney,,WI,Write-Ins,21
+Cole,Ward 3 Precinct 3,Prosecuting Attorney,,REP,Locke Thompson,759
+Cole,Ward 3 Precinct 3,Prosecuting Attorney,,WI,Write-Ins,23
+Cole,Ward 4 Precinct 1,Prosecuting Attorney,,REP,Locke Thompson,1047
+Cole,Ward 4 Precinct 1,Prosecuting Attorney,,WI,Write-Ins,30
+Cole,Ward 4 Precinct 2,Prosecuting Attorney,,REP,Locke Thompson,1097
+Cole,Ward 4 Precinct 2,Prosecuting Attorney,,WI,Write-Ins,27
+Cole,Ward 5 Precinct 1,Prosecuting Attorney,,REP,Locke Thompson,706
+Cole,Ward 5 Precinct 1,Prosecuting Attorney,,WI,Write-Ins,33
+Cole,Ward 5 Precinct 2,Prosecuting Attorney,,REP,Locke Thompson,634
+Cole,Ward 5 Precinct 2,Prosecuting Attorney,,WI,Write-Ins,17
+Cole,Ward 5 Precinct 3,Prosecuting Attorney,,REP,Locke Thompson,258
+Cole,Ward 5 Precinct 3,Prosecuting Attorney,,WI,Write-Ins,9
+Cole,CLARK / BRAZITO,Prosecuting Attorney,,REP,Locke Thompson,663
+Cole,CLARK / BRAZITO,Prosecuting Attorney,,WI,Write-Ins,5
+Cole,CLARK / EUGENE,Prosecuting Attorney,,REP,Locke Thompson,434
+Cole,CLARK / EUGENE,Prosecuting Attorney,,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,Prosecuting Attorney,,REP,Locke Thompson,1011
+Cole,JEFFERSON / APACHE FLATS,Prosecuting Attorney,,WI,Write-Ins,36
+Cole,JEFFERSON / CC GENERAL,Prosecuting Attorney,,REP,Locke Thompson,825
+Cole,JEFFERSON / CC GENERAL,Prosecuting Attorney,,WI,Write-Ins,19
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Prosecuting Attorney,,REP,Locke Thompson,206
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Prosecuting Attorney,,WI,Write-Ins,6
+Cole,JEFFERSON / JC FAIRGROUNDS,Prosecuting Attorney,,REP,Locke Thompson,781
+Cole,JEFFERSON / JC FAIRGROUNDS,Prosecuting Attorney,,WI,Write-Ins,20
+Cole,JEFFERSON / SCOTT STATION,Prosecuting Attorney,,REP,Locke Thompson,976
+Cole,JEFFERSON / SCOTT STATION,Prosecuting Attorney,,WI,Write-Ins,23
+Cole,LIBERTY / TAOS,Prosecuting Attorney,,REP,Locke Thompson,1251
+Cole,LIBERTY / TAOS,Prosecuting Attorney,,WI,Write-Ins,11
+Cole,MARION / CENTERTOWN,Prosecuting Attorney,,REP,Locke Thompson,395
+Cole,MARION / CENTERTOWN,Prosecuting Attorney,,WI,Write-Ins,6
+Cole,MARION / ST. MARTINS,Prosecuting Attorney,,REP,Locke Thompson,882
+Cole,MARION / ST. MARTINS,Prosecuting Attorney,,WI,Write-Ins,20
+Cole,MOREAU / LOHMAN,Prosecuting Attorney,,REP,Locke Thompson,324
+Cole,MOREAU / LOHMAN,Prosecuting Attorney,,WI,Write-Ins,3
+Cole,MOREAU / RUSSELLVILLE,Prosecuting Attorney,,REP,Locke Thompson,519
+Cole,MOREAU / RUSSELLVILLE,Prosecuting Attorney,,WI,Write-Ins,8
+Cole,OSAGE / ST. THOMAS,Prosecuting Attorney,,REP,Locke Thompson,315
+Cole,OSAGE / ST. THOMAS,Prosecuting Attorney,,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,Prosecuting Attorney,,REP,Locke Thompson,1095
+Cole,OSAGE / WARDSVILLE,Prosecuting Attorney,,WI,Write-Ins,7
+Cole,ABSENTEE,Prosecuting Attorney,,REP,Locke Thompson,3253
+Cole,ABSENTEE,Prosecuting Attorney,,WI,Write-Ins,136
+Cole,Ward 1 Precinct 1,County Collector,,REP,Larry Vincent,442
+Cole,Ward 1 Precinct 1,County Collector,,WI,Write-Ins,35
+Cole,Ward 1 Precinct 2,County Collector,,REP,Larry Vincent,582
+Cole,Ward 1 Precinct 2,County Collector,,WI,Write-Ins,28
+Cole,Ward 1 Precinct 3,County Collector,,REP,Larry Vincent,649
+Cole,Ward 1 Precinct 3,County Collector,,WI,Write-Ins,7
+Cole,Ward 2 Precinct 1,County Collector,,REP,Larry Vincent,244
+Cole,Ward 2 Precinct 1,County Collector,,WI,Write-Ins,19
+Cole,Ward 2 Precinct 2,County Collector,,REP,Larry Vincent,423
+Cole,Ward 2 Precinct 2,County Collector,,WI,Write-Ins,14
+Cole,Ward 2 Precinct 3,County Collector,,REP,Larry Vincent,335
+Cole,Ward 2 Precinct 3,County Collector,,WI,Write-Ins,16
+Cole,Ward 3 Precinct 1,County Collector,,REP,Larry Vincent,670
+Cole,Ward 3 Precinct 1,County Collector,,WI,Write-Ins,11
+Cole,Ward 3 Precinct 2,County Collector,,REP,Larry Vincent,606
+Cole,Ward 3 Precinct 2,County Collector,,WI,Write-Ins,15
+Cole,Ward 3 Precinct 3,County Collector,,REP,Larry Vincent,765
+Cole,Ward 3 Precinct 3,County Collector,,WI,Write-Ins,23
+Cole,Ward 4 Precinct 1,County Collector,,REP,Larry Vincent,1066
+Cole,Ward 4 Precinct 1,County Collector,,WI,Write-Ins,23
+Cole,Ward 4 Precinct 2,County Collector,,REP,Larry Vincent,1123
+Cole,Ward 4 Precinct 2,County Collector,,WI,Write-Ins,23
+Cole,Ward 5 Precinct 1,County Collector,,REP,Larry Vincent,719
+Cole,Ward 5 Precinct 1,County Collector,,WI,Write-Ins,23
+Cole,Ward 5 Precinct 2,County Collector,,REP,Larry Vincent,651
+Cole,Ward 5 Precinct 2,County Collector,,WI,Write-Ins,14
+Cole,Ward 5 Precinct 3,County Collector,,REP,Larry Vincent,265
+Cole,Ward 5 Precinct 3,County Collector,,WI,Write-Ins,8
+Cole,CLARK / BRAZITO,County Collector,,REP,Larry Vincent,677
+Cole,CLARK / BRAZITO,County Collector,,WI,Write-Ins,3
+Cole,CLARK / EUGENE,County Collector,,REP,Larry Vincent,441
+Cole,CLARK / EUGENE,County Collector,,WI,Write-Ins,1
+Cole,JEFFERSON / APACHE FLATS,County Collector,,REP,Larry Vincent,1021
+Cole,JEFFERSON / APACHE FLATS,County Collector,,WI,Write-Ins,37
+Cole,JEFFERSON / CC GENERAL,County Collector,,REP,Larry Vincent,836
+Cole,JEFFERSON / CC GENERAL,County Collector,,WI,Write-Ins,17
+Cole,JEFFERSON / EXPRESSWAY RENTALS,County Collector,,REP,Larry Vincent,203
+Cole,JEFFERSON / EXPRESSWAY RENTALS,County Collector,,WI,Write-Ins,5
+Cole,JEFFERSON / JC FAIRGROUNDS,County Collector,,REP,Larry Vincent,800
+Cole,JEFFERSON / JC FAIRGROUNDS,County Collector,,WI,Write-Ins,19
+Cole,JEFFERSON / SCOTT STATION,County Collector,,REP,Larry Vincent,983
+Cole,JEFFERSON / SCOTT STATION,County Collector,,WI,Write-Ins,22
+Cole,LIBERTY / TAOS,County Collector,,REP,Larry Vincent,1265
+Cole,LIBERTY / TAOS,County Collector,,WI,Write-Ins,12
+Cole,MARION / CENTERTOWN,County Collector,,REP,Larry Vincent,397
+Cole,MARION / CENTERTOWN,County Collector,,WI,Write-Ins,7
+Cole,MARION / ST. MARTINS,County Collector,,REP,Larry Vincent,896
+Cole,MARION / ST. MARTINS,County Collector,,WI,Write-Ins,16
+Cole,MOREAU / LOHMAN,County Collector,,REP,Larry Vincent,329
+Cole,MOREAU / LOHMAN,County Collector,,WI,Write-Ins,3
+Cole,MOREAU / RUSSELLVILLE,County Collector,,REP,Larry Vincent,523
+Cole,MOREAU / RUSSELLVILLE,County Collector,,WI,Write-Ins,5
+Cole,OSAGE / ST. THOMAS,County Collector,,REP,Larry Vincent,316
+Cole,OSAGE / ST. THOMAS,County Collector,,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,County Collector,,REP,Larry Vincent,1108
+Cole,OSAGE / WARDSVILLE,County Collector,,WI,Write-Ins,7
+Cole,ABSENTEE,County Collector,,REP,Larry Vincent,3349
+Cole,ABSENTEE,County Collector,,WI,Write-Ins,126
+Cole,Ward 1 Precinct 1,County Auditor,,REP,Jay Moore,419
+Cole,Ward 1 Precinct 1,County Auditor,,WI,Write-Ins,42
+Cole,Ward 1 Precinct 2,County Auditor,,REP,Jay Moore,566
+Cole,Ward 1 Precinct 2,County Auditor,,WI,Write-Ins,25
+Cole,Ward 1 Precinct 3,County Auditor,,REP,Jay Moore,638
+Cole,Ward 1 Precinct 3,County Auditor,,WI,Write-Ins,9
+Cole,Ward 2 Precinct 1,County Auditor,,REP,Jay Moore,234
+Cole,Ward 2 Precinct 1,County Auditor,,WI,Write-Ins,20
+Cole,Ward 2 Precinct 2,County Auditor,,REP,Jay Moore,408
+Cole,Ward 2 Precinct 2,County Auditor,,WI,Write-Ins,13
+Cole,Ward 2 Precinct 3,County Auditor,,REP,Jay Moore,325
+Cole,Ward 2 Precinct 3,County Auditor,,WI,Write-Ins,19
+Cole,Ward 3 Precinct 1,County Auditor,,REP,Jay Moore,637
+Cole,Ward 3 Precinct 1,County Auditor,,WI,Write-Ins,11
+Cole,Ward 3 Precinct 2,County Auditor,,REP,Jay Moore,595
+Cole,Ward 3 Precinct 2,County Auditor,,WI,Write-Ins,17
+Cole,Ward 3 Precinct 3,County Auditor,,REP,Jay Moore,743
+Cole,Ward 3 Precinct 3,County Auditor,,WI,Write-Ins,23
+Cole,Ward 4 Precinct 1,County Auditor,,REP,Jay Moore,1048
+Cole,Ward 4 Precinct 1,County Auditor,,WI,Write-Ins,22
+Cole,Ward 4 Precinct 2,County Auditor,,REP,Jay Moore,1096
+Cole,Ward 4 Precinct 2,County Auditor,,WI,Write-Ins,21
+Cole,Ward 5 Precinct 1,County Auditor,,REP,Jay Moore,691
+Cole,Ward 5 Precinct 1,County Auditor,,WI,Write-Ins,31
+Cole,Ward 5 Precinct 2,County Auditor,,REP,Jay Moore,637
+Cole,Ward 5 Precinct 2,County Auditor,,WI,Write-Ins,14
+Cole,Ward 5 Precinct 3,County Auditor,,REP,Jay Moore,255
+Cole,Ward 5 Precinct 3,County Auditor,,WI,Write-Ins,9
+Cole,CLARK / BRAZITO,County Auditor,,REP,Jay Moore,659
+Cole,CLARK / BRAZITO,County Auditor,,WI,Write-Ins,2
+Cole,CLARK / EUGENE,County Auditor,,REP,Jay Moore,430
+Cole,CLARK / EUGENE,County Auditor,,WI,Write-Ins,0
+Cole,JEFFERSON / APACHE FLATS,County Auditor,,REP,Jay Moore,1005
+Cole,JEFFERSON / APACHE FLATS,County Auditor,,WI,Write-Ins,34
+Cole,JEFFERSON / CC GENERAL,County Auditor,,REP,Jay Moore,814
+Cole,JEFFERSON / CC GENERAL,County Auditor,,WI,Write-Ins,19
+Cole,JEFFERSON / EXPRESSWAY RENTALS,County Auditor,,REP,Jay Moore,198
+Cole,JEFFERSON / EXPRESSWAY RENTALS,County Auditor,,WI,Write-Ins,8
+Cole,JEFFERSON / JC FAIRGROUNDS,County Auditor,,REP,Jay Moore,777
+Cole,JEFFERSON / JC FAIRGROUNDS,County Auditor,,WI,Write-Ins,20
+Cole,JEFFERSON / SCOTT STATION,County Auditor,,REP,Jay Moore,965
+Cole,JEFFERSON / SCOTT STATION,County Auditor,,WI,Write-Ins,21
+Cole,LIBERTY / TAOS,County Auditor,,REP,Jay Moore,1246
+Cole,LIBERTY / TAOS,County Auditor,,WI,Write-Ins,12
+Cole,MARION / CENTERTOWN,County Auditor,,REP,Jay Moore,392
+Cole,MARION / CENTERTOWN,County Auditor,,WI,Write-Ins,6
+Cole,MARION / ST. MARTINS,County Auditor,,REP,Jay Moore,877
+Cole,MARION / ST. MARTINS,County Auditor,,WI,Write-Ins,17
+Cole,MOREAU / LOHMAN,County Auditor,,REP,Jay Moore,322
+Cole,MOREAU / LOHMAN,County Auditor,,WI,Write-Ins,3
+Cole,MOREAU / RUSSELLVILLE,County Auditor,,REP,Jay Moore,513
+Cole,MOREAU / RUSSELLVILLE,County Auditor,,WI,Write-Ins,6
+Cole,OSAGE / ST. THOMAS,County Auditor,,REP,Jay Moore,312
+Cole,OSAGE / ST. THOMAS,County Auditor,,WI,Write-Ins,1
+Cole,OSAGE / WARDSVILLE,County Auditor,,REP,Jay Moore,1084
+Cole,OSAGE / WARDSVILLE,County Auditor,,WI,Write-Ins,8
+Cole,ABSENTEE,County Auditor,,REP,Jay Moore,3202
+Cole,ABSENTEE,County Auditor,,WI,Write-Ins,124
+Cole,Ward 1 Precinct 1,Missouri Supreme Court,,Yes Votes,paul c. wilson,377
+Cole,Ward 1 Precinct 1,Missouri Supreme Court,,No Votes,paul c. wilson,232
+Cole,Ward 1 Precinct 2,Missouri Supreme Court,,Yes Votes,paul c. wilson,462
+Cole,Ward 1 Precinct 2,Missouri Supreme Court,,No Votes,paul c. wilson,237
+Cole,Ward 1 Precinct 3,Missouri Supreme Court,,Yes Votes,paul c. wilson,499
+Cole,Ward 1 Precinct 3,Missouri Supreme Court,,No Votes,paul c. wilson,241
+Cole,Ward 2 Precinct 1,Missouri Supreme Court,,Yes Votes,paul c. wilson,218
+Cole,Ward 2 Precinct 1,Missouri Supreme Court,,No Votes,paul c. wilson,122
+Cole,Ward 2 Precinct 2,Missouri Supreme Court,,Yes Votes,paul c. wilson,423
+Cole,Ward 2 Precinct 2,Missouri Supreme Court,,No Votes,paul c. wilson,142
+Cole,Ward 2 Precinct 3,Missouri Supreme Court,,Yes Votes,paul c. wilson,273
+Cole,Ward 2 Precinct 3,Missouri Supreme Court,,No Votes,paul c. wilson,143
+Cole,Ward 3 Precinct 1,Missouri Supreme Court,,Yes Votes,paul c. wilson,614
+Cole,Ward 3 Precinct 1,Missouri Supreme Court,,No Votes,paul c. wilson,222
+Cole,Ward 3 Precinct 2,Missouri Supreme Court,,Yes Votes,paul c. wilson,472
+Cole,Ward 3 Precinct 2,Missouri Supreme Court,,No Votes,paul c. wilson,250
+Cole,Ward 3 Precinct 3,Missouri Supreme Court,,Yes Votes,paul c. wilson,632
+Cole,Ward 3 Precinct 3,Missouri Supreme Court,,No Votes,paul c. wilson,286
+Cole,Ward 4 Precinct 1,Missouri Supreme Court,,Yes Votes,paul c. wilson,881
+Cole,Ward 4 Precinct 1,Missouri Supreme Court,,No Votes,paul c. wilson,372
+Cole,Ward 4 Precinct 2,Missouri Supreme Court,,Yes Votes,paul c. wilson,920
+Cole,Ward 4 Precinct 2,Missouri Supreme Court,,No Votes,paul c. wilson,387
+Cole,Ward 5 Precinct 1,Missouri Supreme Court,,Yes Votes,paul c. wilson,642
+Cole,Ward 5 Precinct 1,Missouri Supreme Court,,No Votes,paul c. wilson,253
+Cole,Ward 5 Precinct 2,Missouri Supreme Court,,Yes Votes,paul c. wilson,555
+Cole,Ward 5 Precinct 2,Missouri Supreme Court,,No Votes,paul c. wilson,206
+Cole,Ward 5 Precinct 3,Missouri Supreme Court,,Yes Votes,paul c. wilson,211
+Cole,Ward 5 Precinct 3,Missouri Supreme Court,,No Votes,paul c. wilson,103
+Cole,CLARK / BRAZITO,Missouri Supreme Court,,Yes Votes,paul c. wilson,479
+Cole,CLARK / BRAZITO,Missouri Supreme Court,,No Votes,paul c. wilson,268
+Cole,CLARK / EUGENE,Missouri Supreme Court,,Yes Votes,paul c. wilson,310
+Cole,CLARK / EUGENE,Missouri Supreme Court,,No Votes,paul c. wilson,169
+Cole,JEFFERSON / APACHE FLATS,Missouri Supreme Court,,Yes Votes,paul c. wilson,839
+Cole,JEFFERSON / APACHE FLATS,Missouri Supreme Court,,No Votes,paul c. wilson,391
+Cole,JEFFERSON / CC GENERAL,Missouri Supreme Court,,Yes Votes,paul c. wilson,650
+Cole,JEFFERSON / CC GENERAL,Missouri Supreme Court,,No Votes,paul c. wilson,291
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Missouri Supreme Court,,Yes Votes,paul c. wilson,171
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Missouri Supreme Court,,No Votes,paul c. wilson,80
+Cole,JEFFERSON / JC FAIRGROUNDS,Missouri Supreme Court,,Yes Votes,paul c. wilson,617
+Cole,JEFFERSON / JC FAIRGROUNDS,Missouri Supreme Court,,No Votes,paul c. wilson,310
+Cole,JEFFERSON / SCOTT STATION,Missouri Supreme Court,,Yes Votes,paul c. wilson,763
+Cole,JEFFERSON / SCOTT STATION,Missouri Supreme Court,,No Votes,paul c. wilson,377
+Cole,LIBERTY / TAOS,Missouri Supreme Court,,Yes Votes,paul c. wilson,929
+Cole,LIBERTY / TAOS,Missouri Supreme Court,,No Votes,paul c. wilson,474
+Cole,MARION / CENTERTOWN,Missouri Supreme Court,,Yes Votes,paul c. wilson,299
+Cole,MARION / CENTERTOWN,Missouri Supreme Court,,No Votes,paul c. wilson,146
+Cole,MARION / ST. MARTINS,Missouri Supreme Court,,Yes Votes,paul c. wilson,662
+Cole,MARION / ST. MARTINS,Missouri Supreme Court,,No Votes,paul c. wilson,339
+Cole,MOREAU / LOHMAN,Missouri Supreme Court,,Yes Votes,paul c. wilson,213
+Cole,MOREAU / LOHMAN,Missouri Supreme Court,,No Votes,paul c. wilson,141
+Cole,MOREAU / RUSSELLVILLE,Missouri Supreme Court,,Yes Votes,paul c. wilson,371
+Cole,MOREAU / RUSSELLVILLE,Missouri Supreme Court,,No Votes,paul c. wilson,193
+Cole,OSAGE / ST. THOMAS,Missouri Supreme Court,,Yes Votes,paul c. wilson,237
+Cole,OSAGE / ST. THOMAS,Missouri Supreme Court,,No Votes,paul c. wilson,104
+Cole,OSAGE / WARDSVILLE,Missouri Supreme Court,,Yes Votes,paul c. wilson,795
+Cole,OSAGE / WARDSVILLE,Missouri Supreme Court,,No Votes,paul c. wilson,399
+Cole,ABSENTEE,Missouri Supreme Court,,Yes Votes,paul c. wilson,3344
+Cole,ABSENTEE,Missouri Supreme Court,,No Votes,paul c. wilson,1257
+Cole,Ward 1 Precinct 1,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,393
+Cole,Ward 1 Precinct 1,Court of Appeals - Western District,,No Votes,lisa white hardwick,200
+Cole,Ward 1 Precinct 2,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,499
+Cole,Ward 1 Precinct 2,Court of Appeals - Western District,,No Votes,lisa white hardwick,188
+Cole,Ward 1 Precinct 3,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,512
+Cole,Ward 1 Precinct 3,Court of Appeals - Western District,,No Votes,lisa white hardwick,216
+Cole,Ward 2 Precinct 1,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,236
+Cole,Ward 2 Precinct 1,Court of Appeals - Western District,,No Votes,lisa white hardwick,96
+Cole,Ward 2 Precinct 2,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,425
+Cole,Ward 2 Precinct 2,Court of Appeals - Western District,,No Votes,lisa white hardwick,132
+Cole,Ward 2 Precinct 3,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,278
+Cole,Ward 2 Precinct 3,Court of Appeals - Western District,,No Votes,lisa white hardwick,128
+Cole,Ward 3 Precinct 1,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,627
+Cole,Ward 3 Precinct 1,Court of Appeals - Western District,,No Votes,lisa white hardwick,191
+Cole,Ward 3 Precinct 2,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,493
+Cole,Ward 3 Precinct 2,Court of Appeals - Western District,,No Votes,lisa white hardwick,221
+Cole,Ward 3 Precinct 3,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,661
+Cole,Ward 3 Precinct 3,Court of Appeals - Western District,,No Votes,lisa white hardwick,245
+Cole,Ward 4 Precinct 1,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,935
+Cole,Ward 4 Precinct 1,Court of Appeals - Western District,,No Votes,lisa white hardwick,296
+Cole,Ward 4 Precinct 2,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,975
+Cole,Ward 4 Precinct 2,Court of Appeals - Western District,,No Votes,lisa white hardwick,310
+Cole,Ward 5 Precinct 1,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,663
+Cole,Ward 5 Precinct 1,Court of Appeals - Western District,,No Votes,lisa white hardwick,221
+Cole,Ward 5 Precinct 2,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,558
+Cole,Ward 5 Precinct 2,Court of Appeals - Western District,,No Votes,lisa white hardwick,193
+Cole,Ward 5 Precinct 3,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,233
+Cole,Ward 5 Precinct 3,Court of Appeals - Western District,,No Votes,lisa white hardwick,81
+Cole,CLARK / BRAZITO,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,505
+Cole,CLARK / BRAZITO,Court of Appeals - Western District,,No Votes,lisa white hardwick,233
+Cole,CLARK / EUGENE,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,334
+Cole,CLARK / EUGENE,Court of Appeals - Western District,,No Votes,lisa white hardwick,138
+Cole,JEFFERSON / APACHE FLATS,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,881
+Cole,JEFFERSON / APACHE FLATS,Court of Appeals - Western District,,No Votes,lisa white hardwick,333
+Cole,JEFFERSON / CC GENERAL,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,697
+Cole,JEFFERSON / CC GENERAL,Court of Appeals - Western District,,No Votes,lisa white hardwick,235
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,184
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Court of Appeals - Western District,,No Votes,lisa white hardwick,66
+Cole,JEFFERSON / JC FAIRGROUNDS,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,646
+Cole,JEFFERSON / JC FAIRGROUNDS,Court of Appeals - Western District,,No Votes,lisa white hardwick,271
+Cole,JEFFERSON / SCOTT STATION,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,801
+Cole,JEFFERSON / SCOTT STATION,Court of Appeals - Western District,,No Votes,lisa white hardwick,313
+Cole,LIBERTY / TAOS,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,977
+Cole,LIBERTY / TAOS,Court of Appeals - Western District,,No Votes,lisa white hardwick,390
+Cole,MARION / CENTERTOWN,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,315
+Cole,MARION / CENTERTOWN,Court of Appeals - Western District,,No Votes,lisa white hardwick,123
+Cole,MARION / ST. MARTINS,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,688
+Cole,MARION / ST. MARTINS,Court of Appeals - Western District,,No Votes,lisa white hardwick,294
+Cole,MOREAU / LOHMAN,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,225
+Cole,MOREAU / LOHMAN,Court of Appeals - Western District,,No Votes,lisa white hardwick,124
+Cole,MOREAU / RUSSELLVILLE,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,379
+Cole,MOREAU / RUSSELLVILLE,Court of Appeals - Western District,,No Votes,lisa white hardwick,174
+Cole,OSAGE / ST. THOMAS,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,245
+Cole,OSAGE / ST. THOMAS,Court of Appeals - Western District,,No Votes,lisa white hardwick,87
+Cole,OSAGE / WARDSVILLE,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,837
+Cole,OSAGE / WARDSVILLE,Court of Appeals - Western District,,No Votes,lisa white hardwick,328
+Cole,ABSENTEE,Court of Appeals - Western District,,Yes Votes,lisa white hardwick,3365
+Cole,ABSENTEE,Court of Appeals - Western District,,No Votes,lisa white hardwick,1128
+Cole,Ward 1 Precinct 1,Constitutional Amendment 3,,,YES,226
+Cole,Ward 1 Precinct 1,Constitutional Amendment 3,,,NO,445
+Cole,Ward 1 Precinct 2,Constitutional Amendment 3,,,YES,407
+Cole,Ward 1 Precinct 2,Constitutional Amendment 3,,,NO,382
+Cole,Ward 1 Precinct 3,Constitutional Amendment 3,,,YES,482
+Cole,Ward 1 Precinct 3,Constitutional Amendment 3,,,NO,337
+Cole,Ward 2 Precinct 1,Constitutional Amendment 3,,,YES,132
+Cole,Ward 2 Precinct 1,Constitutional Amendment 3,,,NO,258
+Cole,Ward 2 Precinct 2,Constitutional Amendment 3,,,YES,274
+Cole,Ward 2 Precinct 2,Constitutional Amendment 3,,,NO,392
+Cole,Ward 2 Precinct 3,Constitutional Amendment 3,,,YES,221
+Cole,Ward 2 Precinct 3,Constitutional Amendment 3,,,NO,234
+Cole,Ward 3 Precinct 1,Constitutional Amendment 3,,,YES,454
+Cole,Ward 3 Precinct 1,Constitutional Amendment 3,,,NO,488
+Cole,Ward 3 Precinct 2,Constitutional Amendment 3,,,YES,393
+Cole,Ward 3 Precinct 2,Constitutional Amendment 3,,,NO,404
+Cole,Ward 3 Precinct 3,Constitutional Amendment 3,,,YES,528
+Cole,Ward 3 Precinct 3,Constitutional Amendment 3,,,NO,494
+Cole,Ward 4 Precinct 1,Constitutional Amendment 3,,,YES,731
+Cole,Ward 4 Precinct 1,Constitutional Amendment 3,,,NO,665
+Cole,Ward 4 Precinct 2,Constitutional Amendment 3,,,YES,837
+Cole,Ward 4 Precinct 2,Constitutional Amendment 3,,,NO,616
+Cole,Ward 5 Precinct 1,Constitutional Amendment 3,,,YES,403
+Cole,Ward 5 Precinct 1,Constitutional Amendment 3,,,NO,585
+Cole,Ward 5 Precinct 2,Constitutional Amendment 3,,,YES,445
+Cole,Ward 5 Precinct 2,Constitutional Amendment 3,,,NO,402
+Cole,Ward 5 Precinct 3,Constitutional Amendment 3,,,YES,179
+Cole,Ward 5 Precinct 3,Constitutional Amendment 3,,,NO,164
+Cole,CLARK / BRAZITO,Constitutional Amendment 3,,,YES,590
+Cole,CLARK / BRAZITO,Constitutional Amendment 3,,,NO,223
+Cole,CLARK / EUGENE,Constitutional Amendment 3,,,YES,392
+Cole,CLARK / EUGENE,Constitutional Amendment 3,,,NO,138
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 3,,,YES,717
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 3,,,NO,636
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 3,,,YES,615
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 3,,,NO,439
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 3,,,YES,153
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 3,,,NO,118
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 3,,,YES,535
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 3,,,NO,503
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 3,,,YES,766
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 3,,,NO,508
+Cole,LIBERTY / TAOS,Constitutional Amendment 3,,,YES,1088
+Cole,LIBERTY / TAOS,Constitutional Amendment 3,,,NO,445
+Cole,MARION / CENTERTOWN,Constitutional Amendment 3,,,YES,327
+Cole,MARION / CENTERTOWN,Constitutional Amendment 3,,,NO,170
+Cole,MARION / ST. MARTINS,Constitutional Amendment 3,,,YES,745
+Cole,MARION / ST. MARTINS,Constitutional Amendment 3,,,NO,361
+Cole,MOREAU / LOHMAN,Constitutional Amendment 3,,,YES,284
+Cole,MOREAU / LOHMAN,Constitutional Amendment 3,,,NO,97
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 3,,,YES,426
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 3,,,NO,200
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 3,,,YES,311
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 3,,,NO,62
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 3,,,YES,989
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 3,,,NO,348
+Cole,ABSENTEE,Constitutional Amendment 3,,,YES,2143
+Cole,ABSENTEE,Constitutional Amendment 3,,,NO,2958
+Cole,Ward 1 Precinct 1,Constitutional Amendment 6,,,YES,446
+Cole,Ward 1 Precinct 1,Constitutional Amendment 6,,,NO,215
+Cole,Ward 1 Precinct 2,Constitutional Amendment 6,,,YES,461
+Cole,Ward 1 Precinct 2,Constitutional Amendment 6,,,NO,322
+Cole,Ward 1 Precinct 3,Constitutional Amendment 6,,,YES,422
+Cole,Ward 1 Precinct 3,Constitutional Amendment 6,,,NO,389
+Cole,Ward 2 Precinct 1,Constitutional Amendment 6,,,YES,266
+Cole,Ward 2 Precinct 1,Constitutional Amendment 6,,,NO,123
+Cole,Ward 2 Precinct 2,Constitutional Amendment 6,,,YES,429
+Cole,Ward 2 Precinct 2,Constitutional Amendment 6,,,NO,229
+Cole,Ward 2 Precinct 3,Constitutional Amendment 6,,,YES,267
+Cole,Ward 2 Precinct 3,Constitutional Amendment 6,,,NO,182
+Cole,Ward 3 Precinct 1,Constitutional Amendment 6,,,YES,528
+Cole,Ward 3 Precinct 1,Constitutional Amendment 6,,,NO,396
+Cole,Ward 3 Precinct 2,Constitutional Amendment 6,,,YES,468
+Cole,Ward 3 Precinct 2,Constitutional Amendment 6,,,NO,319
+Cole,Ward 3 Precinct 3,Constitutional Amendment 6,,,YES,565
+Cole,Ward 3 Precinct 3,Constitutional Amendment 6,,,NO,445
+Cole,Ward 4 Precinct 1,Constitutional Amendment 6,,,YES,772
+Cole,Ward 4 Precinct 1,Constitutional Amendment 6,,,NO,603
+Cole,Ward 4 Precinct 2,Constitutional Amendment 6,,,YES,751
+Cole,Ward 4 Precinct 2,Constitutional Amendment 6,,,NO,692
+Cole,Ward 5 Precinct 1,Constitutional Amendment 6,,,YES,677
+Cole,Ward 5 Precinct 1,Constitutional Amendment 6,,,NO,309
+Cole,Ward 5 Precinct 2,Constitutional Amendment 6,,,YES,454
+Cole,Ward 5 Precinct 2,Constitutional Amendment 6,,,NO,380
+Cole,Ward 5 Precinct 3,Constitutional Amendment 6,,,YES,215
+Cole,Ward 5 Precinct 3,Constitutional Amendment 6,,,NO,127
+Cole,CLARK / BRAZITO,Constitutional Amendment 6,,,YES,315
+Cole,CLARK / BRAZITO,Constitutional Amendment 6,,,NO,491
+Cole,CLARK / EUGENE,Constitutional Amendment 6,,,YES,239
+Cole,CLARK / EUGENE,Constitutional Amendment 6,,,NO,282
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 6,,,YES,761
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 6,,,NO,581
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 6,,,YES,531
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 6,,,NO,512
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 6,,,YES,141
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 6,,,NO,130
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 6,,,YES,564
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 6,,,NO,462
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 6,,,YES,625
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 6,,,NO,634
+Cole,LIBERTY / TAOS,Constitutional Amendment 6,,,YES,638
+Cole,LIBERTY / TAOS,Constitutional Amendment 6,,,NO,887
+Cole,MARION / CENTERTOWN,Constitutional Amendment 6,,,YES,219
+Cole,MARION / CENTERTOWN,Constitutional Amendment 6,,,NO,269
+Cole,MARION / ST. MARTINS,Constitutional Amendment 6,,,YES,489
+Cole,MARION / ST. MARTINS,Constitutional Amendment 6,,,NO,605
+Cole,MOREAU / LOHMAN,Constitutional Amendment 6,,,YES,149
+Cole,MOREAU / LOHMAN,Constitutional Amendment 6,,,NO,229
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 6,,,YES,265
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 6,,,NO,345
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 6,,,YES,138
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 6,,,NO,230
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 6,,,YES,535
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 6,,,NO,769
+Cole,ABSENTEE,Constitutional Amendment 6,,,YES,3208
+Cole,ABSENTEE,Constitutional Amendment 6,,,NO,1844
+Cole,Ward 1 Precinct 1,Constitutional Amendment 7,,,YES,191
+Cole,Ward 1 Precinct 1,Constitutional Amendment 7,,,NO,471
+Cole,Ward 1 Precinct 2,Constitutional Amendment 7,,,YES,268
+Cole,Ward 1 Precinct 2,Constitutional Amendment 7,,,NO,496
+Cole,Ward 1 Precinct 3,Constitutional Amendment 7,,,YES,288
+Cole,Ward 1 Precinct 3,Constitutional Amendment 7,,,NO,522
+Cole,Ward 2 Precinct 1,Constitutional Amendment 7,,,YES,114
+Cole,Ward 2 Precinct 1,Constitutional Amendment 7,,,NO,271
+Cole,Ward 2 Precinct 2,Constitutional Amendment 7,,,YES,184
+Cole,Ward 2 Precinct 2,Constitutional Amendment 7,,,NO,465
+Cole,Ward 2 Precinct 3,Constitutional Amendment 7,,,YES,166
+Cole,Ward 2 Precinct 3,Constitutional Amendment 7,,,NO,280
+Cole,Ward 3 Precinct 1,Constitutional Amendment 7,,,YES,303
+Cole,Ward 3 Precinct 1,Constitutional Amendment 7,,,NO,608
+Cole,Ward 3 Precinct 2,Constitutional Amendment 7,,,YES,279
+Cole,Ward 3 Precinct 2,Constitutional Amendment 7,,,NO,508
+Cole,Ward 3 Precinct 3,Constitutional Amendment 7,,,YES,391
+Cole,Ward 3 Precinct 3,Constitutional Amendment 7,,,NO,608
+Cole,Ward 4 Precinct 1,Constitutional Amendment 7,,,YES,454
+Cole,Ward 4 Precinct 1,Constitutional Amendment 7,,,NO,913
+Cole,Ward 4 Precinct 2,Constitutional Amendment 7,,,YES,586
+Cole,Ward 4 Precinct 2,Constitutional Amendment 7,,,NO,847
+Cole,Ward 5 Precinct 1,Constitutional Amendment 7,,,YES,303
+Cole,Ward 5 Precinct 1,Constitutional Amendment 7,,,NO,674
+Cole,Ward 5 Precinct 2,Constitutional Amendment 7,,,YES,292
+Cole,Ward 5 Precinct 2,Constitutional Amendment 7,,,NO,530
+Cole,Ward 5 Precinct 3,Constitutional Amendment 7,,,YES,142
+Cole,Ward 5 Precinct 3,Constitutional Amendment 7,,,NO,202
+Cole,CLARK / BRAZITO,Constitutional Amendment 7,,,YES,347
+Cole,CLARK / BRAZITO,Constitutional Amendment 7,,,NO,451
+Cole,CLARK / EUGENE,Constitutional Amendment 7,,,YES,213
+Cole,CLARK / EUGENE,Constitutional Amendment 7,,,NO,300
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 7,,,YES,494
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 7,,,NO,844
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 7,,,YES,398
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 7,,,NO,634
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 7,,,YES,115
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 7,,,NO,153
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 7,,,YES,375
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 7,,,NO,640
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 7,,,YES,521
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 7,,,NO,738
+Cole,LIBERTY / TAOS,Constitutional Amendment 7,,,YES,657
+Cole,LIBERTY / TAOS,Constitutional Amendment 7,,,NO,836
+Cole,MARION / CENTERTOWN,Constitutional Amendment 7,,,YES,195
+Cole,MARION / CENTERTOWN,Constitutional Amendment 7,,,NO,295
+Cole,MARION / ST. MARTINS,Constitutional Amendment 7,,,YES,443
+Cole,MARION / ST. MARTINS,Constitutional Amendment 7,,,NO,636
+Cole,MOREAU / LOHMAN,Constitutional Amendment 7,,,YES,157
+Cole,MOREAU / LOHMAN,Constitutional Amendment 7,,,NO,219
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 7,,,YES,240
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 7,,,NO,370
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 7,,,YES,158
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 7,,,NO,202
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 7,,,YES,586
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 7,,,NO,699
+Cole,ABSENTEE,Constitutional Amendment 7,,,YES,1437
+Cole,ABSENTEE,Constitutional Amendment 7,,,NO,3590
+Cole,Ward 1 Precinct 1,Constitutional Amendment 8,,,YES,261
+Cole,Ward 1 Precinct 1,Constitutional Amendment 8,,,NO,397
+Cole,Ward 1 Precinct 2,Constitutional Amendment 8,,,YES,398
+Cole,Ward 1 Precinct 2,Constitutional Amendment 8,,,NO,370
+Cole,Ward 1 Precinct 3,Constitutional Amendment 8,,,YES,456
+Cole,Ward 1 Precinct 3,Constitutional Amendment 8,,,NO,349
+Cole,Ward 2 Precinct 1,Constitutional Amendment 8,,,YES,141
+Cole,Ward 2 Precinct 1,Constitutional Amendment 8,,,NO,241
+Cole,Ward 2 Precinct 2,Constitutional Amendment 8,,,YES,275
+Cole,Ward 2 Precinct 2,Constitutional Amendment 8,,,NO,370
+Cole,Ward 2 Precinct 3,Constitutional Amendment 8,,,YES,238
+Cole,Ward 2 Precinct 3,Constitutional Amendment 8,,,NO,206
+Cole,Ward 3 Precinct 1,Constitutional Amendment 8,,,YES,434
+Cole,Ward 3 Precinct 1,Constitutional Amendment 8,,,NO,485
+Cole,Ward 3 Precinct 2,Constitutional Amendment 8,,,YES,396
+Cole,Ward 3 Precinct 2,Constitutional Amendment 8,,,NO,390
+Cole,Ward 3 Precinct 3,Constitutional Amendment 8,,,YES,545
+Cole,Ward 3 Precinct 3,Constitutional Amendment 8,,,NO,457
+Cole,Ward 4 Precinct 1,Constitutional Amendment 8,,,YES,731
+Cole,Ward 4 Precinct 1,Constitutional Amendment 8,,,NO,635
+Cole,Ward 4 Precinct 2,Constitutional Amendment 8,,,YES,829
+Cole,Ward 4 Precinct 2,Constitutional Amendment 8,,,NO,608
+Cole,Ward 5 Precinct 1,Constitutional Amendment 8,,,YES,421
+Cole,Ward 5 Precinct 1,Constitutional Amendment 8,,,NO,548
+Cole,Ward 5 Precinct 2,Constitutional Amendment 8,,,YES,441
+Cole,Ward 5 Precinct 2,Constitutional Amendment 8,,,NO,381
+Cole,Ward 5 Precinct 3,Constitutional Amendment 8,,,YES,194
+Cole,Ward 5 Precinct 3,Constitutional Amendment 8,,,NO,145
+Cole,CLARK / BRAZITO,Constitutional Amendment 8,,,YES,519
+Cole,CLARK / BRAZITO,Constitutional Amendment 8,,,NO,275
+Cole,CLARK / EUGENE,Constitutional Amendment 8,,,YES,324
+Cole,CLARK / EUGENE,Constitutional Amendment 8,,,NO,188
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 8,,,YES,691
+Cole,JEFFERSON / APACHE FLATS,Constitutional Amendment 8,,,NO,638
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 8,,,YES,608
+Cole,JEFFERSON / CC GENERAL,Constitutional Amendment 8,,,NO,424
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 8,,,YES,135
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Constitutional Amendment 8,,,NO,131
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 8,,,YES,529
+Cole,JEFFERSON / JC FAIRGROUNDS,Constitutional Amendment 8,,,NO,486
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 8,,,YES,732
+Cole,JEFFERSON / SCOTT STATION,Constitutional Amendment 8,,,NO,524
+Cole,LIBERTY / TAOS,Constitutional Amendment 8,,,YES,901
+Cole,LIBERTY / TAOS,Constitutional Amendment 8,,,NO,602
+Cole,MARION / CENTERTOWN,Constitutional Amendment 8,,,YES,314
+Cole,MARION / CENTERTOWN,Constitutional Amendment 8,,,NO,171
+Cole,MARION / ST. MARTINS,Constitutional Amendment 8,,,YES,645
+Cole,MARION / ST. MARTINS,Constitutional Amendment 8,,,NO,437
+Cole,MOREAU / LOHMAN,Constitutional Amendment 8,,,YES,232
+Cole,MOREAU / LOHMAN,Constitutional Amendment 8,,,NO,147
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 8,,,YES,374
+Cole,MOREAU / RUSSELLVILLE,Constitutional Amendment 8,,,NO,234
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 8,,,YES,218
+Cole,OSAGE / ST. THOMAS,Constitutional Amendment 8,,,NO,140
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 8,,,YES,833
+Cole,OSAGE / WARDSVILLE,Constitutional Amendment 8,,,NO,463
+Cole,ABSENTEE,Constitutional Amendment 8,,,YES,2247
+Cole,ABSENTEE,Constitutional Amendment 8,,,NO,2769
+Cole,Ward 1 Precinct 1,Proposition A,,,YES,173
+Cole,Ward 1 Precinct 1,Proposition A,,,NO,486
+Cole,Ward 1 Precinct 2,Proposition A,,,YES,298
+Cole,Ward 1 Precinct 2,Proposition A,,,NO,469
+Cole,Ward 1 Precinct 3,Proposition A,,,YES,349
+Cole,Ward 1 Precinct 3,Proposition A,,,NO,455
+Cole,Ward 2 Precinct 1,Proposition A,,,YES,106
+Cole,Ward 2 Precinct 1,Proposition A,,,NO,279
+Cole,Ward 2 Precinct 2,Proposition A,,,YES,206
+Cole,Ward 2 Precinct 2,Proposition A,,,NO,442
+Cole,Ward 2 Precinct 3,Proposition A,,,YES,170
+Cole,Ward 2 Precinct 3,Proposition A,,,NO,271
+Cole,Ward 3 Precinct 1,Proposition A,,,YES,356
+Cole,Ward 3 Precinct 1,Proposition A,,,NO,556
+Cole,Ward 3 Precinct 2,Proposition A,,,YES,296
+Cole,Ward 3 Precinct 2,Proposition A,,,NO,489
+Cole,Ward 3 Precinct 3,Proposition A,,,YES,419
+Cole,Ward 3 Precinct 3,Proposition A,,,NO,584
+Cole,Ward 4 Precinct 1,Proposition A,,,YES,549
+Cole,Ward 4 Precinct 1,Proposition A,,,NO,813
+Cole,Ward 4 Precinct 2,Proposition A,,,YES,673
+Cole,Ward 4 Precinct 2,Proposition A,,,NO,764
+Cole,Ward 5 Precinct 1,Proposition A,,,YES,289
+Cole,Ward 5 Precinct 1,Proposition A,,,NO,680
+Cole,Ward 5 Precinct 2,Proposition A,,,YES,342
+Cole,Ward 5 Precinct 2,Proposition A,,,NO,485
+Cole,Ward 5 Precinct 3,Proposition A,,,YES,136
+Cole,Ward 5 Precinct 3,Proposition A,,,NO,206
+Cole,CLARK / BRAZITO,Proposition A,,,YES,440
+Cole,CLARK / BRAZITO,Proposition A,,,NO,359
+Cole,CLARK / EUGENE,Proposition A,,,YES,285
+Cole,CLARK / EUGENE,Proposition A,,,NO,227
+Cole,JEFFERSON / APACHE FLATS,Proposition A,,,YES,540
+Cole,JEFFERSON / APACHE FLATS,Proposition A,,,NO,795
+Cole,JEFFERSON / CC GENERAL,Proposition A,,,YES,502
+Cole,JEFFERSON / CC GENERAL,Proposition A,,,NO,536
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Proposition A,,,YES,117
+Cole,JEFFERSON / EXPRESSWAY RENTALS,Proposition A,,,NO,152
+Cole,JEFFERSON / JC FAIRGROUNDS,Proposition A,,,YES,441
+Cole,JEFFERSON / JC FAIRGROUNDS,Proposition A,,,NO,577
+Cole,JEFFERSON / SCOTT STATION,Proposition A,,,YES,606
+Cole,JEFFERSON / SCOTT STATION,Proposition A,,,NO,643
+Cole,LIBERTY / TAOS,Proposition A,,,YES,765
+Cole,LIBERTY / TAOS,Proposition A,,,NO,730
+Cole,MARION / CENTERTOWN,Proposition A,,,YES,258
+Cole,MARION / CENTERTOWN,Proposition A,,,NO,229
+Cole,MARION / ST. MARTINS,Proposition A,,,YES,541
+Cole,MARION / ST. MARTINS,Proposition A,,,NO,534
+Cole,MOREAU / LOHMAN,Proposition A,,,YES,225
+Cole,MOREAU / LOHMAN,Proposition A,,,NO,149
+Cole,MOREAU / RUSSELLVILLE,Proposition A,,,YES,300
+Cole,MOREAU / RUSSELLVILLE,Proposition A,,,NO,303
+Cole,OSAGE / ST. THOMAS,Proposition A,,,YES,175
+Cole,OSAGE / ST. THOMAS,Proposition A,,,NO,182
+Cole,OSAGE / WARDSVILLE,Proposition A,,,YES,705
+Cole,OSAGE / WARDSVILLE,Proposition A,,,NO,582
+Cole,ABSENTEE,Proposition A,,,YES,1702
+Cole,ABSENTEE,Proposition A,,,NO,3319
+Cole,Ward 1 Precinct 1,Jefferson Proposition 1,,,YES,266
+Cole,Ward 1 Precinct 1,Jefferson Proposition 1,,,NO,399
+Cole,Ward 1 Precinct 2,Jefferson Proposition 1,,,YES,412
+Cole,Ward 1 Precinct 2,Jefferson Proposition 1,,,NO,368
+Cole,Ward 1 Precinct 3,Jefferson Proposition 1,,,YES,446
+Cole,Ward 1 Precinct 3,Jefferson Proposition 1,,,NO,364
+Cole,Ward 2 Precinct 1,Jefferson Proposition 1,,,YES,169
+Cole,Ward 2 Precinct 1,Jefferson Proposition 1,,,NO,220
+Cole,Ward 2 Precinct 2,Jefferson Proposition 1,,,YES,377
+Cole,Ward 2 Precinct 2,Jefferson Proposition 1,,,NO,278
+Cole,Ward 2 Precinct 3,Jefferson Proposition 1,,,YES,216
+Cole,Ward 2 Precinct 3,Jefferson Proposition 1,,,NO,230
+Cole,Ward 3 Precinct 1,Jefferson Proposition 1,,,YES,559
+Cole,Ward 3 Precinct 1,Jefferson Proposition 1,,,NO,368
+Cole,Ward 3 Precinct 2,Jefferson Proposition 1,,,YES,417
+Cole,Ward 3 Precinct 2,Jefferson Proposition 1,,,NO,376
+Cole,Ward 3 Precinct 3,Jefferson Proposition 1,,,YES,588
+Cole,Ward 3 Precinct 3,Jefferson Proposition 1,,,NO,426
+Cole,Ward 4 Precinct 1,Jefferson Proposition 1,,,YES,775
+Cole,Ward 4 Precinct 1,Jefferson Proposition 1,,,NO,592
+Cole,Ward 4 Precinct 2,Jefferson Proposition 1,,,YES,884
+Cole,Ward 4 Precinct 2,Jefferson Proposition 1,,,NO,559
+Cole,Ward 5 Precinct 1,Jefferson Proposition 1,,,YES,515
+Cole,Ward 5 Precinct 1,Jefferson Proposition 1,,,NO,464
+Cole,Ward 5 Precinct 2,Jefferson Proposition 1,,,YES,482
+Cole,Ward 5 Precinct 2,Jefferson Proposition 1,,,NO,358
+Cole,Ward 5 Precinct 3,Jefferson Proposition 1,,,YES,189
+Cole,Ward 5 Precinct 3,Jefferson Proposition 1,,,NO,154
+Cole,ABSENTEE,Jefferson Proposition 1,,,YES,1728
+Cole,ABSENTEE,Jefferson Proposition 1,,,NO,1237

@@ -354,3 +354,112 @@ county source PDFs: 'Steven E. McIntosh', 'Shad McGuire', 'Mary McKenna',
 'Gail McCann Beatty', ...). NOTE: 'Roth Mcelvain' is the certified file's
 own spelling and is kept as-is. Reverse-check re-run over all county CSVs:
 0 gaps. If titlecase_name is ever improved, this pass remains harmless.
+
+# 2026-11-03 GENERAL ELECTION — parsing campaign (Dec 2026)
+
+Certified crosscheck file: `2026/20261103__mo__general__county.csv` (scraped
+from enr.sos.mo.gov via `scrape_county_results.py --date 20261103`). Shared
+helpers for the general: `2026/parse_general_common.py` (ELECTION,
+county_certified, crosscheck, reverse_check, retention helpers). All CSVs
+written to `2026/counties/20261103__mo__general__<county>__precinct.csv` and
+gated on the 4 external test groups + image/text spot verification.
+
+## Done — text-layer sources
+- **Boone** (ES&S wide CSV `20261103PGN.csv`, dialect with 4 header rows;
+  `ZZZ COUNTY TOTALS` footer must be skipped — it doubles column sums);
+  3,965 rows/61 precincts; PGN PDF used as spot-check reference.
+- **St Louis County** (long-format CSV, same dialect as primary);
+  72,005 rows/974 precincts, 93/93 certified checked.
+- **Christian** (Dominion Precinct Summary, 54pp text) 841 rows/27 precincts;
+  **Ralls** (24pp) 320 rows/8 precincts — shared core
+  `parse_general_dominion_ps.py`; both 0 mismatches.
+- **Lafayette** (ES&S per-precinct PDFs, 19 files) 950 rows/18 precincts.
+  NOTE: printed Total Votes EXCLUDES write-in rows; write-in % uses it anyway.
+- **Jackson** (county SOVC text, 244pp) 4,800 rows/117 precinct groups,
+  60 certified checked; document has no write-in column — certified write-in
+  (named KathleenMae Rogers) rows absent, documented. County `Total` summary
+  block must be suppressed (it double-counts as a fake 'Total' precinct).
+- **Kansas City** (ES&S Ward Precinct Canvass text, 680pp) 7,777 rows/135
+  sections/26 contests; W14-P16,17 printed twice with complementary halves —
+  merged by summing, results equal certified; W21 label absent but sums
+  reconcile; SS8 0-vote contest absent from report (documented gap).
+- **Jefferson** (Dominion SOVC text, 149pp) 2,538 rows/51 precincts +
+  Central Poll + by-mail Absentee aggregates; grand-total validation per
+  contest: precincts+CP+AB = printed Total for all 39 contests.
+- **Cass** (Dominion SOVC pages interleaved with county Summary in the
+  'Election Summary' PDF, 30pp text) 1,436 rows/39 sections + Absentee = 40.
+- **St Louis City** (Precinct Results, 2745pp = 183 precincts × 15pp) 11,892
+  rows; 184th primary precinct (W09-P04A) has no section — votes confirmed
+  not lost via certified sums.
+- **Greene** (ES&S Summary Precinct Results, 522pp) 4,750 rows/82 sections;
+  values are text-layer only (raster renders blank) — verified by full-file
+  pdftotext -layout re-extraction, 0/4750 diffs.
+- **Knox** — PRIMARY WAS summary-only; general's 6 files (5 precincts +
+  Absentee) are COMPLETE: 228 rows/6 precincts, all 24 certified candidates
+  match exactly (the ALL header's "7th precinct" is the Absentee count).
+
+## Done — OCR sources
+- **Adair** (ES&S block report, 85pp OCR) 546 rows/12 precincts (KV1-KV4 +
+  TSU + Rural/Brashear/Novinger + Absentee/Central/Provisional/Federal);
+  all 85 pages image-verified. OCR artifacts handled generically in
+  `parse_general_adair.py`: 'Precincts Reported' div reads as a heading and
+  must be skipped; merged '1,158 56.76%' vote cells; party column collapsed
+  to votes (party backfilled from certified); header-carried party tables
+  ('Candidate | REP | Total'); merged 'David Goring REP' name/party;
+  trailing 'Write-in (undeclared)' dup tables (skip; OCR variant
+  'underdared' included); heading-less continuation tables restored via
+  page override (Rural p044 + Federal p078 = Hardwick 432/323 + 6/4 —
+  3500 certified = 3062+432+6 exactly); 'Unofficial Election Results' KV4
+  header accepted; KV3 block spans 6 pages with 3 contests/page.
+
+### OCR counties done (Dec 13)
+- **Carroll** (Dominion Precinct Summary, 26pp OCR) 524 rows/13 precincts;
+  banner names OCR-lost on 9/13 sections — all 13 read visually; the print
+  reads 'EGYPT I/EGYPT II/PRAIRIE' (OCR doubled the II).
+- **Holt** (18pp: 3pp county summary + 5 Precinct-Summary sections) 155
+  rows/5 sections (Craig, Maitland, Mound City, Oregon, ABSENTEE). Was
+  summary-only in the PRIMARY; the general file carries real sections.
+- **Platte** (Dominion SOVC, 27pp OCR) 1,612 rows/29 precincts + Absentee,
+  29/29 certified checked. Label rows untrustworthy — value rows keyed by
+  constant Reg. Voters fingerprints (29 unique regs sum to printed county
+  total). _CV_FIXES render transcriptions: p013 Absentee Total (5442+8429+19),
+  p019 Houston Lake Use Tax (68/27), p022 Prop F (1460/2503). Prop P/F/I are
+  City-of-Parkville questions (place-prefixed); 'Mary Mckenna'->McKenna.
+- **Chariton** (Dominion SOVC, 16pp OCR) 468 rows/11 precincts + ABSENTEE,
+  23/23 certified checked, all 16 pages image-verified; rows keyed by
+  Reg.-Voters fingerprints (+ ABSENTEE by its 190-ballot fingerprint);
+  'Rjsty Black'->'Rusty Black'; 'Andrea Vandeloech T' is the print's own wrap.
+- **Cole** (Scytek Turnout & Abstract, 24pp OCR) 1,466 rows/29 precincts
+  (labels match the primary CSV exactly after casing canonicalization),
+  27/27 certified checked + all 11 local-only contests reconciled against
+  the county Cumulative printed totals; all 22 data pages image-verified.
+  OCR drops WRITE IN cells on multi-candidate pages — recovered as
+  Total-Votes-minus-named-sum, each recovery image-confirmed.
+- CACHE HYGIENE: two concurrent paddleocr_convert workers raced on the shared
+  `2026/ocr_cache/chunk.pdf` path — Chariton got 4 phantom Holt pages
+  (p016-p020) and Cole T&A shifted/dup pages; fixed by deleting the phantom
+  pages and reconverting single-threaded. Never run two converters at once.
+
+## Vendor summary (dead ends / not parseable)
+- Bates, Benton, Callaway (Dominion Election Summary OCR, county totals
+  only — every page repeats the same county turnout), Iron (3pp), Cedar
+  (5pp garbled text summary): NO precinct data → no CSVs.
+- Vernon (2pp canvass) 14 precincts counted but totals only; Jefferson
+  Certification (13pp scanned); Cole Cumulative (3pp): totals documents,
+  no precinct detail. Cole Turnout+Abstract (24pp) IS per-precinct (Ward N
+  Precinct M matrices) — parsed by 2026/parse_general_cole.py.
+
+## Cross-county conventions established this cycle
+- Retention (judicial) questions → certified schema: office
+  'Missouri Supreme Court' / 'Court of Appeals - <east|west|south>ern
+  District' (also 'Circuit Judge'/'Associate Circuit Judge' with
+  'NN - Division N' districts in some counties), party 'Yes Votes'
+  (SOS also lists) / 'No Votes' (printed by counties, absent from
+  SOS ENR — kept, shows as [?]), candidate = certified judge spelling.
+- Write-Ins: source aggregate rows kept as candidate 'Write-Ins', party WI;
+  SOS ENR splits some aggregates into named write-ins (Kevin VanStory,
+  Kimberly Niffen, KathleenMae Rogers) with the aggregate key at 0 — the
+  recurring documented mismatch pattern (precinct sums ≠ 0 aggregate) is
+  accepted as a source-vs-SOS convention difference; printed values kept.
+- The certified county file itself is a first-class deliverable
+  (20261103__mo__general__county.csv), written by scrape_county_results.py.
