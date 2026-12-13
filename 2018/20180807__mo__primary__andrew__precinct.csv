@@ -1,12 +1,12 @@
 county,precinct,office,district,candidate,party,votes
-Andrew,CLAY/FILMORE,,,Registered Voters,,599
-Andrew,CLAY/FILMORE,,,Ballots Cast,,249
-Andrew,CLAY/FILMORE,,,,Non-Partisan,6
-Andrew,CLAY/FILMORE,,,,REP,198
-Andrew,CLAY/FILMORE,,,,DEM,43
-Andrew,CLAY/FILMORE,,,,LIB,0
-Andrew,CLAY/FILMORE,,,,GRN,2
-Andrew,CLAY/FILMORE,,,,CST,0
+Andrew,CLAY/FILMORE,Registered Voters,,Registered Voters,,599
+Andrew,CLAY/FILMORE,Ballots Cast,,Ballots Cast,,249
+Andrew,CLAY/FILMORE,Ballots Cast,,,Non-Partisan,6
+Andrew,CLAY/FILMORE,Ballots Cast,,,REP,198
+Andrew,CLAY/FILMORE,Ballots Cast,,,DEM,43
+Andrew,CLAY/FILMORE,Ballots Cast,,,LIB,0
+Andrew,CLAY/FILMORE,Ballots Cast,,,GRN,2
+Andrew,CLAY/FILMORE,Ballots Cast,,,CST,0
 Andrew,CLAY/FILMORE,U.S. Senate,,Tony Monetti,REP,18
 Andrew,CLAY/FILMORE,U.S. Senate,,Austin Petersen,REP,13
 Andrew,CLAY/FILMORE,U.S. Senate,,Josh Hawley,REP,95
@@ -48,14 +48,14 @@ Andrew,CLAY/FILMORE,U.S. Senate,,Jo Crain,GRN,0
 Andrew,CLAY/FILMORE,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,CLAY/FILMORE,State Auditor,,Don Fitz,GRN,0
 Andrew,CLAY/FILMORE,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,LINCOLN,,,Registered Voters,,772
-Andrew,LINCOLN,,,Ballots Cast,,294
-Andrew,LINCOLN,,,,Non-Partisan,5
-Andrew,LINCOLN,,,,REP,237
-Andrew,LINCOLN,,,,DEM,51
-Andrew,LINCOLN,,,,LIB,1
-Andrew,LINCOLN,,,,GRN,0
-Andrew,LINCOLN,,,,CST,0
+Andrew,LINCOLN,Registered Voters,,Registered Voters,,772
+Andrew,LINCOLN,Ballots Cast,,Ballots Cast,,294
+Andrew,LINCOLN,Ballots Cast,,,Non-Partisan,5
+Andrew,LINCOLN,Ballots Cast,,,REP,237
+Andrew,LINCOLN,Ballots Cast,,,DEM,51
+Andrew,LINCOLN,Ballots Cast,,,LIB,1
+Andrew,LINCOLN,Ballots Cast,,,GRN,0
+Andrew,LINCOLN,Ballots Cast,,,CST,0
 Andrew,LINCOLN,U.S. Senate,,Tony Monetti,REP,24
 Andrew,LINCOLN,U.S. Senate,,Austin Petersen,REP,13
 Andrew,LINCOLN,U.S. Senate,,Josh Hawley,REP,102
@@ -97,14 +97,14 @@ Andrew,LINCOLN,U.S. Senate,,Jo Crain,GRN,0
 Andrew,LINCOLN,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,LINCOLN,State Auditor,,Don Fitz,GRN,0
 Andrew,LINCOLN,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,NE/SE,,,Registered Voters,,2431
-Andrew,NE/SE,,,Ballots Cast,,774
-Andrew,NE/SE,,,,Non-Partisan,8
-Andrew,NE/SE,,,,REP,553
-Andrew,NE/SE,,,,DEM,207
-Andrew,NE/SE,,,,LIB,3
-Andrew,NE/SE,,,,GRN,1
-Andrew,NE/SE,,,,CST,2
+Andrew,NE/SE,Registered Voters,,Registered Voters,,2431
+Andrew,NE/SE,Ballots Cast,,Ballots Cast,,774
+Andrew,NE/SE,Ballots Cast,,,Non-Partisan,8
+Andrew,NE/SE,Ballots Cast,,,REP,553
+Andrew,NE/SE,Ballots Cast,,,DEM,207
+Andrew,NE/SE,Ballots Cast,,,LIB,3
+Andrew,NE/SE,Ballots Cast,,,GRN,1
+Andrew,NE/SE,Ballots Cast,,,CST,2
 Andrew,NE/SE,U.S. Senate,,Tony Monetti,REP,45
 Andrew,NE/SE,U.S. Senate,,Austin Petersen,REP,41
 Andrew,NE/SE,U.S. Senate,,Josh Hawley,REP,270
@@ -146,14 +146,14 @@ Andrew,NE/SE,U.S. Senate,,Jo Crain,GRN,0
 Andrew,NE/SE,U.S. Senate,,Jerome Bauer,GRN,1
 Andrew,NE/SE,State Auditor,,Don Fitz,GRN,1
 Andrew,NE/SE,State Auditor,,Jacob Luetkemeyer,CST,2
-Andrew,NW/SW,,,Registered Voters,,2098
-Andrew,NW/SW,,,Ballots Cast,,811
-Andrew,NW/SW,,,,Non-Partisan,12
-Andrew,NW/SW,,,,REP,579
-Andrew,NW/SW,,,,DEM,215
-Andrew,NW/SW,,,,LIB,0
-Andrew,NW/SW,,,,GRN,3
-Andrew,NW/SW,,,,CST,2
+Andrew,NW/SW,Registered Voters,,Registered Voters,,2098
+Andrew,NW/SW,Ballots Cast,,Ballots Cast,,811
+Andrew,NW/SW,Ballots Cast,,,Non-Partisan,12
+Andrew,NW/SW,Ballots Cast,,,REP,579
+Andrew,NW/SW,Ballots Cast,,,DEM,215
+Andrew,NW/SW,Ballots Cast,,,LIB,0
+Andrew,NW/SW,Ballots Cast,,,GRN,3
+Andrew,NW/SW,Ballots Cast,,,CST,2
 Andrew,NW/SW,U.S. Senate,,Tony Monetti,REP,40
 Andrew,NW/SW,U.S. Senate,,Austin Petersen,REP,35
 Andrew,NW/SW,U.S. Senate,,Josh Hawley,REP,261
@@ -195,14 +195,14 @@ Andrew,NW/SW,U.S. Senate,,Jo Crain,GRN,2
 Andrew,NW/SW,U.S. Senate,,Jerome Bauer,GRN,1
 Andrew,NW/SW,State Auditor,,Don Fitz,GRN,3
 Andrew,NW/SW,State Auditor,,Jacob Luetkemeyer,CST,2
-Andrew,BEELER/JG/CC,,,Registered Voters,,3666
-Andrew,BEELER/JG/CC,,,Ballots Cast,,1192
-Andrew,BEELER/JG/CC,,,,Non-Partisan,11
-Andrew,BEELER/JG/CC,,,,REP,847
-Andrew,BEELER/JG/CC,,,,DEM,323
-Andrew,BEELER/JG/CC,,,,LIB,4
-Andrew,BEELER/JG/CC,,,,GRN,3
-Andrew,BEELER/JG/CC,,,,CST,4
+Andrew,BEELER/JG/CC,Registered Voters,,Registered Voters,,3666
+Andrew,BEELER/JG/CC,Ballots Cast,,Ballots Cast,,1192
+Andrew,BEELER/JG/CC,Ballots Cast,,,Non-Partisan,11
+Andrew,BEELER/JG/CC,Ballots Cast,,,REP,847
+Andrew,BEELER/JG/CC,Ballots Cast,,,DEM,323
+Andrew,BEELER/JG/CC,Ballots Cast,,,LIB,4
+Andrew,BEELER/JG/CC,Ballots Cast,,,GRN,3
+Andrew,BEELER/JG/CC,Ballots Cast,,,CST,4
 Andrew,BEELER/JG/CC,U.S. Senate,,Tony Monetti,REP,58
 Andrew,BEELER/JG/CC,U.S. Senate,,Austin Petersen,REP,57
 Andrew,BEELER/JG/CC,U.S. Senate,,Josh Hawley,REP,455
@@ -244,14 +244,14 @@ Andrew,BEELER/JG/CC,U.S. Senate,,Jo Crain,GRN,0
 Andrew,BEELER/JG/CC,U.S. Senate,,Jerome Bauer,GRN,2
 Andrew,BEELER/JG/CC,State Auditor,,Don Fitz,GRN,2
 Andrew,BEELER/JG/CC,State Auditor,,Jacob Luetkemeyer,CST,1
-Andrew,BOLCKOW/RDALE/WPLT,,,Registered Voters,,938
-Andrew,BOLCKOW/RDALE/WPLT,,,Ballots Cast,,374
-Andrew,BOLCKOW/RDALE/WPLT,,,,Non-Partisan,6
-Andrew,BOLCKOW/RDALE/WPLT,,,,REP,286
-Andrew,BOLCKOW/RDALE/WPLT,,,,DEM,78
-Andrew,BOLCKOW/RDALE/WPLT,,,,LIB,3
-Andrew,BOLCKOW/RDALE/WPLT,,,,GRN,0
-Andrew,BOLCKOW/RDALE/WPLT,,,,CST,1
+Andrew,BOLCKOW/RDALE/WPLT,Registered Voters,,Registered Voters,,938
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,Ballots Cast,,374
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,,Non-Partisan,6
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,,REP,286
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,,DEM,78
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,,LIB,3
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,,GRN,0
+Andrew,BOLCKOW/RDALE/WPLT,Ballots Cast,,,CST,1
 Andrew,BOLCKOW/RDALE/WPLT,U.S. Senate,,Tony Monetti,REP,30
 Andrew,BOLCKOW/RDALE/WPLT,U.S. Senate,,Austin Petersen,REP,21
 Andrew,BOLCKOW/RDALE/WPLT,U.S. Senate,,Josh Hawley,REP,135
@@ -293,14 +293,14 @@ Andrew,BOLCKOW/RDALE/WPLT,U.S. Senate,,Jo Crain,GRN,0
 Andrew,BOLCKOW/RDALE/WPLT,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,BOLCKOW/RDALE/WPLT,State Auditor,,Don Fitz,GRN,0
 Andrew,BOLCKOW/RDALE/WPLT,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,EPLATTE/EEMPIRE,,,Registered Voters,,305
-Andrew,EPLATTE/EEMPIRE,,,Ballots Cast,,130
-Andrew,EPLATTE/EEMPIRE,,,,Non-Partisan,4
-Andrew,EPLATTE/EEMPIRE,,,,REP,110
-Andrew,EPLATTE/EEMPIRE,,,,DEM,13
-Andrew,EPLATTE/EEMPIRE,,,,LIB,0
-Andrew,EPLATTE/EEMPIRE,,,,GRN,2
-Andrew,EPLATTE/EEMPIRE,,,,CST,1
+Andrew,EPLATTE/EEMPIRE,Registered Voters,,Registered Voters,,305
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,Ballots Cast,,130
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,,Non-Partisan,4
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,,REP,110
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,,DEM,13
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,,LIB,0
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,,GRN,2
+Andrew,EPLATTE/EEMPIRE,Ballots Cast,,,CST,1
 Andrew,EPLATTE/EEMPIRE,U.S. Senate,,Tony Monetti,REP,6
 Andrew,EPLATTE/EEMPIRE,U.S. Senate,,Austin Petersen,REP,7
 Andrew,EPLATTE/EEMPIRE,U.S. Senate,,Josh Hawley,REP,59
@@ -342,14 +342,14 @@ Andrew,EPLATTE/EEMPIRE,U.S. Senate,,Jo Crain,GRN,0
 Andrew,EPLATTE/EEMPIRE,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,EPLATTE/EEMPIRE,State Auditor,,Don Fitz,GRN,1
 Andrew,EPLATTE/EEMPIRE,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,ROCHESTER,,,Registered Voters,,523
-Andrew,ROCHESTER,,,Ballots Cast,,227
-Andrew,ROCHESTER,,,,Non-Partisan,1
-Andrew,ROCHESTER,,,,REP,185
-Andrew,ROCHESTER,,,,DEM,39
-Andrew,ROCHESTER,,,,LIB,0
-Andrew,ROCHESTER,,,,GRN,0
-Andrew,ROCHESTER,,,,CST,2
+Andrew,ROCHESTER,Registered Voters,,Registered Voters,,523
+Andrew,ROCHESTER,Ballots Cast,,Ballots Cast,,227
+Andrew,ROCHESTER,Ballots Cast,,,Non-Partisan,1
+Andrew,ROCHESTER,Ballots Cast,,,REP,185
+Andrew,ROCHESTER,Ballots Cast,,,DEM,39
+Andrew,ROCHESTER,Ballots Cast,,,LIB,0
+Andrew,ROCHESTER,Ballots Cast,,,GRN,0
+Andrew,ROCHESTER,Ballots Cast,,,CST,2
 Andrew,ROCHESTER,U.S. Senate,,Tony Monetti,REP,18
 Andrew,ROCHESTER,U.S. Senate,,Austin Petersen,REP,9
 Andrew,ROCHESTER,U.S. Senate,,Josh Hawley,REP,99
@@ -391,14 +391,14 @@ Andrew,ROCHESTER,U.S. Senate,,Jo Crain,GRN,0
 Andrew,ROCHESTER,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,ROCHESTER,State Auditor,,Don Fitz,GRN,0
 Andrew,ROCHESTER,State Auditor,,Jacob Luetkemeyer,CST,1
-Andrew,HELENA,,,Registered Voters,,408
-Andrew,HELENA,,,Ballots Cast,,165
-Andrew,HELENA,,,,Non-Partisan,4
-Andrew,HELENA,,,,REP,135
-Andrew,HELENA,,,,DEM,26
-Andrew,HELENA,,,,LIB,0
-Andrew,HELENA,,,,GRN,0
-Andrew,HELENA,,,,CST,0
+Andrew,HELENA,Registered Voters,,Registered Voters,,408
+Andrew,HELENA,Ballots Cast,,Ballots Cast,,165
+Andrew,HELENA,Ballots Cast,,,Non-Partisan,4
+Andrew,HELENA,Ballots Cast,,,REP,135
+Andrew,HELENA,Ballots Cast,,,DEM,26
+Andrew,HELENA,Ballots Cast,,,LIB,0
+Andrew,HELENA,Ballots Cast,,,GRN,0
+Andrew,HELENA,Ballots Cast,,,CST,0
 Andrew,HELENA,U.S. Senate,,Tony Monetti,REP,8
 Andrew,HELENA,U.S. Senate,,Austin Petersen,REP,6
 Andrew,HELENA,U.S. Senate,,Josh Hawley,REP,70
@@ -440,14 +440,14 @@ Andrew,HELENA,U.S. Senate,,Jo Crain,GRN,0
 Andrew,HELENA,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,HELENA,State Auditor,,Don Fitz,GRN,0
 Andrew,HELENA,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,EMONROE,,,Registered Voters,,271
-Andrew,EMONROE,,,Ballots Cast,,120
-Andrew,EMONROE,,,,Non-Partisan,5
-Andrew,EMONROE,,,,REP,97
-Andrew,EMONROE,,,,DEM,17
-Andrew,EMONROE,,,,LIB,1
-Andrew,EMONROE,,,,GRN,0
-Andrew,EMONROE,,,,CST,0
+Andrew,EMONROE,Registered Voters,,Registered Voters,,271
+Andrew,EMONROE,Ballots Cast,,Ballots Cast,,120
+Andrew,EMONROE,Ballots Cast,,,Non-Partisan,5
+Andrew,EMONROE,Ballots Cast,,,REP,97
+Andrew,EMONROE,Ballots Cast,,,DEM,17
+Andrew,EMONROE,Ballots Cast,,,LIB,1
+Andrew,EMONROE,Ballots Cast,,,GRN,0
+Andrew,EMONROE,Ballots Cast,,,CST,0
 Andrew,EMONROE,U.S. Senate,,Tony Monetti,REP,1
 Andrew,EMONROE,U.S. Senate,,Austin Petersen,REP,10
 Andrew,EMONROE,U.S. Senate,,Josh Hawley,REP,59
@@ -489,14 +489,14 @@ Andrew,EMONROE,U.S. Senate,,Jo Crain,GRN,0
 Andrew,EMONROE,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,EMONROE,State Auditor,,Don Fitz,GRN,0
 Andrew,EMONROE,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,WMONROE,,,Registered Voters,,345
-Andrew,WMONROE,,,Ballots Cast,,147
-Andrew,WMONROE,,,,Non-Partisan,1
-Andrew,WMONROE,,,,REP,127
-Andrew,WMONROE,,,,DEM,19
-Andrew,WMONROE,,,,LIB,0
-Andrew,WMONROE,,,,GRN,0
-Andrew,WMONROE,,,,CST,0
+Andrew,WMONROE,Registered Voters,,Registered Voters,,345
+Andrew,WMONROE,Ballots Cast,,Ballots Cast,,147
+Andrew,WMONROE,Ballots Cast,,,Non-Partisan,1
+Andrew,WMONROE,Ballots Cast,,,REP,127
+Andrew,WMONROE,Ballots Cast,,,DEM,19
+Andrew,WMONROE,Ballots Cast,,,LIB,0
+Andrew,WMONROE,Ballots Cast,,,GRN,0
+Andrew,WMONROE,Ballots Cast,,,CST,0
 Andrew,WMONROE,U.S. Senate,,Tony Monetti,REP,13
 Andrew,WMONROE,U.S. Senate,,Austin Petersen,REP,8
 Andrew,WMONROE,U.S. Senate,,Josh Hawley,REP,61
@@ -538,14 +538,14 @@ Andrew,WMONROE,U.S. Senate,,Jo Crain,GRN,0
 Andrew,WMONROE,U.S. Senate,,Jerome Bauer,GRN,0
 Andrew,WMONROE,State Auditor,,Don Fitz,GRN,0
 Andrew,WMONROE,State Auditor,,Jacob Luetkemeyer,CST,0
-Andrew,ABSENTEE,,,Registered Voters,,0
-Andrew,ABSENTEE,,,Ballots Cast,,280
-Andrew,ABSENTEE,,,,Non-Partisan,3
-Andrew,ABSENTEE,,,,REP,200
-Andrew,ABSENTEE,,,,DEM,77
-Andrew,ABSENTEE,,,,LIB,0
-Andrew,ABSENTEE,,,,GRN,0
-Andrew,ABSENTEE,,,,CST,0
+Andrew,ABSENTEE,Registered Voters,,Registered Voters,,0
+Andrew,ABSENTEE,Ballots Cast,,Ballots Cast,,280
+Andrew,ABSENTEE,Ballots Cast,,,Non-Partisan,3
+Andrew,ABSENTEE,Ballots Cast,,,REP,200
+Andrew,ABSENTEE,Ballots Cast,,,DEM,77
+Andrew,ABSENTEE,Ballots Cast,,,LIB,0
+Andrew,ABSENTEE,Ballots Cast,,,GRN,0
+Andrew,ABSENTEE,Ballots Cast,,,CST,0
 Andrew,ABSENTEE,U.S. Senate,,Tony Monetti,REP,16
 Andrew,ABSENTEE,U.S. Senate,,Austin Petersen,REP,9
 Andrew,ABSENTEE,U.S. Senate,,Josh Hawley,REP,115

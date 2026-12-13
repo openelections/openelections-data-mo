@@ -1,6 +1,6 @@
 county,precinct,office,district,candidate,party,votes
-Saline,Blackburn,,,Registered Voters,,463
-Saline,Blackburn,,,Ballots Cast,,140
+Saline,Blackburn,Registered Voters,,Registered Voters,,463
+Saline,Blackburn,Ballots Cast,,Ballots Cast,,140
 Saline,Blackburn,U.S. Senate,,Toni Monetti,REP,8
 Saline,Blackburn,U.S. Senate,,Austin Petersen,REP,18
 Saline,Blackburn,U.S. Senate,,Josh Hawley,REP,41
@@ -41,8 +41,8 @@ Saline,Blackburn,U.S. House,5,E.C. Fredland,CST,0
 Saline,Blackburn,State House,51,Dean A. Dohrman,REP,77
 Saline,Blackburn,State House,51,Vince Lutterbie,DEM,34
 Saline,Blackburn,State House,51,William Truman (Bill) Wayne,LIB,0
-Saline,Blackwater,,,Registered Voters,,500
-Saline,Blackwater,,,Ballots Cast,,161
+Saline,Blackwater,Registered Voters,,Registered Voters,,500
+Saline,Blackwater,Ballots Cast,,Ballots Cast,,161
 Saline,Blackwater,U.S. Senate,,Toni Monetti,REP,8
 Saline,Blackwater,U.S. Senate,,Austin Petersen,REP,14
 Saline,Blackwater,U.S. Senate,,Josh Hawley,REP,55
@@ -82,8 +82,8 @@ Saline,Blackwater,U.S. House,5,Maurice Copeland,GRN,0
 Saline,Blackwater,U.S. House,5,E.C. Fredland,CST,0
 Saline,Blackwater,State House,48,Dave Muntzel,REP,83
 Saline,Blackwater,State House,48,Raymond (Jeff) Faubion,DEM,57
-Saline,Hardeman,,,Registered Voters,,358
-Saline,Hardeman,,,Ballots Cast,,114
+Saline,Hardeman,Registered Voters,,Registered Voters,,358
+Saline,Hardeman,Ballots Cast,,Ballots Cast,,114
 Saline,Hardeman,U.S. Senate,,Toni Monetti,REP,5
 Saline,Hardeman,U.S. Senate,,Austin Petersen,REP,8
 Saline,Hardeman,U.S. Senate,,Josh Hawley,REP,30
@@ -123,8 +123,8 @@ Saline,Hardeman,U.S. House,5,Maurice Copeland,GRN,0
 Saline,Hardeman,U.S. House,5,E.C. Fredland,CST,0
 Saline,Hardeman,State House,48,Dave Muntzel,REP,44
 Saline,Hardeman,State House,48,Raymond (Jeff) Faubion,DEM,40
-Saline,Herndon,,,Registered Voters,,395
-Saline,Herndon,,,Ballots Cast,,119
+Saline,Herndon,Registered Voters,,Registered Voters,,395
+Saline,Herndon,Ballots Cast,,Ballots Cast,,119
 Saline,Herndon,U.S. Senate,,Toni Monetti,REP,4
 Saline,Herndon,U.S. Senate,,Austin Petersen,REP,2
 Saline,Herndon,U.S. Senate,,Josh Hawley,REP,47
@@ -165,8 +165,8 @@ Saline,Herndon,U.S. House,5,E.C. Fredland,CST,0
 Saline,Herndon,State House,51,Dean A. Dohrman,REP,77
 Saline,Herndon,State House,51,Vince Lutterbie,DEM,30
 Saline,Herndon,State House,51,William Truman (Bill) Wayne,LIB,1
-Saline,Marshall 1,,,Registered Voters,,2522
-Saline,Marshall 1,,,Ballots Cast,,696
+Saline,Marshall 1,Registered Voters,,Registered Voters,,2522
+Saline,Marshall 1,Ballots Cast,,Ballots Cast,,696
 Saline,Marshall 1,U.S. Senate,,Toni Monetti,REP,31
 Saline,Marshall 1,U.S. Senate,,Austin Petersen,REP,25
 Saline,Marshall 1,U.S. Senate,,Josh Hawley,REP,167
@@ -207,8 +207,8 @@ Saline,Marshall 1,U.S. House,5,E.C. Fredland,CST,0
 Saline,Marshall 1,State House,51,Dean A. Dohrman,REP,289
 Saline,Marshall 1,State House,51,Vince Lutterbie,DEM,292
 Saline,Marshall 1,State House,51,William Truman (Bill) Wayne,LIB,2
-Saline,Marshall 2,,,Registered Voters,,1974
-Saline,Marshall 2,,,Ballots Cast,,566
+Saline,Marshall 2,Registered Voters,,Registered Voters,,1974
+Saline,Marshall 2,Ballots Cast,,Ballots Cast,,566
 Saline,Marshall 2,U.S. Senate,,Toni Monetti,REP,28
 Saline,Marshall 2,U.S. Senate,,Austin Petersen,REP,18
 Saline,Marshall 2,U.S. Senate,,Josh Hawley,REP,182
@@ -249,8 +249,8 @@ Saline,Marshall 2,U.S. House,5,E.C. Fredland,CST,1
 Saline,Marshall 2,State House,51,Dean A. Dohrman,REP,262
 Saline,Marshall 2,State House,51,Vince Lutterbie,DEM,217
 Saline,Marshall 2,State House,51,William Truman (Bill) Wayne,LIB,0
-Saline,Marshall 3,,,Registered Voters,,1617
-Saline,Marshall 3,,,Ballots Cast,,409
+Saline,Marshall 3,Registered Voters,,Registered Voters,,1617
+Saline,Marshall 3,Ballots Cast,,Ballots Cast,,409
 Saline,Marshall 3,U.S. Senate,,Toni Monetti,REP,13
 Saline,Marshall 3,U.S. Senate,,Austin Petersen,REP,16
 Saline,Marshall 3,U.S. Senate,,Josh Hawley,REP,99
@@ -291,8 +291,8 @@ Saline,Marshall 3,U.S. House,5,E.C. Fredland,CST,0
 Saline,Marshall 3,State House,51,Dean A. Dohrman,REP,165
 Saline,Marshall 3,State House,51,Vince Lutterbie,DEM,185
 Saline,Marshall 3,State House,51,William Truman (Bill) Wayne,LIB,1
-Saline,Marshall 4,,,Registered Voters,,1939
-Saline,Marshall 4,,,Ballots Cast,,407
+Saline,Marshall 4,Registered Voters,,Registered Voters,,1939
+Saline,Marshall 4,Ballots Cast,,Ballots Cast,,407
 Saline,Marshall 4,U.S. Senate,,Toni Monetti,REP,27
 Saline,Marshall 4,U.S. Senate,,Austin Petersen,REP,21
 Saline,Marshall 4,U.S. Senate,,Josh Hawley,REP,95
@@ -333,8 +333,8 @@ Saline,Marshall 4,U.S. House,5,E.C. Fredland,CST,1
 Saline,Marshall 4,State House,51,Dean A. Dohrman,REP,170
 Saline,Marshall 4,State House,51,Vince Lutterbie,DEM,165
 Saline,Marshall 4,State House,51,William Truman (Bill) Wayne,LIB,2
-Saline,Malta Bend,,,Registered Voters,,346
-Saline,Malta Bend,,,Ballots Cast,,104
+Saline,Malta Bend,Registered Voters,,Registered Voters,,346
+Saline,Malta Bend,Ballots Cast,,Ballots Cast,,104
 Saline,Malta Bend,U.S. Senate,,Toni Monetti,REP,11
 Saline,Malta Bend,U.S. Senate,,Austin Petersen,REP,4
 Saline,Malta Bend,U.S. Senate,,Josh Hawley,REP,30
@@ -375,8 +375,8 @@ Saline,Malta Bend,U.S. House,5,E.C. Fredland,CST,0
 Saline,Malta Bend,State House,51,Dean A. Dohrman,REP,54
 Saline,Malta Bend,State House,51,Vince Lutterbie,DEM,29
 Saline,Malta Bend,State House,51,William Truman (Bill) Wayne,LIB,0
-Saline,Miami,,,Registered Voters,,370
-Saline,Miami,,,Ballots Cast,,119
+Saline,Miami,Registered Voters,,Registered Voters,,370
+Saline,Miami,Ballots Cast,,Ballots Cast,,119
 Saline,Miami,U.S. Senate,,Toni Monetti,REP,5
 Saline,Miami,U.S. Senate,,Austin Petersen,REP,7
 Saline,Miami,U.S. Senate,,Josh Hawley,REP,37
@@ -416,8 +416,8 @@ Saline,Miami,U.S. House,5,Maurice Copeland,GRN,0
 Saline,Miami,U.S. House,5,E.C. Fredland,CST,0
 Saline,Miami,State House,48,Dave Muntzel,REP,52
 Saline,Miami,State House,48,Raymond (Jeff) Faubion,DEM,38
-Saline,Nelson,,,Registered Voters,,179
-Saline,Nelson,,,Ballots Cast,,56
+Saline,Nelson,Registered Voters,,Registered Voters,,179
+Saline,Nelson,Ballots Cast,,Ballots Cast,,56
 Saline,Nelson,U.S. Senate,,Toni Monetti,REP,2
 Saline,Nelson,U.S. Senate,,Austin Petersen,REP,7
 Saline,Nelson,U.S. Senate,,Josh Hawley,REP,19
@@ -457,8 +457,8 @@ Saline,Nelson,U.S. House,5,Maurice Copeland,GRN,0
 Saline,Nelson,U.S. House,5,E.C. Fredland,CST,1
 Saline,Nelson,State House,48,Dave Muntzel,REP,30
 Saline,Nelson,State House,48,Raymond (Jeff) Faubion,DEM,14
-Saline,Orearville,,,Registered Voters,,288
-Saline,Orearville,,,Ballots Cast,,117
+Saline,Orearville,Registered Voters,,Registered Voters,,288
+Saline,Orearville,Ballots Cast,,Ballots Cast,,117
 Saline,Orearville,U.S. Senate,,Toni Monetti,REP,5
 Saline,Orearville,U.S. Senate,,Austin Petersen,REP,9
 Saline,Orearville,U.S. Senate,,Josh Hawley,REP,28
@@ -498,8 +498,8 @@ Saline,Orearville,U.S. House,5,Maurice Copeland,GRN,0
 Saline,Orearville,U.S. House,5,E.C. Fredland,CST,0
 Saline,Orearville,State House,48,Dave Muntzel,REP,45
 Saline,Orearville,State House,48,Raymond (Jeff) Faubion,DEM,38
-Saline,Slater,,,Registered Voters,,1570
-Saline,Slater,,,Ballots Cast,,402
+Saline,Slater,Registered Voters,,Registered Voters,,1570
+Saline,Slater,Ballots Cast,,Ballots Cast,,402
 Saline,Slater,U.S. Senate,,Toni Monetti,REP,14
 Saline,Slater,U.S. Senate,,Austin Petersen,REP,20
 Saline,Slater,U.S. Senate,,Josh Hawley,REP,99
@@ -539,8 +539,8 @@ Saline,Slater,U.S. House,5,Maurice Copeland,GRN,0
 Saline,Slater,U.S. House,5,E.C. Fredland,CST,0
 Saline,Slater,State House,48,Dave Muntzel,REP,160
 Saline,Slater,State House,48,Raymond (Jeff) Faubion,DEM,168
-Saline,Sweet Springs,,,Registered Voters,,1305
-Saline,Sweet Springs,,,Ballots Cast,,385
+Saline,Sweet Springs,Registered Voters,,Registered Voters,,1305
+Saline,Sweet Springs,Ballots Cast,,Ballots Cast,,385
 Saline,Sweet Springs,U.S. Senate,,Toni Monetti,REP,25
 Saline,Sweet Springs,U.S. Senate,,Austin Petersen,REP,20
 Saline,Sweet Springs,U.S. Senate,,Josh Hawley,REP,128
@@ -581,8 +581,8 @@ Saline,Sweet Springs,U.S. House,5,E.C. Fredland,CST,0
 Saline,Sweet Springs,State House,51,Dean A. Dohrman,REP,209
 Saline,Sweet Springs,State House,51,Vince Lutterbie,DEM,118
 Saline,Sweet Springs,State House,51,William Truman (Bill) Wayne,LIB,0
-Saline,Federal,,,Registered Voters,,0
-Saline,Federal,,,Ballots Cast,,0
+Saline,Federal,Registered Voters,,Registered Voters,,0
+Saline,Federal,Ballots Cast,,Ballots Cast,,0
 Saline,Federal,U.S. Senate,,Toni Monetti,REP,0
 Saline,Federal,U.S. Senate,,Austin Petersen,REP,0
 Saline,Federal,U.S. Senate,,Josh Hawley,REP,0
@@ -625,8 +625,8 @@ Saline,Federal,State House,48,Raymond (Jeff) Faubion,DEM,0
 Saline,Federal,State House,51,Dean A. Dohrman,REP,0
 Saline,Federal,State House,51,Vince Lutterbie,DEM,0
 Saline,Federal,State House,51,William Truman (Bill) Wayne,LIB,0
-Saline,Absentee,,,Registered Voters,,0
-Saline,Absentee,,,Ballots Cast,,267
+Saline,Absentee,Registered Voters,,Registered Voters,,0
+Saline,Absentee,Ballots Cast,,Ballots Cast,,267
 Saline,Absentee,U.S. Senate,,Toni Monetti,REP,15
 Saline,Absentee,U.S. Senate,,Austin Petersen,REP,4
 Saline,Absentee,U.S. Senate,,Josh Hawley,REP,76

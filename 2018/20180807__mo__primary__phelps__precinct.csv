@@ -1,46 +1,46 @@
 county,precinct,office,district,candidate,party,votes
-Phelps,Doolittle Ward 1,,,Registered Voters,,950
-Phelps,Jerome,,,Registered Voters,,277
-Phelps,Newburg Ward 1,,,Registered Voters,,548
-Phelps,Edgar Springs North,,,Registered Voters,,1447
-Phelps,Dawson,,,Registered Voters,,2492
-Phelps,Dillon Central,,,Registered Voters,,2176
-Phelps,Dillon North,,,Registered Voters,,1307
-Phelps,Dillon South,,,Registered Voters,,1018
-Phelps,Cold Springs East,,,Registered Voters,,529
-Phelps,Cold Springs West,,,Registered Voters,,1105
-Phelps,Meramec North & South,,,Registered Voters,,2365
-Phelps,Miller East,,,Registered Voters,,2483
-Phelps,Rolla Ward 1,,,Registered Voters,,1809
-Phelps,Rolla Ward 2,,,Registered Voters,,1940
-Phelps,Rolla Ward 3,,,Registered Voters,,2067
-Phelps,Rolla Ward 4,,,Registered Voters,,2398
-Phelps,Rolla Ward 5,,,Registered Voters,,1541
-Phelps,Rolla Ward 6,,,Registered Voters,,1056
-Phelps,Rolla Outside South,,,Registered Voters,,1024
-Phelps,Federal,,,Registered Voters,,0
-Phelps,Absentee,,,Registered Voters,,0
-Phelps,Doolittle Ward 1,,,Ballots Cast,,306
-Phelps,Jerome,,,Ballots Cast,,89
-Phelps,Newburg Ward 1,,,Ballots Cast,,142
-Phelps,Edgar Springs North,,,Ballots Cast,,492
-Phelps,Dawson,,,Ballots Cast,,750
-Phelps,Dillon Central,,,Ballots Cast,,906
-Phelps,Dillon North,,,Ballots Cast,,430
-Phelps,Dillon South,,,Ballots Cast,,443
-Phelps,Cold Springs East,,,Ballots Cast,,225
-Phelps,Cold Springs West,,,Ballots Cast,,416
-Phelps,Meramec North & South,,,Ballots Cast,,772
-Phelps,Miller East,,,Ballots Cast,,857
-Phelps,Rolla Ward 1,,,Ballots Cast,,292
-Phelps,Rolla Ward 2,,,Ballots Cast,,418
-Phelps,Rolla Ward 3,,,Ballots Cast,,690
-Phelps,Rolla Ward 4,,,Ballots Cast,,972
-Phelps,Rolla Ward 5,,,Ballots Cast,,336
-Phelps,Rolla Ward 6,,,Ballots Cast,,124
-Phelps,Rolla Outside South,,,Ballots Cast,,296
-Phelps,Federal,,,Ballots Cast,,2
-Phelps,Absentee,,,Ballots Cast,,509
+Phelps,Doolittle Ward 1,Registered Voters,,Registered Voters,,950
+Phelps,Jerome,Registered Voters,,Registered Voters,,277
+Phelps,Newburg Ward 1,Registered Voters,,Registered Voters,,548
+Phelps,Edgar Springs North,Registered Voters,,Registered Voters,,1447
+Phelps,Dawson,Registered Voters,,Registered Voters,,2492
+Phelps,Dillon Central,Registered Voters,,Registered Voters,,2176
+Phelps,Dillon North,Registered Voters,,Registered Voters,,1307
+Phelps,Dillon South,Registered Voters,,Registered Voters,,1018
+Phelps,Cold Springs East,Registered Voters,,Registered Voters,,529
+Phelps,Cold Springs West,Registered Voters,,Registered Voters,,1105
+Phelps,Meramec North & South,Registered Voters,,Registered Voters,,2365
+Phelps,Miller East,Registered Voters,,Registered Voters,,2483
+Phelps,Rolla Ward 1,Registered Voters,,Registered Voters,,1809
+Phelps,Rolla Ward 2,Registered Voters,,Registered Voters,,1940
+Phelps,Rolla Ward 3,Registered Voters,,Registered Voters,,2067
+Phelps,Rolla Ward 4,Registered Voters,,Registered Voters,,2398
+Phelps,Rolla Ward 5,Registered Voters,,Registered Voters,,1541
+Phelps,Rolla Ward 6,Registered Voters,,Registered Voters,,1056
+Phelps,Rolla Outside South,Registered Voters,,Registered Voters,,1024
+Phelps,Federal,Registered Voters,,Registered Voters,,0
+Phelps,Absentee,Registered Voters,,Registered Voters,,0
+Phelps,Doolittle Ward 1,Ballots Cast,,Ballots Cast,,306
+Phelps,Jerome,Ballots Cast,,Ballots Cast,,89
+Phelps,Newburg Ward 1,Ballots Cast,,Ballots Cast,,142
+Phelps,Edgar Springs North,Ballots Cast,,Ballots Cast,,492
+Phelps,Dawson,Ballots Cast,,Ballots Cast,,750
+Phelps,Dillon Central,Ballots Cast,,Ballots Cast,,906
+Phelps,Dillon North,Ballots Cast,,Ballots Cast,,430
+Phelps,Dillon South,Ballots Cast,,Ballots Cast,,443
+Phelps,Cold Springs East,Ballots Cast,,Ballots Cast,,225
+Phelps,Cold Springs West,Ballots Cast,,Ballots Cast,,416
+Phelps,Meramec North & South,Ballots Cast,,Ballots Cast,,772
+Phelps,Miller East,Ballots Cast,,Ballots Cast,,857
+Phelps,Rolla Ward 1,Ballots Cast,,Ballots Cast,,292
+Phelps,Rolla Ward 2,Ballots Cast,,Ballots Cast,,418
+Phelps,Rolla Ward 3,Ballots Cast,,Ballots Cast,,690
+Phelps,Rolla Ward 4,Ballots Cast,,Ballots Cast,,972
+Phelps,Rolla Ward 5,Ballots Cast,,Ballots Cast,,336
+Phelps,Rolla Ward 6,Ballots Cast,,Ballots Cast,,124
+Phelps,Rolla Outside South,Ballots Cast,,Ballots Cast,,296
+Phelps,Federal,Ballots Cast,,Ballots Cast,,2
+Phelps,Absentee,Ballots Cast,,Ballots Cast,,509
 Phelps,Doolittle Ward 1,U.S. Senate,,Carla Coffee Wright,DEM,1
 Phelps,Doolittle Ward 1,U.S. Senate,,Angelica Earl,DEM,1
 Phelps,Doolittle Ward 1,U.S. Senate,,Leonard Joseph Steinman II,DEM,0

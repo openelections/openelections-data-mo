@@ -1,4 +1,4 @@
-precinct,precinct id,precinct reporting,registered voters,non ballots cast,rep ballots cast,dem ballots cast,lib ballots cast,grn ballots cast,con ballots cast,turnout percentage,contest title,contest id,contest party,choice name,choice id,choice party,total votes
+precinct,precinct_id,precinct_reporting,registered_voters,non_ballots_cast,rep_ballots_cast,dem_ballots_cast,lib_ballots_cast,grn_ballots_cast,con_ballots_cast,turnout_percentage,contest_title,contest_id,contest_party,choice_name,choice_id,choice_party,total_votes
 AP - 001,1,Reporting,507,5,38,117,2,0,0,31.95,U.S. REPRESENTATIVE - DISTRICT 1 - REPUBLICAN,1,REP,WINNIE HEARTSTRONG,1,,10
 AP - 001,1,Reporting,507,5,38,117,2,0,0,31.95,U.S. REPRESENTATIVE - DISTRICT 1 - REPUBLICAN,1,REP,ANTHONY ROGERS,2,,23
 AP - 001,1,Reporting,507,5,38,117,2,0,0,31.95,U.S. REPRESENTATIVE - DISTRICT 1 - DEMOCRATIC,2,DEM,CORI BUSH,1,,48

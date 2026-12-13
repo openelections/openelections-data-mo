@@ -1,4 +1,4 @@
 county,office,district,party,candidate,votes
-,State Senate,3,DEM,"Kennedy, Harry",7707
-,State Senate,3,REP,"Hoffman, Matt",3283
-,State Senate,3,GRE,"McFall, Robert H.",337
+(multi-county),State Senate,3,DEM,"Kennedy, Harry",7707
+(multi-county),State Senate,3,REP,"Hoffman, Matt",3283
+(multi-county),State Senate,3,GRE,"McFall, Robert H.",337

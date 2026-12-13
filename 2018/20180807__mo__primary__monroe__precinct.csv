@@ -1,12 +1,12 @@
 county,precinct,office,district,candidate,party,votes
-Monroe,Madison Community Center,,,Registered Voters,,868
-Monroe,Madison Community Center,,,Total Ballots,,322
-Monroe,Madison Community Center,,,,Non-Partisan,7
-Monroe,Madison Community Center,,,,REP,194
-Monroe,Madison Community Center,,,,DEM,115
-Monroe,Madison Community Center,,,,LIB,3
-Monroe,Madison Community Center,,,,GRN,0
-Monroe,Madison Community Center,,,,CST,1
+Monroe,Madison Community Center,Registered Voters,,Registered Voters,,868
+Monroe,Madison Community Center,Total Ballots,,Total Ballots,,322
+Monroe,Madison Community Center,Ballots Cast,,,Non-Partisan,7
+Monroe,Madison Community Center,Ballots Cast,,,REP,194
+Monroe,Madison Community Center,Ballots Cast,,,DEM,115
+Monroe,Madison Community Center,Ballots Cast,,,LIB,3
+Monroe,Madison Community Center,Ballots Cast,,,GRN,0
+Monroe,Madison Community Center,Ballots Cast,,,CST,1
 Monroe,Madison Community Center,U.S. Senate,,Tony Monetti,REP,10
 Monroe,Madison Community Center,U.S. Senate,,Austin Petersen,REP,27
 Monroe,Madison Community Center,U.S. Senate,,Josh Hawley,REP,88
@@ -49,14 +49,14 @@ Monroe,Madison Community Center,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Madison Community Center,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Madison Community Center,State Auditor,,Don Fitz,GRN,0
 Monroe,Madison Community Center,State Auditor,,Jacob Luetkemeyer,CST,1
-Monroe,Middle Grove,,,Registered Voters,,383
-Monroe,Middle Grove,,,Total Ballots,,155
-Monroe,Middle Grove,,,,Non-Partisan,3
-Monroe,Middle Grove,,,,REP,102
-Monroe,Middle Grove,,,,DEM,49
-Monroe,Middle Grove,,,,LIB,0
-Monroe,Middle Grove,,,,GRN,0
-Monroe,Middle Grove,,,,CST,0
+Monroe,Middle Grove,Registered Voters,,Registered Voters,,383
+Monroe,Middle Grove,Total Ballots,,Total Ballots,,155
+Monroe,Middle Grove,Ballots Cast,,,Non-Partisan,3
+Monroe,Middle Grove,Ballots Cast,,,REP,102
+Monroe,Middle Grove,Ballots Cast,,,DEM,49
+Monroe,Middle Grove,Ballots Cast,,,LIB,0
+Monroe,Middle Grove,Ballots Cast,,,GRN,0
+Monroe,Middle Grove,Ballots Cast,,,CST,0
 Monroe,Middle Grove,U.S. Senate,,Tony Monetti,REP,12
 Monroe,Middle Grove,U.S. Senate,,Austin Petersen,REP,15
 Monroe,Middle Grove,U.S. Senate,,Josh Hawley,REP,44
@@ -94,14 +94,14 @@ Monroe,Middle Grove,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Middle Grove,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Middle Grove,State Auditor,,Don Fitz,GRN,0
 Monroe,Middle Grove,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Holliday School,,,Registered Voters,,198
-Monroe,Holliday School,,,Total Ballots,,91
-Monroe,Holliday School,,,,Non-Partisan,1
-Monroe,Holliday School,,,,REP,48
-Monroe,Holliday School,,,,DEM,42
-Monroe,Holliday School,,,,LIB,0
-Monroe,Holliday School,,,,GRN,0
-Monroe,Holliday School,,,,CST,0
+Monroe,Holliday School,Registered Voters,,Registered Voters,,198
+Monroe,Holliday School,Total Ballots,,Total Ballots,,91
+Monroe,Holliday School,Ballots Cast,,,Non-Partisan,1
+Monroe,Holliday School,Ballots Cast,,,REP,48
+Monroe,Holliday School,Ballots Cast,,,DEM,42
+Monroe,Holliday School,Ballots Cast,,,LIB,0
+Monroe,Holliday School,Ballots Cast,,,GRN,0
+Monroe,Holliday School,Ballots Cast,,,CST,0
 Monroe,Holliday School,U.S. Senate,,Tony Monetti,REP,5
 Monroe,Holliday School,U.S. Senate,,Austin Petersen,REP,6
 Monroe,Holliday School,U.S. Senate,,Josh Hawley,REP,16
@@ -139,14 +139,14 @@ Monroe,Holliday School,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Holliday School,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Holliday School,State Auditor,,Don Fitz,GRN,0
 Monroe,Holliday School,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Monroe County Courthouse,,,Registered Voters,,1006
-Monroe,Monroe County Courthouse,,,Total Ballots,,421
-Monroe,Monroe County Courthouse,,,,Non-Partisan,2
-Monroe,Monroe County Courthouse,,,,REP,256
-Monroe,Monroe County Courthouse,,,,DEM,162
-Monroe,Monroe County Courthouse,,,,LIB,0
-Monroe,Monroe County Courthouse,,,,GRN,0
-Monroe,Monroe County Courthouse,,,,CST,0
+Monroe,Monroe County Courthouse,Registered Voters,,Registered Voters,,1006
+Monroe,Monroe County Courthouse,Total Ballots,,Total Ballots,,421
+Monroe,Monroe County Courthouse,Ballots Cast,,,Non-Partisan,2
+Monroe,Monroe County Courthouse,Ballots Cast,,,REP,256
+Monroe,Monroe County Courthouse,Ballots Cast,,,DEM,162
+Monroe,Monroe County Courthouse,Ballots Cast,,,LIB,0
+Monroe,Monroe County Courthouse,Ballots Cast,,,GRN,0
+Monroe,Monroe County Courthouse,Ballots Cast,,,CST,0
 Monroe,Monroe County Courthouse,U.S. Senate,,Tony Monetti,REP,12
 Monroe,Monroe County Courthouse,U.S. Senate,,Austin Petersen,REP,14
 Monroe,Monroe County Courthouse,U.S. Senate,,Josh Hawley,REP,95
@@ -189,14 +189,14 @@ Monroe,Monroe County Courthouse,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Monroe County Courthouse,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Monroe County Courthouse,State Auditor,,Don Fitz,GRN,0
 Monroe,Monroe County Courthouse,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Paris Library,,,Registered Voters,,874
-Monroe,Paris Library,,,Total Ballots,,379
-Monroe,Paris Library,,,,Non-Partisan,0
-Monroe,Paris Library,,,,REP,219
-Monroe,Paris Library,,,,DEM,158
-Monroe,Paris Library,,,,LIB,0
-Monroe,Paris Library,,,,GRN,0
-Monroe,Paris Library,,,,CST,0
+Monroe,Paris Library,Registered Voters,,Registered Voters,,874
+Monroe,Paris Library,Total Ballots,,Total Ballots,,379
+Monroe,Paris Library,Ballots Cast,,,Non-Partisan,0
+Monroe,Paris Library,Ballots Cast,,,REP,219
+Monroe,Paris Library,Ballots Cast,,,DEM,158
+Monroe,Paris Library,Ballots Cast,,,LIB,0
+Monroe,Paris Library,Ballots Cast,,,GRN,0
+Monroe,Paris Library,Ballots Cast,,,CST,0
 Monroe,Paris Library,U.S. Senate,,Tony Monetti,REP,8
 Monroe,Paris Library,U.S. Senate,,Austin Petersen,REP,41
 Monroe,Paris Library,U.S. Senate,,Josh Hawley,REP,80
@@ -234,14 +234,14 @@ Monroe,Paris Library,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Paris Library,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Paris Library,State Auditor,,Don Fitz,GRN,0
 Monroe,Paris Library,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Santa Fe Christian Church,,,Registered Voters,,326
-Monroe,Santa Fe Christian Church,,,Total Ballots,,143
-Monroe,Santa Fe Christian Church,,,,Non-Partisan,0
-Monroe,Santa Fe Christian Church,,,,REP,85
-Monroe,Santa Fe Christian Church,,,,DEM,58
-Monroe,Santa Fe Christian Church,,,,LIB,0
-Monroe,Santa Fe Christian Church,,,,GRN,0
-Monroe,Santa Fe Christian Church,,,,CST,0
+Monroe,Santa Fe Christian Church,Registered Voters,,Registered Voters,,326
+Monroe,Santa Fe Christian Church,Total Ballots,,Total Ballots,,143
+Monroe,Santa Fe Christian Church,Ballots Cast,,,Non-Partisan,0
+Monroe,Santa Fe Christian Church,Ballots Cast,,,REP,85
+Monroe,Santa Fe Christian Church,Ballots Cast,,,DEM,58
+Monroe,Santa Fe Christian Church,Ballots Cast,,,LIB,0
+Monroe,Santa Fe Christian Church,Ballots Cast,,,GRN,0
+Monroe,Santa Fe Christian Church,Ballots Cast,,,CST,0
 Monroe,Santa Fe Christian Church,U.S. Senate,,Tony Monetti,REP,9
 Monroe,Santa Fe Christian Church,U.S. Senate,,Austin Petersen,REP,6
 Monroe,Santa Fe Christian Church,U.S. Senate,,Josh Hawley,REP,47
@@ -279,14 +279,14 @@ Monroe,Santa Fe Christian Church,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Santa Fe Christian Church,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Santa Fe Christian Church,State Auditor,,Don Fitz,GRN,0
 Monroe,Santa Fe Christian Church,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Stoutsville Community Center,,,Registered Voters,,543
-Monroe,Stoutsville Community Center,,,Total Ballots,,223
-Monroe,Stoutsville Community Center,,,,Non-Partisan,1
-Monroe,Stoutsville Community Center,,,,REP,171
-Monroe,Stoutsville Community Center,,,,DEM,50
-Monroe,Stoutsville Community Center,,,,LIB,0
-Monroe,Stoutsville Community Center,,,,GRN,0
-Monroe,Stoutsville Community Center,,,,CST,0
+Monroe,Stoutsville Community Center,Registered Voters,,Registered Voters,,543
+Monroe,Stoutsville Community Center,Total Ballots,,Total Ballots,,223
+Monroe,Stoutsville Community Center,Ballots Cast,,,Non-Partisan,1
+Monroe,Stoutsville Community Center,Ballots Cast,,,REP,171
+Monroe,Stoutsville Community Center,Ballots Cast,,,DEM,50
+Monroe,Stoutsville Community Center,Ballots Cast,,,LIB,0
+Monroe,Stoutsville Community Center,Ballots Cast,,,GRN,0
+Monroe,Stoutsville Community Center,Ballots Cast,,,CST,0
 Monroe,Stoutsville Community Center,U.S. Senate,,Tony Monetti,REP,12
 Monroe,Stoutsville Community Center,U.S. Senate,,Austin Petersen,REP,19
 Monroe,Stoutsville Community Center,U.S. Senate,,Josh Hawley,REP,78
@@ -329,14 +329,14 @@ Monroe,Stoutsville Community Center,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Stoutsville Community Center,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Stoutsville Community Center,State Auditor,,Don Fitz,GRN,0
 Monroe,Stoutsville Community Center,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Monroe City VFW Hall,,,Registered Voters,,1789
-Monroe,Monroe City VFW Hall,,,Total Ballots,,572
-Monroe,Monroe City VFW Hall,,,,Non-Partisan,1
-Monroe,Monroe City VFW Hall,,,,REP,428
-Monroe,Monroe City VFW Hall,,,,DEM,143
-Monroe,Monroe City VFW Hall,,,,LIB,0
-Monroe,Monroe City VFW Hall,,,,GRN,0
-Monroe,Monroe City VFW Hall,,,,CST,0
+Monroe,Monroe City VFW Hall,Registered Voters,,Registered Voters,,1789
+Monroe,Monroe City VFW Hall,Total Ballots,,Total Ballots,,572
+Monroe,Monroe City VFW Hall,Ballots Cast,,,Non-Partisan,1
+Monroe,Monroe City VFW Hall,Ballots Cast,,,REP,428
+Monroe,Monroe City VFW Hall,Ballots Cast,,,DEM,143
+Monroe,Monroe City VFW Hall,Ballots Cast,,,LIB,0
+Monroe,Monroe City VFW Hall,Ballots Cast,,,GRN,0
+Monroe,Monroe City VFW Hall,Ballots Cast,,,CST,0
 Monroe,Monroe City VFW Hall,U.S. Senate,,Tony Monetti,REP,54
 Monroe,Monroe City VFW Hall,U.S. Senate,,Austin Petersen,REP,18
 Monroe,Monroe City VFW Hall,U.S. Senate,,Josh Hawley,REP,166
@@ -379,14 +379,14 @@ Monroe,Monroe City VFW Hall,U.S. Senate,,Jo Crain,GRN,0
 Monroe,Monroe City VFW Hall,U.S. Senate,,Jerome Bauer,GRN,0
 Monroe,Monroe City VFW Hall,State Auditor,,Don Fitz,GRN,0
 Monroe,Monroe City VFW Hall,State Auditor,,Jacob Luetkemeyer,CST,0
-Monroe,Absentee,,,Registered Voters,,0
-Monroe,Absentee,,,Total Ballots,,200
-Monroe,Absentee,,,,Non-Partisan,3
-Monroe,Absentee,,,,REP,118
-Monroe,Absentee,,,,DEM,77
-Monroe,Absentee,,,,LIB,0
-Monroe,Absentee,,,,GRN,0
-Monroe,Absentee,,,,CST,0
+Monroe,Absentee,Registered Voters,,Registered Voters,,0
+Monroe,Absentee,Total Ballots,,Total Ballots,,200
+Monroe,Absentee,Ballots Cast,,,Non-Partisan,3
+Monroe,Absentee,Ballots Cast,,,REP,118
+Monroe,Absentee,Ballots Cast,,,DEM,77
+Monroe,Absentee,Ballots Cast,,,LIB,0
+Monroe,Absentee,Ballots Cast,,,GRN,0
+Monroe,Absentee,Ballots Cast,,,CST,0
 Monroe,Absentee,U.S. Senate,,Tony Monetti,REP,12
 Monroe,Absentee,U.S. Senate,,Austin Petersen,REP,11
 Monroe,Absentee,U.S. Senate,,Josh Hawley,REP,47

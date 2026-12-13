@@ -1,12 +1,12 @@
 county,precinct,office,district,candidate,party,votes
 Washington,Absentee,Registered Voters,,,,0
 Washington,Absentee,Total Ballots,,,,510
-Washington,Absentee,,,,Non-Partisan,14
-Washington,Absentee,,,,REP,366
-Washington,Absentee,,,,DEM,127
-Washington,Absentee,,,,LIB,2
-Washington,Absentee,,,,GRN,0
-Washington,Absentee,,,,CST,1
+Washington,Absentee,Ballots Cast,,,Non-Partisan,14
+Washington,Absentee,Ballots Cast,,,REP,366
+Washington,Absentee,Ballots Cast,,,DEM,127
+Washington,Absentee,Ballots Cast,,,LIB,2
+Washington,Absentee,Ballots Cast,,,GRN,0
+Washington,Absentee,Ballots Cast,,,CST,1
 Washington,Absentee,U.S. Senate,,Toni Monetti,REP,31
 Washington,Absentee,U.S. Senate,,Austin Petersen,REP,12
 Washington,Absentee,U.S. Senate,,Josh Hawley,REP,164
@@ -84,12 +84,12 @@ Washington,Absentee,State Auditor,,Undervote,CST,1
 Washington,Absentee,State Auditor,,Overvote,CST,0
 Washington,Algire,Registered Voters,,,,774
 Washington,Algire,Total Ballots,,,,243
-Washington,Algire,,,,Non-Partisan,15
-Washington,Algire,,,,REP,147
-Washington,Algire,,,,DEM,78
-Washington,Algire,,,,LIB,1
-Washington,Algire,,,,GRN,1
-Washington,Algire,,,,CST,1
+Washington,Algire,Ballots Cast,,,Non-Partisan,15
+Washington,Algire,Ballots Cast,,,REP,147
+Washington,Algire,Ballots Cast,,,DEM,78
+Washington,Algire,Ballots Cast,,,LIB,1
+Washington,Algire,Ballots Cast,,,GRN,1
+Washington,Algire,Ballots Cast,,,CST,1
 Washington,Algire,U.S. Senate,,Toni Monetti,REP,16
 Washington,Algire,U.S. Senate,,Austin Petersen,REP,12
 Washington,Algire,U.S. Senate,,Josh Hawley,REP,68
@@ -154,12 +154,12 @@ Washington,Algire,State Auditor,,Undervote,CST,0
 Washington,Algire,State Auditor,,Overvote,CST,0
 Washington,Belgrade,Registered Voters,,,,703
 Washington,Belgrade,Total Ballots,,,,257
-Washington,Belgrade,,,,Non-Partisan,2
-Washington,Belgrade,,,,REP,183
-Washington,Belgrade,,,,DEM,69
-Washington,Belgrade,,,,LIB,0
-Washington,Belgrade,,,,GRN,1
-Washington,Belgrade,,,,CST,2
+Washington,Belgrade,Ballots Cast,,,Non-Partisan,2
+Washington,Belgrade,Ballots Cast,,,REP,183
+Washington,Belgrade,Ballots Cast,,,DEM,69
+Washington,Belgrade,Ballots Cast,,,LIB,0
+Washington,Belgrade,Ballots Cast,,,GRN,1
+Washington,Belgrade,Ballots Cast,,,CST,2
 Washington,Belgrade,U.S. Senate,,Toni Monetti,REP,16
 Washington,Belgrade,U.S. Senate,,Austin Petersen,REP,9
 Washington,Belgrade,U.S. Senate,,Josh Hawley,REP,103
@@ -222,12 +222,12 @@ Washington,Belgrade,State Auditor,,Undervote,CST,0
 Washington,Belgrade,State Auditor,,Overvote,CST,0
 Washington,Caledonia,Registered Voters,,,,647
 Washington,Caledonia,Total Ballots,,,,204
-Washington,Caledonia,,,,Non-Partisan,16
-Washington,Caledonia,,,,REP,137
-Washington,Caledonia,,,,DEM,48
-Washington,Caledonia,,,,LIB,1
-Washington,Caledonia,,,,GRN,2
-Washington,Caledonia,,,,CST,0
+Washington,Caledonia,Ballots Cast,,,Non-Partisan,16
+Washington,Caledonia,Ballots Cast,,,REP,137
+Washington,Caledonia,Ballots Cast,,,DEM,48
+Washington,Caledonia,Ballots Cast,,,LIB,1
+Washington,Caledonia,Ballots Cast,,,GRN,2
+Washington,Caledonia,Ballots Cast,,,CST,0
 Washington,Caledonia,U.S. Senate,,Toni Monetti,REP,8
 Washington,Caledonia,U.S. Senate,,Austin Petersen,REP,5
 Washington,Caledonia,U.S. Senate,,Josh Hawley,REP,60
@@ -290,12 +290,12 @@ Washington,Caledonia,State Auditor,,Undervote,CST,0
 Washington,Caledonia,State Auditor,,Overvote,CST,0
 Washington,City Hall A/City Hall Ward II,Registered Voters,,,,2342
 Washington,City Hall A/City Hall Ward II,Total Ballots,,,,672
-Washington,City Hall A/City Hall Ward II,,,,Non-Partisan,8
-Washington,City Hall A/City Hall Ward II,,,,REP,497
-Washington,City Hall A/City Hall Ward II,,,,DEM,164
-Washington,City Hall A/City Hall Ward II,,,,LIB,1
-Washington,City Hall A/City Hall Ward II,,,,GRN,0
-Washington,City Hall A/City Hall Ward II,,,,CST,2
+Washington,City Hall A/City Hall Ward II,Ballots Cast,,,Non-Partisan,8
+Washington,City Hall A/City Hall Ward II,Ballots Cast,,,REP,497
+Washington,City Hall A/City Hall Ward II,Ballots Cast,,,DEM,164
+Washington,City Hall A/City Hall Ward II,Ballots Cast,,,LIB,1
+Washington,City Hall A/City Hall Ward II,Ballots Cast,,,GRN,0
+Washington,City Hall A/City Hall Ward II,Ballots Cast,,,CST,2
 Washington,City Hall A/City Hall Ward II,U.S. Senate,,Toni Monetti,REP,40
 Washington,City Hall A/City Hall Ward II,U.S. Senate,,Austin Petersen,REP,28
 Washington,City Hall A/City Hall Ward II,U.S. Senate,,Josh Hawley,REP,214
@@ -367,12 +367,12 @@ Washington,City Hall A/City Hall Ward II,State Auditor,,Undervote,CST,0
 Washington,City Hall A/City Hall Ward II,State Auditor,,Overvote,CST,0
 Washington,Courthouse A/Courthouse Ward I,Registered Voters,,,,1865
 Washington,Courthouse A/Courthouse Ward I,Total Ballots,,,,609
-Washington,Courthouse A/Courthouse Ward I,,,,Non-Partisan,21
-Washington,Courthouse A/Courthouse Ward I,,,,REP,463
-Washington,Courthouse A/Courthouse Ward I,,,,DEM,124
-Washington,Courthouse A/Courthouse Ward I,,,,LIB,1
-Washington,Courthouse A/Courthouse Ward I,,,,GRN,0
-Washington,Courthouse A/Courthouse Ward I,,,,CST,0
+Washington,Courthouse A/Courthouse Ward I,Ballots Cast,,,Non-Partisan,21
+Washington,Courthouse A/Courthouse Ward I,Ballots Cast,,,REP,463
+Washington,Courthouse A/Courthouse Ward I,Ballots Cast,,,DEM,124
+Washington,Courthouse A/Courthouse Ward I,Ballots Cast,,,LIB,1
+Washington,Courthouse A/Courthouse Ward I,Ballots Cast,,,GRN,0
+Washington,Courthouse A/Courthouse Ward I,Ballots Cast,,,CST,0
 Washington,Courthouse A/Courthouse Ward I,U.S. Senate,,Toni Monetti,REP,46
 Washington,Courthouse A/Courthouse Ward I,U.S. Senate,,Austin Petersen,REP,23
 Washington,Courthouse A/Courthouse Ward I,U.S. Senate,,Josh Hawley,REP,194
@@ -440,12 +440,12 @@ Washington,Courthouse A/Courthouse Ward I,State Auditor,,Undervote,CST,0
 Washington,Courthouse A/Courthouse Ward I,State Auditor,,Overvote,CST,0
 Washington,Cruise,Registered Voters,,,,1092
 Washington,Cruise,Total Ballots,,,,344
-Washington,Cruise,,,,Non-Partisan,36
-Washington,Cruise,,,,REP,168
-Washington,Cruise,,,,DEM,133
-Washington,Cruise,,,,LIB,2
-Washington,Cruise,,,,GRN,4
-Washington,Cruise,,,,CST,1
+Washington,Cruise,Ballots Cast,,,Non-Partisan,36
+Washington,Cruise,Ballots Cast,,,REP,168
+Washington,Cruise,Ballots Cast,,,DEM,133
+Washington,Cruise,Ballots Cast,,,LIB,2
+Washington,Cruise,Ballots Cast,,,GRN,4
+Washington,Cruise,Ballots Cast,,,CST,1
 Washington,Cruise,U.S. Senate,,Toni Monetti,REP,14
 Washington,Cruise,U.S. Senate,,Austin Petersen,REP,9
 Washington,Cruise,U.S. Senate,,Josh Hawley,REP,73
@@ -513,12 +513,12 @@ Washington,Cruise,State Auditor,,Undervote,CST,0
 Washington,Cruise,State Auditor,,Overvote,CST,0
 Washington,EBO,Registered Voters,,,,854
 Washington,EBO,Total Ballots,,,,231
-Washington,EBO,,,,Non-Partisan,17
-Washington,EBO,,,,REP,154
-Washington,EBO,,,,DEM,58
-Washington,EBO,,,,LIB,0
-Washington,EBO,,,,GRN,0
-Washington,EBO,,,,CST,2
+Washington,EBO,Ballots Cast,,,Non-Partisan,17
+Washington,EBO,Ballots Cast,,,REP,154
+Washington,EBO,Ballots Cast,,,DEM,58
+Washington,EBO,Ballots Cast,,,LIB,0
+Washington,EBO,Ballots Cast,,,GRN,0
+Washington,EBO,Ballots Cast,,,CST,2
 Washington,EBO,U.S. Senate,,Toni Monetti,REP,9
 Washington,EBO,U.S. Senate,,Austin Petersen,REP,7
 Washington,EBO,U.S. Senate,,Josh Hawley,REP,68
@@ -592,12 +592,12 @@ Washington,EBO,State Auditor,,Undervote,CST,1
 Washington,EBO,State Auditor,,Overvote,CST,0
 Washington,Irondale,Registered Voters,,,,949
 Washington,Irondale,Total Ballots,,,,331
-Washington,Irondale,,,,Non-Partisan,21
-Washington,Irondale,,,,REP,161
-Washington,Irondale,,,,DEM,146
-Washington,Irondale,,,,LIB,3
-Washington,Irondale,,,,GRN,0
-Washington,Irondale,,,,CST,0
+Washington,Irondale,Ballots Cast,,,Non-Partisan,21
+Washington,Irondale,Ballots Cast,,,REP,161
+Washington,Irondale,Ballots Cast,,,DEM,146
+Washington,Irondale,Ballots Cast,,,LIB,3
+Washington,Irondale,Ballots Cast,,,GRN,0
+Washington,Irondale,Ballots Cast,,,CST,0
 Washington,Irondale,U.S. Senate,,Toni Monetti,REP,20
 Washington,Irondale,U.S. Senate,,Austin Petersen,REP,12
 Washington,Irondale,U.S. Senate,,Josh Hawley,REP,82
@@ -660,12 +660,12 @@ Washington,Irondale,State Auditor,,Undervote,CST,0
 Washington,Irondale,State Auditor,,Overvote,CST,0
 Washington,Old Mines,Registered Voters,,,,1958
 Washington,Old Mines,Total Ballots,,,,619
-Washington,Old Mines,,,,Non-Partisan,41
-Washington,Old Mines,,,,REP,351
-Washington,Old Mines,,,,DEM,224
-Washington,Old Mines,,,,LIB,1
-Washington,Old Mines,,,,GRN,1
-Washington,Old Mines,,,,CST,1
+Washington,Old Mines,Ballots Cast,,,Non-Partisan,41
+Washington,Old Mines,Ballots Cast,,,REP,351
+Washington,Old Mines,Ballots Cast,,,DEM,224
+Washington,Old Mines,Ballots Cast,,,LIB,1
+Washington,Old Mines,Ballots Cast,,,GRN,1
+Washington,Old Mines,Ballots Cast,,,CST,1
 Washington,Old Mines,U.S. Senate,,Toni Monetti,REP,20
 Washington,Old Mines,U.S. Senate,,Austin Petersen,REP,12
 Washington,Old Mines,U.S. Senate,,Josh Hawley,REP,150
@@ -733,12 +733,12 @@ Washington,Old Mines,State Auditor,,Undervote,CST,1
 Washington,Old Mines,State Auditor,,Overvote,CST,0
 Washington,Pleasant Point,Registered Voters,,,,163
 Washington,Pleasant Point,Total Ballots,,,,51
-Washington,Pleasant Point,,,,Non-Partisan,2
-Washington,Pleasant Point,,,,REP,42
-Washington,Pleasant Point,,,,DEM,5
-Washington,Pleasant Point,,,,LIB,0
-Washington,Pleasant Point,,,,GRN,1
-Washington,Pleasant Point,,,,CST,1
+Washington,Pleasant Point,Ballots Cast,,,Non-Partisan,2
+Washington,Pleasant Point,Ballots Cast,,,REP,42
+Washington,Pleasant Point,Ballots Cast,,,DEM,5
+Washington,Pleasant Point,Ballots Cast,,,LIB,0
+Washington,Pleasant Point,Ballots Cast,,,GRN,1
+Washington,Pleasant Point,Ballots Cast,,,CST,1
 Washington,Pleasant Point,U.S. Senate,,Toni Monetti,REP,3
 Washington,Pleasant Point,U.S. Senate,,Austin Petersen,REP,4
 Washington,Pleasant Point,U.S. Senate,,Josh Hawley,REP,24
@@ -801,12 +801,12 @@ Washington,Pleasant Point,State Auditor,,Undervote,CST,1
 Washington,Pleasant Point,State Auditor,,Overvote,CST,0
 Washington,Richwoods,Registered Voters,,,,917
 Washington,Richwoods,Total Ballots,,,,326
-Washington,Richwoods,,,,Non-Partisan,27
-Washington,Richwoods,,,,REP,172
-Washington,Richwoods,,,,DEM,123
-Washington,Richwoods,,,,LIB,2
-Washington,Richwoods,,,,GRN,0
-Washington,Richwoods,,,,CST,2
+Washington,Richwoods,Ballots Cast,,,Non-Partisan,27
+Washington,Richwoods,Ballots Cast,,,REP,172
+Washington,Richwoods,Ballots Cast,,,DEM,123
+Washington,Richwoods,Ballots Cast,,,LIB,2
+Washington,Richwoods,Ballots Cast,,,GRN,0
+Washington,Richwoods,Ballots Cast,,,CST,2
 Washington,Richwoods,U.S. Senate,,Toni Monetti,REP,15
 Washington,Richwoods,U.S. Senate,,Austin Petersen,REP,11
 Washington,Richwoods,U.S. Senate,,Josh Hawley,REP,93
@@ -880,12 +880,12 @@ Washington,Richwoods,State Auditor,,Undervote,CST,0
 Washington,Richwoods,State Auditor,,Overvote,CST,0
 Washington,Shirley,Registered Voters,,,,576
 Washington,Shirley,Total Ballots,,,,182
-Washington,Shirley,,,,Non-Partisan,8
-Washington,Shirley,,,,REP,121
-Washington,Shirley,,,,DEM,52
-Washington,Shirley,,,,LIB,1
-Washington,Shirley,,,,GRN,0
-Washington,Shirley,,,,CST,0
+Washington,Shirley,Ballots Cast,,,Non-Partisan,8
+Washington,Shirley,Ballots Cast,,,REP,121
+Washington,Shirley,Ballots Cast,,,DEM,52
+Washington,Shirley,Ballots Cast,,,LIB,1
+Washington,Shirley,Ballots Cast,,,GRN,0
+Washington,Shirley,Ballots Cast,,,CST,0
 Washington,Shirley,U.S. Senate,,Toni Monetti,REP,5
 Washington,Shirley,U.S. Senate,,Austin Petersen,REP,2
 Washington,Shirley,U.S. Senate,,Josh Hawley,REP,65
@@ -953,12 +953,12 @@ Washington,Shirley,State Auditor,,Undervote,CST,0
 Washington,Shirley,State Auditor,,Overvote,CST,0
 Washington,Stoney Point,Registered Voters,,,,1668
 Washington,Stoney Point,Total Ballots,,,,524
-Washington,Stoney Point,,,,Non-Partisan,28
-Washington,Stoney Point,,,,REP,322
-Washington,Stoney Point,,,,DEM,172
-Washington,Stoney Point,,,,LIB,2
-Washington,Stoney Point,,,,GRN,0
-Washington,Stoney Point,,,,CST,0
+Washington,Stoney Point,Ballots Cast,,,Non-Partisan,28
+Washington,Stoney Point,Ballots Cast,,,REP,322
+Washington,Stoney Point,Ballots Cast,,,DEM,172
+Washington,Stoney Point,Ballots Cast,,,LIB,2
+Washington,Stoney Point,Ballots Cast,,,GRN,0
+Washington,Stoney Point,Ballots Cast,,,CST,0
 Washington,Stoney Point,U.S. Senate,,Toni Monetti,REP,29
 Washington,Stoney Point,U.S. Senate,,Austin Petersen,REP,14
 Washington,Stoney Point,U.S. Senate,,Josh Hawley,REP,146

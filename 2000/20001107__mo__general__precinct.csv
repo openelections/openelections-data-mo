@@ -1,4 +1,4 @@
-county,ward,precinct,office,last name,first name,candidate,party,votes
+county,ward,precinct,office,last_name,first_name,candidate,party,votes
 ADAIR,,BRASHEAR,Attorney General,Nixon,Jeremiah W. (Jay),,DEM,150
 ADAIR,,FEDERAL,Attorney General,Nixon,Jeremiah W. (Jay),,DEM,0
 ADAIR,,GIBBS,Attorney General,Nixon,Jeremiah W. (Jay),,DEM,81
