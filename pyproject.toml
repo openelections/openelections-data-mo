@@ -5,13 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "beautifulsoup4==4.4.1",
     "curl-cffi>=0.16.3",
-    "mechanize==0.2.5",
     "natural-pdf>=0.7.0",
     "openpyxl>=3.1.5",
-    "pymupdf>=1.28.2",
     "pypdf>=6.19.0",
     "requests>=2.34.2",
-    "wheel==0.24.0",
 ]

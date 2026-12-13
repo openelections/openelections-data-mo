@@ -15,7 +15,7 @@ This repo is a **uv** project (`pyproject.toml`, `uv.lock`, `.python-version` �
 - Run any script in the project venv: `uv run <script.py>` (or `uv run python -c "..."`). `uv run` syncs the env from the lockfile first, so it is the canonical way to execute anything.
 - Install/sync the env without running anything: `uv sync`.
 
-Current dependencies live in `pyproject.toml`: `beautifulsoup4`, `mechanize` (used by `scraper.py`), `natural-pdf` and `requests` (used for extracting/normalizing source PDFs and fetching SOS data), and `wheel`.
+Current dependencies live in `pyproject.toml`: `curl-cffi` (used by `scrape_county_results.py`), `natural-pdf` and `pypdf` (used for extracting/normalizing source PDFs), `requests` (fetching SOS data / PaddleOCR cloud jobs), and `openpyxl` (XLSX sources). Transitive deps (filelock, certifi, pillow, urllib3 inside the `natural-pdf`/`requests` stacks) come from the lockfile.
 
 ## PDF parsing and OCR
 
@@ -40,8 +40,8 @@ PADDLEOCR_TOKEN=your-token-here uv run <script.py>
 
 - **Year directories** (`2000/` … `2024/`): the actual data. Each CSV is one election result file.
 - `precincts/`: raw source files (`*.txt`, `*.doc`, `*.xlsx`) used to build precinct-level CSVs. Not tested; kept as provenance.
-- `mo_elections.csv`: lookup table mapping an election slug to the Missouri SOS `election_id` / `race_id` / office / district used by `scraper.py`.
-- `parser.py`, `scraper.py`: ingestion scripts (see below).
+- `mo_elections.csv`: lookup table mapping an election slug to the Missouri SOS `election_id` / `race_id` / office / district (kept as reference data from the retired `scraper.py`).
+- `parser.py`, `scrape_county_results.py`: ingestion scripts (see below).
 - `pyproject.toml`, `uv.lock`, `.python-version`: the uv project definition. `pyproject.toml` is the source of truth for dependencies; `requirements.txt` is a leftover and is not used.
 
 ## CSV naming convention
@@ -101,6 +101,9 @@ On PRs, the `data_tests_changed_files.yml` workflow runs only against added `*.c
 These scripts are not part of CI; run them on demand with `uv run`.
 
 - `parser.py`: parses `CountyGeneral2000.txt` (a fixed-width SOS export) into `20001107__mo__general.csv`. Contains the canonical Missouri county list and the SOS→OpenElections office-name lookup, which are useful reference data when normalizing new files. Note: it imports `unicodecsv` (a Python 2-era shim) and has hardcoded local paths — it needs adjustment before it will run under the uv Python 3.12 env.
-- `scraper.py`: drives the Missouri SOS `enrarchives.sos.mo.gov` ASP.NET form via `mechanize`, using `mo_elections.csv` to look up race IDs, and writes one CSV per race. The `if __name__ == "__main__"` block filters to a single slug. Also written against Python 2 idioms (`urllib2`, `print` statements) and will need porting to run under `uv run`.
+- `scraper.py` was RETIRED (removed 2026-12): it drove the old SOS
+  enrarchives ASP.NET form via `mechanize` from mo_elections.csv; superseded
+  by `scrape_county_results.py`. Keep only mo_elections.csv if its race-id
+  mapping is ever needed again.
 
 When producing new data, prefer generating CSVs directly from current SOS exports (using `requests` / `natural-pdf` from the uv env) rather than reviving these scripts verbatim.
