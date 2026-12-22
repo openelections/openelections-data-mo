@@ -663,13 +663,29 @@ external test groups passes.
   primary races present) — do not parse as primary; candidate source for the
   general campaign.
 
-## CERTIFIED-FILE DATA FLAG
-20260804__mo__primary__county.csv gives Cooper, Pettis (+probably more counties)
-U.S. House **5** candidate slates (Patty/Hueffmeier/Burks/Brattin… +
-Cleaver/Langkraehr side) that match no Cooper source; Pettis's own canvass agrees
-with certificate D5. Likely an SOS-ENR race-id mapping artifact for one or more
-House races — worth a dedicated audit before trusting district labels built from
-this file. Crosschecks used here just matched certified as printed.
+## CERTIFIED-FILE D5/DISTRICT AUDIT (2026-12-21) — RESOLVED, not an artifact
+The two certified files assign DIFFERENT congressional districts to 29 shared
+counties (Aug primary vs Nov general). This was flagged as a possible SOS
+race-id artifact; the audit concluded it is a REAL mid-cycle map difference:
+- The general files are just the primary winners (slates identical per
+  election for every district), but each district's county coverage moved.
+- The counties' OWN certified reports flipped too: Jefferson SOVC prints
+  U.S. House 3 in Nov (primary file/certified ENR said D2 in Aug), Cole
+  Scytek exports D3 in Nov (was D5), Lafayette D4 (was D5), Boone ES&S splits
+  precincts D3+D4 in Nov (was D3+D5).
+- Live ENR (20261103, probed with 2026/probe_house_districts.py) prints
+  Pettis as "U.S. Representative - District 4" (Alford 7672/Herrera 3838/
+  Holbrook 347) and Jefferson as D3+D8 — matching the certified general file
+  and the county SOVCs exactly. The Aug primary is no longer in ENR's live
+  dropdown (archived), but 12 counties' certified primary PDFs parsed this
+  round (Warren D3, Pettis/Moniteau D5, Washington D2, Butler/New Madrid D8,
+  Atchison/Livingston D6, Audrain D3, Gasconade D2, Ozark/Douglas D8) all
+  agree with the primary certified file, ruling out a scrape error.
+- Conclusion: Aug 4 ran under the pre-2026 map (Pettis/Cooper/Boone-cooridor
+  D5, Jefferson/Franklin/Washington D2, Audrain/Lincoln/Pike/Ralls/Monroe D3);
+  Nov 3 under the mid-decade map. Both certified files are correct records of
+  their own election; no CSV changes needed. Per-election crosschecks remain
+  valid because each compares against the matching certified file.
 
 ## Operational lessons
 - VISION-FIRST pivot: every image-only county was parsed by rendering at 200dpi
