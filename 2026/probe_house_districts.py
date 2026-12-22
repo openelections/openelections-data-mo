@@ -13,7 +13,11 @@ certified print).
 Run:  uv run 2026/probe_house_districts.py [--date 20261103] [--counties Pettis,Warren]
 """
 import argparse
+import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from scrape_county_results import (  # noqa: E402
     BASE_URL, Scraper, find_election, parse_results_table, select_options,
