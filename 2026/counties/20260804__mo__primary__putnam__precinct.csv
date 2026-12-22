@@ -1,0 +1,343 @@
+county,precinct,office,district,party,candidate,votes
+Putnam,UNION NE,State Auditor,,REP,Scott Fitzpatrick,181
+Putnam,UNION NE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,44
+Putnam,UNION SW,State Auditor,,REP,Scott Fitzpatrick,184
+Putnam,UNION SW,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,29
+Putnam,LINCOLN,State Auditor,,REP,Scott Fitzpatrick,54
+Putnam,LINCOLN,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,6
+Putnam,LIBERTY,State Auditor,,REP,Scott Fitzpatrick,38
+Putnam,LIBERTY,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,13
+Putnam,GRANT,State Auditor,,REP,Scott Fitzpatrick,35
+Putnam,GRANT,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,9
+Putnam,ELM,State Auditor,,REP,Scott Fitzpatrick,73
+Putnam,ELM,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,9
+Putnam,MEDICINE,State Auditor,,REP,Scott Fitzpatrick,45
+Putnam,MEDICINE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,7
+Putnam,YORK,State Auditor,,REP,Scott Fitzpatrick,41
+Putnam,YORK,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,8
+Putnam,Absentee,State Auditor,,REP,Scott Fitzpatrick,87
+Putnam,Absentee,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,8
+Putnam,UNION NE,U.S. House,6,REP,Jim Ingram,18
+Putnam,UNION NE,U.S. House,6,REP,Chris Stigall,47
+Putnam,UNION NE,U.S. House,6,REP,Nathan Hall Willett,127
+Putnam,UNION NE,U.S. House,6,REP,Cody J. Oshel,21
+Putnam,UNION NE,U.S. House,6,REP,Nathanael Schultz,19
+Putnam,UNION SW,U.S. House,6,REP,Jim Ingram,17
+Putnam,UNION SW,U.S. House,6,REP,Chris Stigall,36
+Putnam,UNION SW,U.S. House,6,REP,Nathan Hall Willett,143
+Putnam,UNION SW,U.S. House,6,REP,Cody J. Oshel,20
+Putnam,UNION SW,U.S. House,6,REP,Nathanael Schultz,13
+Putnam,LINCOLN,U.S. House,6,REP,Jim Ingram,3
+Putnam,LINCOLN,U.S. House,6,REP,Chris Stigall,9
+Putnam,LINCOLN,U.S. House,6,REP,Nathan Hall Willett,38
+Putnam,LINCOLN,U.S. House,6,REP,Cody J. Oshel,6
+Putnam,LINCOLN,U.S. House,6,REP,Nathanael Schultz,7
+Putnam,LIBERTY,U.S. House,6,REP,Jim Ingram,3
+Putnam,LIBERTY,U.S. House,6,REP,Chris Stigall,3
+Putnam,LIBERTY,U.S. House,6,REP,Nathan Hall Willett,43
+Putnam,LIBERTY,U.S. House,6,REP,Cody J. Oshel,2
+Putnam,LIBERTY,U.S. House,6,REP,Nathanael Schultz,6
+Putnam,GRANT,U.S. House,6,REP,Jim Ingram,4
+Putnam,GRANT,U.S. House,6,REP,Chris Stigall,13
+Putnam,GRANT,U.S. House,6,REP,Nathan Hall Willett,23
+Putnam,GRANT,U.S. House,6,REP,Cody J. Oshel,0
+Putnam,GRANT,U.S. House,6,REP,Nathanael Schultz,6
+Putnam,ELM,U.S. House,6,REP,Jim Ingram,10
+Putnam,ELM,U.S. House,6,REP,Chris Stigall,19
+Putnam,ELM,U.S. House,6,REP,Nathan Hall Willett,39
+Putnam,ELM,U.S. House,6,REP,Cody J. Oshel,2
+Putnam,ELM,U.S. House,6,REP,Nathanael Schultz,17
+Putnam,MEDICINE,U.S. House,6,REP,Jim Ingram,5
+Putnam,MEDICINE,U.S. House,6,REP,Chris Stigall,13
+Putnam,MEDICINE,U.S. House,6,REP,Nathan Hall Willett,30
+Putnam,MEDICINE,U.S. House,6,REP,Cody J. Oshel,3
+Putnam,MEDICINE,U.S. House,6,REP,Nathanael Schultz,2
+Putnam,YORK,U.S. House,6,REP,Jim Ingram,7
+Putnam,YORK,U.S. House,6,REP,Chris Stigall,7
+Putnam,YORK,U.S. House,6,REP,Nathan Hall Willett,25
+Putnam,YORK,U.S. House,6,REP,Cody J. Oshel,2
+Putnam,YORK,U.S. House,6,REP,Nathanael Schultz,10
+Putnam,Absentee,U.S. House,6,REP,Jim Ingram,19
+Putnam,Absentee,U.S. House,6,REP,Chris Stigall,23
+Putnam,Absentee,U.S. House,6,REP,Nathan Hall Willett,38
+Putnam,Absentee,U.S. House,6,REP,Cody J. Oshel,5
+Putnam,Absentee,U.S. House,6,REP,Nathanael Schultz,10
+Putnam,UNION NE,State Senate,18,REP,Dusty Blue,113
+Putnam,UNION NE,State Senate,18,REP,Ed Lewis,38
+Putnam,UNION NE,State Senate,18,REP,Greg Sharpe,92
+Putnam,UNION SW,State Senate,18,REP,Dusty Blue,121
+Putnam,UNION SW,State Senate,18,REP,Ed Lewis,32
+Putnam,UNION SW,State Senate,18,REP,Greg Sharpe,93
+Putnam,LINCOLN,State Senate,18,REP,Dusty Blue,27
+Putnam,LINCOLN,State Senate,18,REP,Ed Lewis,9
+Putnam,LINCOLN,State Senate,18,REP,Greg Sharpe,29
+Putnam,LIBERTY,State Senate,18,REP,Dusty Blue,22
+Putnam,LIBERTY,State Senate,18,REP,Ed Lewis,7
+Putnam,LIBERTY,State Senate,18,REP,Greg Sharpe,31
+Putnam,GRANT,State Senate,18,REP,Dusty Blue,20
+Putnam,GRANT,State Senate,18,REP,Ed Lewis,10
+Putnam,GRANT,State Senate,18,REP,Greg Sharpe,16
+Putnam,ELM,State Senate,18,REP,Dusty Blue,30
+Putnam,ELM,State Senate,18,REP,Ed Lewis,14
+Putnam,ELM,State Senate,18,REP,Greg Sharpe,46
+Putnam,MEDICINE,State Senate,18,REP,Dusty Blue,24
+Putnam,MEDICINE,State Senate,18,REP,Ed Lewis,7
+Putnam,MEDICINE,State Senate,18,REP,Greg Sharpe,23
+Putnam,YORK,State Senate,18,REP,Dusty Blue,24
+Putnam,YORK,State Senate,18,REP,Ed Lewis,12
+Putnam,YORK,State Senate,18,REP,Greg Sharpe,20
+Putnam,Absentee,State Senate,18,REP,Dusty Blue,52
+Putnam,Absentee,State Senate,18,REP,Ed Lewis,17
+Putnam,Absentee,State Senate,18,REP,Greg Sharpe,33
+Putnam,UNION NE,State House,3,REP,Jason L Soseman,99
+Putnam,UNION NE,State House,3,REP,Todd Caraway,38
+Putnam,UNION NE,State House,3,REP,P. Jeremy Mosley,100
+Putnam,UNION SW,State House,3,REP,Jason L Soseman,81
+Putnam,UNION SW,State House,3,REP,Todd Caraway,38
+Putnam,UNION SW,State House,3,REP,P. Jeremy Mosley,121
+Putnam,LINCOLN,State House,3,REP,Jason L Soseman,15
+Putnam,LINCOLN,State House,3,REP,Todd Caraway,6
+Putnam,LINCOLN,State House,3,REP,P. Jeremy Mosley,43
+Putnam,LIBERTY,State House,3,REP,Jason L Soseman,19
+Putnam,LIBERTY,State House,3,REP,Todd Caraway,4
+Putnam,LIBERTY,State House,3,REP,P. Jeremy Mosley,34
+Putnam,GRANT,State House,3,REP,Jason L Soseman,15
+Putnam,GRANT,State House,3,REP,Todd Caraway,16
+Putnam,GRANT,State House,3,REP,P. Jeremy Mosley,16
+Putnam,ELM,State House,3,REP,Jason L Soseman,30
+Putnam,ELM,State House,3,REP,Todd Caraway,19
+Putnam,ELM,State House,3,REP,P. Jeremy Mosley,40
+Putnam,MEDICINE,State House,3,REP,Jason L Soseman,22
+Putnam,MEDICINE,State House,3,REP,Todd Caraway,5
+Putnam,MEDICINE,State House,3,REP,P. Jeremy Mosley,26
+Putnam,YORK,State House,3,REP,Jason L Soseman,14
+Putnam,YORK,State House,3,REP,Todd Caraway,5
+Putnam,YORK,State House,3,REP,P. Jeremy Mosley,34
+Putnam,Absentee,State House,3,REP,Jason L Soseman,27
+Putnam,Absentee,State House,3,REP,Todd Caraway,24
+Putnam,Absentee,State House,3,REP,P. Jeremy Mosley,47
+Putnam,UNION NE,Associate Circuit Judge,,REP,Anthony Horvath,207
+Putnam,UNION SW,Associate Circuit Judge,,REP,Anthony Horvath,201
+Putnam,LINCOLN,Associate Circuit Judge,,REP,Anthony Horvath,54
+Putnam,LIBERTY,Associate Circuit Judge,,REP,Anthony Horvath,47
+Putnam,GRANT,Associate Circuit Judge,,REP,Anthony Horvath,39
+Putnam,ELM,Associate Circuit Judge,,REP,Anthony Horvath,82
+Putnam,MEDICINE,Associate Circuit Judge,,REP,Anthony Horvath,45
+Putnam,YORK,Associate Circuit Judge,,REP,Anthony Horvath,49
+Putnam,Absentee,Associate Circuit Judge,,REP,Anthony Horvath,93
+Putnam,UNION NE,Presiding Commissioner,,REP,Robert Munden,128
+Putnam,UNION NE,Presiding Commissioner,,REP,Tim Pearson,64
+Putnam,UNION NE,Presiding Commissioner,,REP,Kris Altiser,53
+Putnam,UNION SW,Presiding Commissioner,,REP,Robert Munden,132
+Putnam,UNION SW,Presiding Commissioner,,REP,Tim Pearson,84
+Putnam,UNION SW,Presiding Commissioner,,REP,Kris Altiser,42
+Putnam,LINCOLN,Presiding Commissioner,,REP,Robert Munden,44
+Putnam,LINCOLN,Presiding Commissioner,,REP,Tim Pearson,11
+Putnam,LINCOLN,Presiding Commissioner,,REP,Kris Altiser,14
+Putnam,LIBERTY,Presiding Commissioner,,REP,Robert Munden,31
+Putnam,LIBERTY,Presiding Commissioner,,REP,Tim Pearson,21
+Putnam,LIBERTY,Presiding Commissioner,,REP,Kris Altiser,5
+Putnam,GRANT,Presiding Commissioner,,REP,Robert Munden,23
+Putnam,GRANT,Presiding Commissioner,,REP,Tim Pearson,15
+Putnam,GRANT,Presiding Commissioner,,REP,Kris Altiser,7
+Putnam,ELM,Presiding Commissioner,,REP,Robert Munden,52
+Putnam,ELM,Presiding Commissioner,,REP,Tim Pearson,22
+Putnam,ELM,Presiding Commissioner,,REP,Kris Altiser,17
+Putnam,MEDICINE,Presiding Commissioner,,REP,Robert Munden,42
+Putnam,MEDICINE,Presiding Commissioner,,REP,Tim Pearson,9
+Putnam,MEDICINE,Presiding Commissioner,,REP,Kris Altiser,4
+Putnam,YORK,Presiding Commissioner,,REP,Robert Munden,29
+Putnam,YORK,Presiding Commissioner,,REP,Tim Pearson,17
+Putnam,YORK,Presiding Commissioner,,REP,Kris Altiser,10
+Putnam,Absentee,Presiding Commissioner,,REP,Robert Munden,57
+Putnam,Absentee,Presiding Commissioner,,REP,Tim Pearson,21
+Putnam,Absentee,Presiding Commissioner,,REP,Kris Altiser,21
+Putnam,UNION NE,County Clerk,,REP,Christy Brooks,228
+Putnam,UNION SW,County Clerk,,REP,Christy Brooks,226
+Putnam,LINCOLN,County Clerk,,REP,Christy Brooks,60
+Putnam,LIBERTY,County Clerk,,REP,Christy Brooks,54
+Putnam,GRANT,County Clerk,,REP,Christy Brooks,43
+Putnam,ELM,County Clerk,,REP,Christy Brooks,86
+Putnam,MEDICINE,County Clerk,,REP,Christy Brooks,48
+Putnam,YORK,County Clerk,,REP,Christy Brooks,55
+Putnam,Absentee,County Clerk,,REP,Christy Brooks,96
+Putnam,UNION NE,Circuit Clerk,,REP,Leslie Ream,230
+Putnam,UNION SW,Circuit Clerk,,REP,Leslie Ream,229
+Putnam,LINCOLN,Circuit Clerk,,REP,Leslie Ream,61
+Putnam,LIBERTY,Circuit Clerk,,REP,Leslie Ream,56
+Putnam,GRANT,Circuit Clerk,,REP,Leslie Ream,39
+Putnam,ELM,Circuit Clerk,,REP,Leslie Ream,86
+Putnam,MEDICINE,Circuit Clerk,,REP,Leslie Ream,49
+Putnam,YORK,Circuit Clerk,,REP,Leslie Ream,52
+Putnam,Absentee,Circuit Clerk,,REP,Leslie Ream,96
+Putnam,UNION NE,Recorder,,REP,Dottsie Wood,230
+Putnam,UNION SW,Recorder,,REP,Dottsie Wood,223
+Putnam,LINCOLN,Recorder,,REP,Dottsie Wood,60
+Putnam,LIBERTY,Recorder,,REP,Dottsie Wood,54
+Putnam,GRANT,Recorder,,REP,Dottsie Wood,43
+Putnam,ELM,Recorder,,REP,Dottsie Wood,88
+Putnam,MEDICINE,Recorder,,REP,Dottsie Wood,47
+Putnam,YORK,Recorder,,REP,Dottsie Wood,53
+Putnam,Absentee,Recorder,,REP,Dottsie Wood,97
+Putnam,UNION NE,State Auditor,,DEM,Quentin Wilson,24
+Putnam,UNION NE,State Auditor,,DEM,Gregory Upchurch,6
+Putnam,UNION SW,State Auditor,,DEM,Quentin Wilson,8
+Putnam,UNION SW,State Auditor,,DEM,Gregory Upchurch,2
+Putnam,LINCOLN,State Auditor,,DEM,Quentin Wilson,4
+Putnam,LINCOLN,State Auditor,,DEM,Gregory Upchurch,0
+Putnam,LIBERTY,State Auditor,,DEM,Quentin Wilson,1
+Putnam,LIBERTY,State Auditor,,DEM,Gregory Upchurch,2
+Putnam,GRANT,State Auditor,,DEM,Quentin Wilson,2
+Putnam,GRANT,State Auditor,,DEM,Gregory Upchurch,2
+Putnam,ELM,State Auditor,,DEM,Quentin Wilson,7
+Putnam,ELM,State Auditor,,DEM,Gregory Upchurch,5
+Putnam,MEDICINE,State Auditor,,DEM,Quentin Wilson,2
+Putnam,MEDICINE,State Auditor,,DEM,Gregory Upchurch,1
+Putnam,YORK,State Auditor,,DEM,Quentin Wilson,5
+Putnam,YORK,State Auditor,,DEM,Gregory Upchurch,1
+Putnam,Absentee,State Auditor,,DEM,Quentin Wilson,3
+Putnam,Absentee,State Auditor,,DEM,Gregory Upchurch,2
+Putnam,UNION NE,State Senate,18,DEM,Nick Miller,19
+Putnam,UNION NE,State Senate,18,DEM,John Leykamp,10
+Putnam,UNION SW,State Senate,18,DEM,Nick Miller,6
+Putnam,UNION SW,State Senate,18,DEM,John Leykamp,4
+Putnam,LINCOLN,State Senate,18,DEM,Nick Miller,3
+Putnam,LINCOLN,State Senate,18,DEM,John Leykamp,1
+Putnam,LIBERTY,State Senate,18,DEM,Nick Miller,2
+Putnam,LIBERTY,State Senate,18,DEM,John Leykamp,0
+Putnam,GRANT,State Senate,18,DEM,Nick Miller,4
+Putnam,GRANT,State Senate,18,DEM,John Leykamp,0
+Putnam,ELM,State Senate,18,DEM,Nick Miller,6
+Putnam,ELM,State Senate,18,DEM,John Leykamp,6
+Putnam,MEDICINE,State Senate,18,DEM,Nick Miller,2
+Putnam,MEDICINE,State Senate,18,DEM,John Leykamp,1
+Putnam,YORK,State Senate,18,DEM,Nick Miller,3
+Putnam,YORK,State Senate,18,DEM,John Leykamp,3
+Putnam,Absentee,State Senate,18,DEM,Nick Miller,4
+Putnam,Absentee,State Senate,18,DEM,John Leykamp,1
+Putnam,UNION NE,State House,3,DEM,Corey Luebbering,32
+Putnam,UNION SW,State House,3,DEM,Corey Luebbering,7
+Putnam,LINCOLN,State House,3,DEM,Corey Luebbering,4
+Putnam,LIBERTY,State House,3,DEM,Corey Luebbering,3
+Putnam,GRANT,State House,3,DEM,Corey Luebbering,4
+Putnam,ELM,State House,3,DEM,Corey Luebbering,11
+Putnam,MEDICINE,State House,3,DEM,Corey Luebbering,3
+Putnam,YORK,State House,3,DEM,Corey Luebbering,5
+Putnam,Absentee,State House,3,DEM,Corey Luebbering,6
+Putnam,UNION NE,State Auditor,,LIB,Dustin Coffell,0
+Putnam,UNION SW,State Auditor,,LIB,Dustin Coffell,0
+Putnam,LINCOLN,State Auditor,,LIB,Dustin Coffell,0
+Putnam,LIBERTY,State Auditor,,LIB,Dustin Coffell,0
+Putnam,GRANT,State Auditor,,LIB,Dustin Coffell,0
+Putnam,ELM,State Auditor,,LIB,Dustin Coffell,0
+Putnam,MEDICINE,State Auditor,,LIB,Dustin Coffell,1
+Putnam,YORK,State Auditor,,LIB,Dustin Coffell,0
+Putnam,Absentee,State Auditor,,LIB,Dustin Coffell,0
+Putnam,UNION NE,U.S. House,6,LIB,Andy Maidment,0
+Putnam,UNION SW,U.S. House,6,LIB,Andy Maidment,0
+Putnam,LINCOLN,U.S. House,6,LIB,Andy Maidment,0
+Putnam,LIBERTY,U.S. House,6,LIB,Andy Maidment,0
+Putnam,GRANT,U.S. House,6,LIB,Andy Maidment,0
+Putnam,ELM,U.S. House,6,LIB,Andy Maidment,0
+Putnam,MEDICINE,U.S. House,6,LIB,Andy Maidment,1
+Putnam,YORK,U.S. House,6,LIB,Andy Maidment,0
+Putnam,Absentee,U.S. House,6,LIB,Andy Maidment,0
+Putnam,UNION NE,Constitutional Amendment 1,,,Yes,237
+Putnam,UNION NE,Constitutional Amendment 1,,,No,53
+Putnam,UNION SW,Constitutional Amendment 1,,,Yes,216
+Putnam,UNION SW,Constitutional Amendment 1,,,No,50
+Putnam,LINCOLN,Constitutional Amendment 1,,,Yes,65
+Putnam,LINCOLN,Constitutional Amendment 1,,,No,9
+Putnam,LIBERTY,Constitutional Amendment 1,,,Yes,45
+Putnam,LIBERTY,Constitutional Amendment 1,,,No,20
+Putnam,GRANT,Constitutional Amendment 1,,,Yes,38
+Putnam,GRANT,Constitutional Amendment 1,,,No,11
+Putnam,ELM,Constitutional Amendment 1,,,Yes,76
+Putnam,ELM,Constitutional Amendment 1,,,No,31
+Putnam,MEDICINE,Constitutional Amendment 1,,,Yes,41
+Putnam,MEDICINE,Constitutional Amendment 1,,,No,16
+Putnam,YORK,Constitutional Amendment 1,,,Yes,38
+Putnam,YORK,Constitutional Amendment 1,,,No,25
+Putnam,Absentee,Constitutional Amendment 1,,,Yes,83
+Putnam,Absentee,Constitutional Amendment 1,,,No,27
+Putnam,UNION NE,U.S. House,6,DEM,Josh Smead,25
+Putnam,UNION NE,U.S. House,6,DEM,Scot Pondelick,6
+Putnam,UNION NE,U.S. House,6,DEM,Matt Levine,2
+Putnam,UNION SW,U.S. House,6,DEM,Josh Smead,6
+Putnam,UNION SW,U.S. House,6,DEM,Scot Pondelick,1
+Putnam,UNION SW,U.S. House,6,DEM,Matt Levine,3
+Putnam,LINCOLN,U.S. House,6,DEM,Josh Smead,2
+Putnam,LINCOLN,U.S. House,6,DEM,Scot Pondelick,1
+Putnam,LINCOLN,U.S. House,6,DEM,Matt Levine,1
+Putnam,LIBERTY,U.S. House,6,DEM,Josh Smead,1
+Putnam,LIBERTY,U.S. House,6,DEM,Scot Pondelick,0
+Putnam,LIBERTY,U.S. House,6,DEM,Matt Levine,2
+Putnam,GRANT,U.S. House,6,DEM,Josh Smead,3
+Putnam,GRANT,U.S. House,6,DEM,Scot Pondelick,0
+Putnam,GRANT,U.S. House,6,DEM,Matt Levine,1
+Putnam,ELM,U.S. House,6,DEM,Josh Smead,6
+Putnam,ELM,U.S. House,6,DEM,Scot Pondelick,4
+Putnam,ELM,U.S. House,6,DEM,Matt Levine,2
+Putnam,MEDICINE,U.S. House,6,DEM,Josh Smead,1
+Putnam,MEDICINE,U.S. House,6,DEM,Scot Pondelick,1
+Putnam,MEDICINE,U.S. House,6,DEM,Matt Levine,1
+Putnam,YORK,U.S. House,6,DEM,Josh Smead,2
+Putnam,YORK,U.S. House,6,DEM,Scot Pondelick,0
+Putnam,YORK,U.S. House,6,DEM,Matt Levine,4
+Putnam,Absentee,U.S. House,6,DEM,Josh Smead,5
+Putnam,Absentee,U.S. House,6,DEM,Scot Pondelick,0
+Putnam,Absentee,U.S. House,6,DEM,Matt Levine,1
+Putnam,UNION NE,Constitutional Amendment 2,,,Yes,215
+Putnam,UNION NE,Constitutional Amendment 2,,,No,72
+Putnam,UNION SW,Constitutional Amendment 2,,,Yes,186
+Putnam,UNION SW,Constitutional Amendment 2,,,No,69
+Putnam,LINCOLN,Constitutional Amendment 2,,,Yes,54
+Putnam,LINCOLN,Constitutional Amendment 2,,,No,18
+Putnam,LIBERTY,Constitutional Amendment 2,,,Yes,50
+Putnam,LIBERTY,Constitutional Amendment 2,,,No,15
+Putnam,GRANT,Constitutional Amendment 2,,,Yes,42
+Putnam,GRANT,Constitutional Amendment 2,,,No,7
+Putnam,ELM,Constitutional Amendment 2,,,Yes,67
+Putnam,ELM,Constitutional Amendment 2,,,No,38
+Putnam,MEDICINE,Constitutional Amendment 2,,,Yes,45
+Putnam,MEDICINE,Constitutional Amendment 2,,,No,12
+Putnam,YORK,Constitutional Amendment 2,,,Yes,38
+Putnam,YORK,Constitutional Amendment 2,,,No,25
+Putnam,Absentee,Constitutional Amendment 2,,,Yes,87
+Putnam,Absentee,Constitutional Amendment 2,,,No,23
+Putnam,UNION NE,Constitutional Amendment 4,,,Yes,58
+Putnam,UNION NE,Constitutional Amendment 4,,,No,233
+Putnam,UNION SW,Constitutional Amendment 4,,,Yes,66
+Putnam,UNION SW,Constitutional Amendment 4,,,No,204
+Putnam,LINCOLN,Constitutional Amendment 4,,,Yes,24
+Putnam,LINCOLN,Constitutional Amendment 4,,,No,50
+Putnam,LIBERTY,Constitutional Amendment 4,,,Yes,23
+Putnam,LIBERTY,Constitutional Amendment 4,,,No,41
+Putnam,GRANT,Constitutional Amendment 4,,,Yes,24
+Putnam,GRANT,Constitutional Amendment 4,,,No,26
+Putnam,ELM,Constitutional Amendment 4,,,Yes,31
+Putnam,ELM,Constitutional Amendment 4,,,No,75
+Putnam,MEDICINE,Constitutional Amendment 4,,,Yes,18
+Putnam,MEDICINE,Constitutional Amendment 4,,,No,41
+Putnam,YORK,Constitutional Amendment 4,,,Yes,19
+Putnam,YORK,Constitutional Amendment 4,,,No,43
+Putnam,Absentee,Constitutional Amendment 4,,,Yes,41
+Putnam,Absentee,Constitutional Amendment 4,,,No,69
+Putnam,UNION NE,Constitutional Amendment 5,,,Yes,43
+Putnam,UNION NE,Constitutional Amendment 5,,,No,247
+Putnam,UNION SW,Constitutional Amendment 5,,,Yes,29
+Putnam,UNION SW,Constitutional Amendment 5,,,No,242
+Putnam,LINCOLN,Constitutional Amendment 5,,,Yes,18
+Putnam,LINCOLN,Constitutional Amendment 5,,,No,56
+Putnam,LIBERTY,Constitutional Amendment 5,,,Yes,6
+Putnam,LIBERTY,Constitutional Amendment 5,,,No,57
+Putnam,GRANT,Constitutional Amendment 5,,,Yes,15
+Putnam,GRANT,Constitutional Amendment 5,,,No,34
+Putnam,ELM,Constitutional Amendment 5,,,Yes,20
+Putnam,ELM,Constitutional Amendment 5,,,No,87
+Putnam,MEDICINE,Constitutional Amendment 5,,,Yes,10
+Putnam,MEDICINE,Constitutional Amendment 5,,,No,49
+Putnam,YORK,Constitutional Amendment 5,,,Yes,6
+Putnam,YORK,Constitutional Amendment 5,,,No,55
+Putnam,Absentee,Constitutional Amendment 5,,,Yes,21
+Putnam,Absentee,Constitutional Amendment 5,,,No,87

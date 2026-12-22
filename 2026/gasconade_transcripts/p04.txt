@@ -1,0 +1,58 @@
+TITLE	State Senate 26 (DEM)	1
+CANDS	Vicky Wors	DEM
+Bland/Canaan	47
+Boulware	22
+Drake	13
+Gasconade/Stolpe	11
+Hermann 1	45
+Hermann 2	31
+Little Berger	36
+Morrison/Rural Morrison	14
+Owensville 1	28
+Owensville 2	38
+Redbird	14
+Rosebud	5
+Rural Canaan	79
+Swiss	16
+Tayloe	35
+Third Creek	24
+Absentee	38
+Central Poll	1
+Provisional	0
+Federal	0
+TOTAL	497
+TITLE	State House 61 (REP)	1
+CANDS	John Grady	REP	Bruce Sassmann	REP
+Bland/Canaan	135	123
+Boulware	64	78
+Drake	71	64
+Gasconade/Stolpe	38	41
+Hermann 1	77	147
+Hermann 2	58	110
+Little Berger	136	213
+Morrison/Rural Morrison	26	50
+Owensville 1	97	111
+Owensville 2	62	89
+Redbird	38	60
+Rosebud	32	33
+Rural Canaan	209	206
+Swiss	60	96
+Tayloe	46	89
+Third Creek	50	96
+Absentee	45	81
+Central Poll	0	0
+Provisional	0	0
+Federal	0	0
+TOTAL	1244	1687
+TITLE	State House 61 (DEM)	1
+CANDS	Stacy Bax	DEM
+Bland/Canaan	47
+Boulware	21
+Drake	12
+Gasconade/Stolpe	11
+Hermann 1	45
+Hermann 2	29
+Little Berger	36
+Morrison/Rural Morrison	13
+Owensville 1	27
+Owensville 2	37

@@ -1,0 +1,435 @@
+county,precinct,office,district,party,candidate,votes
+New Madrid,ABSENTEE,Associate Circuit Judge,,REP,Amy Green Preyer,117
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Associate Circuit Judge,,REP,Amy Green Preyer,78
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Associate Circuit Judge,,REP,Amy Green Preyer,104
+New Madrid,BIG PRAIRIE 4,Associate Circuit Judge,,REP,Amy Green Preyer,132
+New Madrid,COMO 1-2,Associate Circuit Judge,,REP,Amy Green Preyer,29
+New Madrid,COMO 3-4,Associate Circuit Judge,,REP,Amy Green Preyer,80
+New Madrid,"COMO 5, LEWIS 1-2-5",Associate Circuit Judge,,REP,Amy Green Preyer,39
+New Madrid,LAFONT 1-2-3,Associate Circuit Judge,,REP,Amy Green Preyer,43
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Associate Circuit Judge,,REP,Amy Green Preyer,66
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Associate Circuit Judge,,REP,Amy Green Preyer,115
+New Madrid,NEW MADRID 3,Associate Circuit Judge,,REP,Amy Green Preyer,87
+New Madrid,"PORTAGE 1, LESIEUR 1",Associate Circuit Judge,,REP,Amy Green Preyer,72
+New Madrid,PORTAGE 2,Associate Circuit Judge,,REP,Amy Green Preyer,102
+New Madrid,WEST 1-2,Associate Circuit Judge,,REP,Amy Green Preyer,69
+New Madrid,ABSENTEE,Associate Circuit Judge,,REP,Brandon M. Sanchez,174
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Associate Circuit Judge,,REP,Brandon M. Sanchez,94
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Associate Circuit Judge,,REP,Brandon M. Sanchez,158
+New Madrid,BIG PRAIRIE 4,Associate Circuit Judge,,REP,Brandon M. Sanchez,139
+New Madrid,COMO 1-2,Associate Circuit Judge,,REP,Brandon M. Sanchez,52
+New Madrid,COMO 3-4,Associate Circuit Judge,,REP,Brandon M. Sanchez,78
+New Madrid,"COMO 5, LEWIS 1-2-5",Associate Circuit Judge,,REP,Brandon M. Sanchez,87
+New Madrid,LAFONT 1-2-3,Associate Circuit Judge,,REP,Brandon M. Sanchez,87
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Associate Circuit Judge,,REP,Brandon M. Sanchez,139
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Associate Circuit Judge,,REP,Brandon M. Sanchez,194
+New Madrid,NEW MADRID 3,Associate Circuit Judge,,REP,Brandon M. Sanchez,121
+New Madrid,"PORTAGE 1, LESIEUR 1",Associate Circuit Judge,,REP,Brandon M. Sanchez,136
+New Madrid,PORTAGE 2,Associate Circuit Judge,,REP,Brandon M. Sanchez,185
+New Madrid,WEST 1-2,Associate Circuit Judge,,REP,Brandon M. Sanchez,56
+New Madrid,ABSENTEE,Circuit Clerk,,REP,Shannon Harris Landers,244
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Circuit Clerk,,REP,Shannon Harris Landers,129
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Circuit Clerk,,REP,Shannon Harris Landers,222
+New Madrid,BIG PRAIRIE 4,Circuit Clerk,,REP,Shannon Harris Landers,250
+New Madrid,COMO 1-2,Circuit Clerk,,REP,Shannon Harris Landers,74
+New Madrid,COMO 3-4,Circuit Clerk,,REP,Shannon Harris Landers,138
+New Madrid,"COMO 5, LEWIS 1-2-5",Circuit Clerk,,REP,Shannon Harris Landers,98
+New Madrid,LAFONT 1-2-3,Circuit Clerk,,REP,Shannon Harris Landers,106
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Circuit Clerk,,REP,Shannon Harris Landers,162
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Circuit Clerk,,REP,Shannon Harris Landers,257
+New Madrid,NEW MADRID 3,Circuit Clerk,,REP,Shannon Harris Landers,176
+New Madrid,"PORTAGE 1, LESIEUR 1",Circuit Clerk,,REP,Shannon Harris Landers,169
+New Madrid,PORTAGE 2,Circuit Clerk,,REP,Shannon Harris Landers,232
+New Madrid,WEST 1-2,Circuit Clerk,,REP,Shannon Harris Landers,102
+New Madrid,ABSENTEE,Collector of Revenue,,REP,Toni Lee Phillips,252
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Collector of Revenue,,REP,Toni Lee Phillips,128
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Collector of Revenue,,REP,Toni Lee Phillips,219
+New Madrid,BIG PRAIRIE 4,Collector of Revenue,,REP,Toni Lee Phillips,249
+New Madrid,COMO 1-2,Collector of Revenue,,REP,Toni Lee Phillips,76
+New Madrid,COMO 3-4,Collector of Revenue,,REP,Toni Lee Phillips,131
+New Madrid,"COMO 5, LEWIS 1-2-5",Collector of Revenue,,REP,Toni Lee Phillips,98
+New Madrid,LAFONT 1-2-3,Collector of Revenue,,REP,Toni Lee Phillips,107
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Collector of Revenue,,REP,Toni Lee Phillips,169
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Collector of Revenue,,REP,Toni Lee Phillips,262
+New Madrid,NEW MADRID 3,Collector of Revenue,,REP,Toni Lee Phillips,171
+New Madrid,"PORTAGE 1, LESIEUR 1",Collector of Revenue,,REP,Toni Lee Phillips,169
+New Madrid,PORTAGE 2,Collector of Revenue,,REP,Toni Lee Phillips,237
+New Madrid,WEST 1-2,Collector of Revenue,,REP,Toni Lee Phillips,99
+New Madrid,ABSENTEE,Constitutional Amendment 1,,,No,72
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 1,,,No,56
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 1,,,No,74
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 1,,,No,91
+New Madrid,COMO 1-2,Constitutional Amendment 1,,,No,27
+New Madrid,COMO 3-4,Constitutional Amendment 1,,,No,32
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 1,,,No,61
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 1,,,No,35
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 1,,,No,60
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 1,,,No,99
+New Madrid,NEW MADRID 3,Constitutional Amendment 1,,,No,54
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 1,,,No,52
+New Madrid,PORTAGE 2,Constitutional Amendment 1,,,No,81
+New Madrid,WEST 1-2,Constitutional Amendment 1,,,No,39
+New Madrid,ABSENTEE,Constitutional Amendment 1,,,Yes,233
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 1,,,Yes,128
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 1,,,Yes,232
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 1,,,Yes,267
+New Madrid,COMO 1-2,Constitutional Amendment 1,,,Yes,65
+New Madrid,COMO 3-4,Constitutional Amendment 1,,,Yes,137
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 1,,,Yes,94
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 1,,,Yes,110
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 1,,,Yes,154
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 1,,,Yes,201
+New Madrid,NEW MADRID 3,Constitutional Amendment 1,,,Yes,158
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 1,,,Yes,181
+New Madrid,PORTAGE 2,Constitutional Amendment 1,,,Yes,229
+New Madrid,WEST 1-2,Constitutional Amendment 1,,,Yes,99
+New Madrid,ABSENTEE,Constitutional Amendment 2,,,No,72
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 2,,,No,55
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 2,,,No,72
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 2,,,No,88
+New Madrid,COMO 1-2,Constitutional Amendment 2,,,No,22
+New Madrid,COMO 3-4,Constitutional Amendment 2,,,No,37
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 2,,,No,60
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 2,,,No,42
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 2,,,No,65
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 2,,,No,98
+New Madrid,NEW MADRID 3,Constitutional Amendment 2,,,No,59
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 2,,,No,70
+New Madrid,PORTAGE 2,Constitutional Amendment 2,,,No,88
+New Madrid,WEST 1-2,Constitutional Amendment 2,,,No,37
+New Madrid,ABSENTEE,Constitutional Amendment 2,,,Yes,222
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 2,,,Yes,125
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 2,,,Yes,224
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 2,,,Yes,264
+New Madrid,COMO 1-2,Constitutional Amendment 2,,,Yes,70
+New Madrid,COMO 3-4,Constitutional Amendment 2,,,Yes,135
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 2,,,Yes,96
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 2,,,Yes,97
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 2,,,Yes,145
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 2,,,Yes,198
+New Madrid,NEW MADRID 3,Constitutional Amendment 2,,,Yes,152
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 2,,,Yes,159
+New Madrid,PORTAGE 2,Constitutional Amendment 2,,,Yes,217
+New Madrid,WEST 1-2,Constitutional Amendment 2,,,Yes,96
+New Madrid,ABSENTEE,Constitutional Amendment 4,,,No,212
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 4,,,No,162
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 4,,,No,228
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 4,,,No,295
+New Madrid,COMO 1-2,Constitutional Amendment 4,,,No,71
+New Madrid,COMO 3-4,Constitutional Amendment 4,,,No,137
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 4,,,No,128
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 4,,,No,119
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 4,,,No,178
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 4,,,No,240
+New Madrid,NEW MADRID 3,Constitutional Amendment 4,,,No,164
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 4,,,No,162
+New Madrid,PORTAGE 2,Constitutional Amendment 4,,,No,246
+New Madrid,WEST 1-2,Constitutional Amendment 4,,,No,103
+New Madrid,ABSENTEE,Constitutional Amendment 4,,,Yes,87
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 4,,,Yes,27
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 4,,,Yes,78
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 4,,,Yes,66
+New Madrid,COMO 1-2,Constitutional Amendment 4,,,Yes,22
+New Madrid,COMO 3-4,Constitutional Amendment 4,,,Yes,35
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 4,,,Yes,26
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 4,,,Yes,24
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 4,,,Yes,38
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 4,,,Yes,59
+New Madrid,NEW MADRID 3,Constitutional Amendment 4,,,Yes,51
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 4,,,Yes,70
+New Madrid,PORTAGE 2,Constitutional Amendment 4,,,Yes,60
+New Madrid,WEST 1-2,Constitutional Amendment 4,,,Yes,36
+New Madrid,ABSENTEE,Constitutional Amendment 5,,,No,226
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 5,,,No,156
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 5,,,No,244
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 5,,,No,315
+New Madrid,COMO 1-2,Constitutional Amendment 5,,,No,80
+New Madrid,COMO 3-4,Constitutional Amendment 5,,,No,149
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 5,,,No,130
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 5,,,No,124
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 5,,,No,171
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 5,,,No,251
+New Madrid,NEW MADRID 3,Constitutional Amendment 5,,,No,174
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 5,,,No,186
+New Madrid,PORTAGE 2,Constitutional Amendment 5,,,No,261
+New Madrid,WEST 1-2,Constitutional Amendment 5,,,No,114
+New Madrid,ABSENTEE,Constitutional Amendment 5,,,Yes,74
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Constitutional Amendment 5,,,Yes,32
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Constitutional Amendment 5,,,Yes,64
+New Madrid,BIG PRAIRIE 4,Constitutional Amendment 5,,,Yes,46
+New Madrid,COMO 1-2,Constitutional Amendment 5,,,Yes,14
+New Madrid,COMO 3-4,Constitutional Amendment 5,,,Yes,23
+New Madrid,"COMO 5, LEWIS 1-2-5",Constitutional Amendment 5,,,Yes,21
+New Madrid,LAFONT 1-2-3,Constitutional Amendment 5,,,Yes,19
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Constitutional Amendment 5,,,Yes,46
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Constitutional Amendment 5,,,Yes,51
+New Madrid,NEW MADRID 3,Constitutional Amendment 5,,,Yes,42
+New Madrid,"PORTAGE 1, LESIEUR 1",Constitutional Amendment 5,,,Yes,46
+New Madrid,PORTAGE 2,Constitutional Amendment 5,,,Yes,49
+New Madrid,WEST 1-2,Constitutional Amendment 5,,,Yes,26
+New Madrid,ABSENTEE,County Clerk,,REP,Nathanial L. Bock,255
+New Madrid,"ANDERSON 1-2, PORTAGE 3",County Clerk,,REP,Nathanial L. Bock,132
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",County Clerk,,REP,Nathanial L. Bock,213
+New Madrid,BIG PRAIRIE 4,County Clerk,,REP,Nathanial L. Bock,253
+New Madrid,COMO 1-2,County Clerk,,REP,Nathanial L. Bock,76
+New Madrid,COMO 3-4,County Clerk,,REP,Nathanial L. Bock,133
+New Madrid,"COMO 5, LEWIS 1-2-5",County Clerk,,REP,Nathanial L. Bock,98
+New Madrid,LAFONT 1-2-3,County Clerk,,REP,Nathanial L. Bock,108
+New Madrid,"LEWIS 3-4, NEW MADRID 1",County Clerk,,REP,Nathanial L. Bock,170
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",County Clerk,,REP,Nathanial L. Bock,261
+New Madrid,NEW MADRID 3,County Clerk,,REP,Nathanial L. Bock,181
+New Madrid,"PORTAGE 1, LESIEUR 1",County Clerk,,REP,Nathanial L. Bock,174
+New Madrid,PORTAGE 2,County Clerk,,REP,Nathanial L. Bock,239
+New Madrid,WEST 1-2,County Clerk,,REP,Nathanial L. Bock,99
+New Madrid,"ANDERSON 1-2, PORTAGE 3",County Treasurer,,REP,Renee Westmoreland Smith,128
+New Madrid,COMO 3-4,County Treasurer,,REP,Renee Westmoreland Smith,134
+New Madrid,LAFONT 1-2-3,County Treasurer,,REP,Renee Westmoreland Smith,106
+New Madrid,"PORTAGE 1, LESIEUR 1",County Treasurer,,REP,Renee Westmoreland Smith,165
+New Madrid,ABSENTEE,County Treasurer,,REP,Renee Westmoreland Smith,247
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",County Treasurer,,REP,Renee Westmoreland Smith,221
+New Madrid,BIG PRAIRIE 4,County Treasurer,,REP,Renee Westmoreland Smith,245
+New Madrid,COMO 1-2,County Treasurer,,REP,Renee Westmoreland Smith,75
+New Madrid,"COMO 5, LEWIS 1-2-5",County Treasurer,,REP,Renee Westmoreland Smith,103
+New Madrid,"LEWIS 3-4, NEW MADRID 1",County Treasurer,,REP,Renee Westmoreland Smith,166
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",County Treasurer,,REP,Renee Westmoreland Smith,260
+New Madrid,NEW MADRID 3,County Treasurer,,REP,Renee Westmoreland Smith,178
+New Madrid,PORTAGE 2,County Treasurer,,REP,Renee Westmoreland Smith,232
+New Madrid,WEST 1-2,County Treasurer,,REP,Renee Westmoreland Smith,95
+New Madrid,ABSENTEE,Presiding Commissioner,,REP,John Riley,33
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Presiding Commissioner,,REP,John Riley,29
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Presiding Commissioner,,REP,John Riley,67
+New Madrid,BIG PRAIRIE 4,Presiding Commissioner,,REP,John Riley,73
+New Madrid,COMO 1-2,Presiding Commissioner,,REP,John Riley,7
+New Madrid,COMO 3-4,Presiding Commissioner,,REP,John Riley,11
+New Madrid,"COMO 5, LEWIS 1-2-5",Presiding Commissioner,,REP,John Riley,27
+New Madrid,LAFONT 1-2-3,Presiding Commissioner,,REP,John Riley,18
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Presiding Commissioner,,REP,John Riley,34
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Presiding Commissioner,,REP,John Riley,57
+New Madrid,NEW MADRID 3,Presiding Commissioner,,REP,John Riley,21
+New Madrid,"PORTAGE 1, LESIEUR 1",Presiding Commissioner,,REP,John Riley,32
+New Madrid,PORTAGE 2,Presiding Commissioner,,REP,John Riley,43
+New Madrid,WEST 1-2,Presiding Commissioner,,REP,John Riley,39
+New Madrid,ABSENTEE,Presiding Commissioner,,REP,Jon Hunter,30
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Presiding Commissioner,,REP,Jon Hunter,16
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Presiding Commissioner,,REP,Jon Hunter,49
+New Madrid,BIG PRAIRIE 4,Presiding Commissioner,,REP,Jon Hunter,44
+New Madrid,COMO 1-2,Presiding Commissioner,,REP,Jon Hunter,19
+New Madrid,COMO 3-4,Presiding Commissioner,,REP,Jon Hunter,18
+New Madrid,"COMO 5, LEWIS 1-2-5",Presiding Commissioner,,REP,Jon Hunter,8
+New Madrid,LAFONT 1-2-3,Presiding Commissioner,,REP,Jon Hunter,27
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Presiding Commissioner,,REP,Jon Hunter,28
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Presiding Commissioner,,REP,Jon Hunter,42
+New Madrid,NEW MADRID 3,Presiding Commissioner,,REP,Jon Hunter,20
+New Madrid,"PORTAGE 1, LESIEUR 1",Presiding Commissioner,,REP,Jon Hunter,42
+New Madrid,PORTAGE 2,Presiding Commissioner,,REP,Jon Hunter,64
+New Madrid,WEST 1-2,Presiding Commissioner,,REP,Jon Hunter,25
+New Madrid,ABSENTEE,Presiding Commissioner,,REP,Ryan Brandon Riley,214
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Presiding Commissioner,,REP,Ryan Brandon Riley,114
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Presiding Commissioner,,REP,Ryan Brandon Riley,138
+New Madrid,BIG PRAIRIE 4,Presiding Commissioner,,REP,Ryan Brandon Riley,144
+New Madrid,COMO 1-2,Presiding Commissioner,,REP,Ryan Brandon Riley,55
+New Madrid,COMO 3-4,Presiding Commissioner,,REP,Ryan Brandon Riley,127
+New Madrid,"COMO 5, LEWIS 1-2-5",Presiding Commissioner,,REP,Ryan Brandon Riley,85
+New Madrid,LAFONT 1-2-3,Presiding Commissioner,,REP,Ryan Brandon Riley,80
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Presiding Commissioner,,REP,Ryan Brandon Riley,138
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Presiding Commissioner,,REP,Ryan Brandon Riley,208
+New Madrid,NEW MADRID 3,Presiding Commissioner,,REP,Ryan Brandon Riley,167
+New Madrid,"PORTAGE 1, LESIEUR 1",Presiding Commissioner,,REP,Ryan Brandon Riley,132
+New Madrid,PORTAGE 2,Presiding Commissioner,,REP,Ryan Brandon Riley,168
+New Madrid,WEST 1-2,Presiding Commissioner,,REP,Ryan Brandon Riley,60
+New Madrid,ABSENTEE,Prosecuting Attorney,,REP,Andrew Lawson,240
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Prosecuting Attorney,,REP,Andrew Lawson,130
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Prosecuting Attorney,,REP,Andrew Lawson,219
+New Madrid,BIG PRAIRIE 4,Prosecuting Attorney,,REP,Andrew Lawson,255
+New Madrid,COMO 1-2,Prosecuting Attorney,,REP,Andrew Lawson,75
+New Madrid,COMO 3-4,Prosecuting Attorney,,REP,Andrew Lawson,131
+New Madrid,"COMO 5, LEWIS 1-2-5",Prosecuting Attorney,,REP,Andrew Lawson,96
+New Madrid,LAFONT 1-2-3,Prosecuting Attorney,,REP,Andrew Lawson,105
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Prosecuting Attorney,,REP,Andrew Lawson,160
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Prosecuting Attorney,,REP,Andrew Lawson,250
+New Madrid,NEW MADRID 3,Prosecuting Attorney,,REP,Andrew Lawson,164
+New Madrid,"PORTAGE 1, LESIEUR 1",Prosecuting Attorney,,REP,Andrew Lawson,170
+New Madrid,PORTAGE 2,Prosecuting Attorney,,REP,Andrew Lawson,231
+New Madrid,WEST 1-2,Prosecuting Attorney,,REP,Andrew Lawson,93
+New Madrid,ABSENTEE,Recorder of Deeds,,REP,Kayla Phillips,251
+New Madrid,"ANDERSON 1-2, PORTAGE 3",Recorder of Deeds,,REP,Kayla Phillips,130
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",Recorder of Deeds,,REP,Kayla Phillips,213
+New Madrid,BIG PRAIRIE 4,Recorder of Deeds,,REP,Kayla Phillips,246
+New Madrid,COMO 1-2,Recorder of Deeds,,REP,Kayla Phillips,75
+New Madrid,COMO 3-4,Recorder of Deeds,,REP,Kayla Phillips,132
+New Madrid,"COMO 5, LEWIS 1-2-5",Recorder of Deeds,,REP,Kayla Phillips,97
+New Madrid,LAFONT 1-2-3,Recorder of Deeds,,REP,Kayla Phillips,107
+New Madrid,"LEWIS 3-4, NEW MADRID 1",Recorder of Deeds,,REP,Kayla Phillips,169
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",Recorder of Deeds,,REP,Kayla Phillips,257
+New Madrid,NEW MADRID 3,Recorder of Deeds,,REP,Kayla Phillips,173
+New Madrid,"PORTAGE 1, LESIEUR 1",Recorder of Deeds,,REP,Kayla Phillips,167
+New Madrid,PORTAGE 2,Recorder of Deeds,,REP,Kayla Phillips,235
+New Madrid,WEST 1-2,Recorder of Deeds,,REP,Kayla Phillips,104
+New Madrid,ABSENTEE,State Auditor,,DEM,Gregory Upchurch,7
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State Auditor,,DEM,Gregory Upchurch,2
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State Auditor,,DEM,Gregory Upchurch,13
+New Madrid,BIG PRAIRIE 4,State Auditor,,DEM,Gregory Upchurch,30
+New Madrid,COMO 1-2,State Auditor,,DEM,Gregory Upchurch,3
+New Madrid,COMO 3-4,State Auditor,,DEM,Gregory Upchurch,2
+New Madrid,"COMO 5, LEWIS 1-2-5",State Auditor,,DEM,Gregory Upchurch,5
+New Madrid,LAFONT 1-2-3,State Auditor,,DEM,Gregory Upchurch,2
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State Auditor,,DEM,Gregory Upchurch,9
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State Auditor,,DEM,Gregory Upchurch,1
+New Madrid,NEW MADRID 3,State Auditor,,DEM,Gregory Upchurch,9
+New Madrid,"PORTAGE 1, LESIEUR 1",State Auditor,,DEM,Gregory Upchurch,6
+New Madrid,PORTAGE 2,State Auditor,,DEM,Gregory Upchurch,3
+New Madrid,WEST 1-2,State Auditor,,DEM,Gregory Upchurch,1
+New Madrid,ABSENTEE,State Auditor,,DEM,Quentin Wilson,9
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State Auditor,,DEM,Quentin Wilson,7
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State Auditor,,DEM,Quentin Wilson,14
+New Madrid,BIG PRAIRIE 4,State Auditor,,DEM,Quentin Wilson,31
+New Madrid,COMO 1-2,State Auditor,,DEM,Quentin Wilson,7
+New Madrid,COMO 3-4,State Auditor,,DEM,Quentin Wilson,5
+New Madrid,"COMO 5, LEWIS 1-2-5",State Auditor,,DEM,Quentin Wilson,15
+New Madrid,LAFONT 1-2-3,State Auditor,,DEM,Quentin Wilson,8
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State Auditor,,DEM,Quentin Wilson,8
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State Auditor,,DEM,Quentin Wilson,4
+New Madrid,NEW MADRID 3,State Auditor,,DEM,Quentin Wilson,4
+New Madrid,"PORTAGE 1, LESIEUR 1",State Auditor,,DEM,Quentin Wilson,12
+New Madrid,PORTAGE 2,State Auditor,,DEM,Quentin Wilson,14
+New Madrid,WEST 1-2,State Auditor,,DEM,Quentin Wilson,4
+New Madrid,ABSENTEE,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State Auditor,,LIB,Dustin Coffell,0
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State Auditor,,LIB,Dustin Coffell,0
+New Madrid,BIG PRAIRIE 4,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,COMO 1-2,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,COMO 3-4,State Auditor,,LIB,Dustin Coffell,2
+New Madrid,"COMO 5, LEWIS 1-2-5",State Auditor,,LIB,Dustin Coffell,1
+New Madrid,LAFONT 1-2-3,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State Auditor,,LIB,Dustin Coffell,0
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State Auditor,,LIB,Dustin Coffell,0
+New Madrid,NEW MADRID 3,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,"PORTAGE 1, LESIEUR 1",State Auditor,,LIB,Dustin Coffell,1
+New Madrid,PORTAGE 2,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,WEST 1-2,State Auditor,,LIB,Dustin Coffell,0
+New Madrid,ABSENTEE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,25
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,24
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,24
+New Madrid,BIG PRAIRIE 4,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,26
+New Madrid,COMO 1-2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,9
+New Madrid,COMO 3-4,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,19
+New Madrid,"COMO 5, LEWIS 1-2-5",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,15
+New Madrid,LAFONT 1-2-3,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,18
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,23
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,38
+New Madrid,NEW MADRID 3,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,17
+New Madrid,"PORTAGE 1, LESIEUR 1",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,18
+New Madrid,PORTAGE 2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,25
+New Madrid,WEST 1-2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,22
+New Madrid,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,221
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State Auditor,,REP,Scott Fitzpatrick,116
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State Auditor,,REP,Scott Fitzpatrick,214
+New Madrid,BIG PRAIRIE 4,State Auditor,,REP,Scott Fitzpatrick,228
+New Madrid,COMO 1-2,State Auditor,,REP,Scott Fitzpatrick,67
+New Madrid,COMO 3-4,State Auditor,,REP,Scott Fitzpatrick,117
+New Madrid,"COMO 5, LEWIS 1-2-5",State Auditor,,REP,Scott Fitzpatrick,82
+New Madrid,LAFONT 1-2-3,State Auditor,,REP,Scott Fitzpatrick,95
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State Auditor,,REP,Scott Fitzpatrick,143
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State Auditor,,REP,Scott Fitzpatrick,203
+New Madrid,NEW MADRID 3,State Auditor,,REP,Scott Fitzpatrick,156
+New Madrid,"PORTAGE 1, LESIEUR 1",State Auditor,,REP,Scott Fitzpatrick,149
+New Madrid,PORTAGE 2,State Auditor,,REP,Scott Fitzpatrick,223
+New Madrid,WEST 1-2,State Auditor,,REP,Scott Fitzpatrick,88
+New Madrid,ABSENTEE,State House,149,DEM,John Armbruster,14
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State House,149,DEM,John Armbruster,9
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State House,149,DEM,John Armbruster,28
+New Madrid,BIG PRAIRIE 4,State House,149,DEM,John Armbruster,60
+New Madrid,COMO 1-2,State House,149,DEM,John Armbruster,11
+New Madrid,COMO 3-4,State House,149,DEM,John Armbruster,6
+New Madrid,"COMO 5, LEWIS 1-2-5",State House,149,DEM,John Armbruster,17
+New Madrid,LAFONT 1-2-3,State House,149,DEM,John Armbruster,10
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State House,149,DEM,John Armbruster,13
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State House,149,DEM,John Armbruster,5
+New Madrid,NEW MADRID 3,State House,149,DEM,John Armbruster,11
+New Madrid,"PORTAGE 1, LESIEUR 1",State House,149,DEM,John Armbruster,20
+New Madrid,PORTAGE 2,State House,149,DEM,John Armbruster,14
+New Madrid,WEST 1-2,State House,149,DEM,John Armbruster,5
+New Madrid,ABSENTEE,State House,149,REP,Scott Crumpecker,230
+New Madrid,"ANDERSON 1-2, PORTAGE 3",State House,149,REP,Scott Crumpecker,123
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",State House,149,REP,Scott Crumpecker,226
+New Madrid,BIG PRAIRIE 4,State House,149,REP,Scott Crumpecker,256
+New Madrid,COMO 1-2,State House,149,REP,Scott Crumpecker,71
+New Madrid,COMO 3-4,State House,149,REP,Scott Crumpecker,128
+New Madrid,"COMO 5, LEWIS 1-2-5",State House,149,REP,Scott Crumpecker,89
+New Madrid,LAFONT 1-2-3,State House,149,REP,Scott Crumpecker,101
+New Madrid,"LEWIS 3-4, NEW MADRID 1",State House,149,REP,Scott Crumpecker,160
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",State House,149,REP,Scott Crumpecker,240
+New Madrid,NEW MADRID 3,State House,149,REP,Scott Crumpecker,168
+New Madrid,"PORTAGE 1, LESIEUR 1",State House,149,REP,Scott Crumpecker,161
+New Madrid,PORTAGE 2,State House,149,REP,Scott Crumpecker,222
+New Madrid,WEST 1-2,State House,149,REP,Scott Crumpecker,121
+New Madrid,ABSENTEE,U.S. House,8,DEM,Chris Reichard,7
+New Madrid,"ANDERSON 1-2, PORTAGE 3",U.S. House,8,DEM,Chris Reichard,6
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",U.S. House,8,DEM,Chris Reichard,16
+New Madrid,BIG PRAIRIE 4,U.S. House,8,DEM,Chris Reichard,33
+New Madrid,COMO 1-2,U.S. House,8,DEM,Chris Reichard,10
+New Madrid,COMO 3-4,U.S. House,8,DEM,Chris Reichard,4
+New Madrid,"COMO 5, LEWIS 1-2-5",U.S. House,8,DEM,Chris Reichard,13
+New Madrid,LAFONT 1-2-3,U.S. House,8,DEM,Chris Reichard,5
+New Madrid,"LEWIS 3-4, NEW MADRID 1",U.S. House,8,DEM,Chris Reichard,6
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",U.S. House,8,DEM,Chris Reichard,4
+New Madrid,NEW MADRID 3,U.S. House,8,DEM,Chris Reichard,5
+New Madrid,"PORTAGE 1, LESIEUR 1",U.S. House,8,DEM,Chris Reichard,13
+New Madrid,PORTAGE 2,U.S. House,8,DEM,Chris Reichard,11
+New Madrid,WEST 1-2,U.S. House,8,DEM,Chris Reichard,3
+New Madrid,ABSENTEE,U.S. House,8,DEM,Frank A. Barnitz,8
+New Madrid,"ANDERSON 1-2, PORTAGE 3",U.S. House,8,DEM,Frank A. Barnitz,3
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",U.S. House,8,DEM,Frank A. Barnitz,11
+New Madrid,BIG PRAIRIE 4,U.S. House,8,DEM,Frank A. Barnitz,26
+New Madrid,COMO 1-2,U.S. House,8,DEM,Frank A. Barnitz,0
+New Madrid,COMO 3-4,U.S. House,8,DEM,Frank A. Barnitz,3
+New Madrid,"COMO 5, LEWIS 1-2-5",U.S. House,8,DEM,Frank A. Barnitz,8
+New Madrid,LAFONT 1-2-3,U.S. House,8,DEM,Frank A. Barnitz,6
+New Madrid,"LEWIS 3-4, NEW MADRID 1",U.S. House,8,DEM,Frank A. Barnitz,10
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",U.S. House,8,DEM,Frank A. Barnitz,0
+New Madrid,NEW MADRID 3,U.S. House,8,DEM,Frank A. Barnitz,7
+New Madrid,"PORTAGE 1, LESIEUR 1",U.S. House,8,DEM,Frank A. Barnitz,8
+New Madrid,PORTAGE 2,U.S. House,8,DEM,Frank A. Barnitz,6
+New Madrid,WEST 1-2,U.S. House,8,DEM,Frank A. Barnitz,2
+New Madrid,ABSENTEE,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,"ANDERSON 1-2, PORTAGE 3",U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,BIG PRAIRIE 4,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,COMO 1-2,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,COMO 3-4,U.S. House,8,LIB,Rebecca Sharpe Lombard,2
+New Madrid,"COMO 5, LEWIS 1-2-5",U.S. House,8,LIB,Rebecca Sharpe Lombard,1
+New Madrid,LAFONT 1-2-3,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,"LEWIS 3-4, NEW MADRID 1",U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,NEW MADRID 3,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,"PORTAGE 1, LESIEUR 1",U.S. House,8,LIB,Rebecca Sharpe Lombard,1
+New Madrid,PORTAGE 2,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,WEST 1-2,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+New Madrid,ABSENTEE,U.S. House,8,REP,Gordon Heslop,34
+New Madrid,"ANDERSON 1-2, PORTAGE 3",U.S. House,8,REP,Gordon Heslop,12
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",U.S. House,8,REP,Gordon Heslop,30
+New Madrid,BIG PRAIRIE 4,U.S. House,8,REP,Gordon Heslop,30
+New Madrid,COMO 1-2,U.S. House,8,REP,Gordon Heslop,11
+New Madrid,COMO 3-4,U.S. House,8,REP,Gordon Heslop,17
+New Madrid,"COMO 5, LEWIS 1-2-5",U.S. House,8,REP,Gordon Heslop,14
+New Madrid,LAFONT 1-2-3,U.S. House,8,REP,Gordon Heslop,14
+New Madrid,"LEWIS 3-4, NEW MADRID 1",U.S. House,8,REP,Gordon Heslop,22
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",U.S. House,8,REP,Gordon Heslop,32
+New Madrid,NEW MADRID 3,U.S. House,8,REP,Gordon Heslop,15
+New Madrid,"PORTAGE 1, LESIEUR 1",U.S. House,8,REP,Gordon Heslop,25
+New Madrid,PORTAGE 2,U.S. House,8,REP,Gordon Heslop,19
+New Madrid,WEST 1-2,U.S. House,8,REP,Gordon Heslop,17
+New Madrid,ABSENTEE,U.S. House,8,REP,Jason T. Smith,229
+New Madrid,"ANDERSON 1-2, PORTAGE 3",U.S. House,8,REP,Jason T. Smith,148
+New Madrid,"BIG PRAIRIE 1-2-3, WEST 3-4, HOUGH",U.S. House,8,REP,Jason T. Smith,231
+New Madrid,BIG PRAIRIE 4,U.S. House,8,REP,Jason T. Smith,241
+New Madrid,COMO 1-2,U.S. House,8,REP,Jason T. Smith,69
+New Madrid,COMO 3-4,U.S. House,8,REP,Jason T. Smith,139
+New Madrid,"COMO 5, LEWIS 1-2-5",U.S. House,8,REP,Jason T. Smith,93
+New Madrid,LAFONT 1-2-3,U.S. House,8,REP,Jason T. Smith,109
+New Madrid,"LEWIS 3-4, NEW MADRID 1",U.S. House,8,REP,Jason T. Smith,160
+New Madrid,"NEW MADRID 2, 4 AND 5, ST JOHN",U.S. House,8,REP,Jason T. Smith,246
+New Madrid,NEW MADRID 3,U.S. House,8,REP,Jason T. Smith,176
+New Madrid,"PORTAGE 1, LESIEUR 1",U.S. House,8,REP,Jason T. Smith,173
+New Madrid,PORTAGE 2,U.S. House,8,REP,Jason T. Smith,253
+New Madrid,WEST 1-2,U.S. House,8,REP,Jason T. Smith,107

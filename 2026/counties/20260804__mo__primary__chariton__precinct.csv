@@ -1,30 +1,30 @@
 county,precinct,office,district,party,candidate,votes
-Chariton,ST MARY'S,State Auditor,,,Scott Fitzpatrick,59
-Chariton,ST MARY'S,State Auditor,,,Gerald (Jerry) Wistrand,10
-Chariton,BRUNSWICK LEGION,State Auditor,,,Scott Fitzpatrick,175
-Chariton,BRUNSWICK LEGION,State Auditor,,,Gerald (Jerry) Wistrand,23
-Chariton,FOREST GREEN,State Auditor,,,Scott Fitzpatrick,36
-Chariton,FOREST GREEN,State Auditor,,,Gerald (Jerry) Wistrand,6
-Chariton,CLARK TWP BLDG,State Auditor,,,Scott Fitzpatrick,59
-Chariton,CLARK TWP BLDG,State Auditor,,,Gerald (Jerry) Wistrand,8
-Chariton,SUMMER LEGION,State Auditor,,,Scott Fitzpatrick,41
-Chariton,SUMMER LEGION,State Auditor,,,Gerald (Jerry) Wistrand,4
-Chariton,COURTHOUSE,State Auditor,,,Scott Fitzpatrick,100
-Chariton,COURTHOUSE,State Auditor,,,Gerald (Jerry) Wistrand,10
-Chariton,MENDON LIONS BLDG,State Auditor,,,Scott Fitzpatrick,77
-Chariton,MENDON LIONS BLDG,State Auditor,,,Gerald (Jerry) Wistrand,14
-Chariton,LIBERTY BILLS,State Auditor,,,Scott Fitzpatrick,38
-Chariton,LIBERTY BILLS,State Auditor,,,Gerald (Jerry) Wistrand,3
-Chariton,KOC,State Auditor,,,Scott Fitzpatrick,291
-Chariton,KOC,State Auditor,,,Gerald (Jerry) Wistrand,43
-Chariton,WAYLAND TWP BLDG,State Auditor,,,Scott Fitzpatrick,41
-Chariton,WAYLAND TWP BLDG,State Auditor,,,Gerald (Jerry) Wistrand,5
-Chariton,ROTHVILLE COMM BLDG,State Auditor,,,Scott Fitzpatrick,38
-Chariton,ROTHVILLE COMM BLDG,State Auditor,,,Gerald (Jerry) Wistrand,6
-Chariton,CENTRAL POLL,State Auditor,,,Scott Fitzpatrick,6
-Chariton,CENTRAL POLL,State Auditor,,,Gerald (Jerry) Wistrand,0
-Chariton,ABSENTEE,State Auditor,,,Scott Fitzpatrick,48
-Chariton,ABSENTEE,State Auditor,,,Gerald (Jerry) Wistrand,7
+Chariton,ST MARY'S,State Auditor,,REP,Scott Fitzpatrick,59
+Chariton,ST MARY'S,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,10
+Chariton,BRUNSWICK LEGION,State Auditor,,REP,Scott Fitzpatrick,175
+Chariton,BRUNSWICK LEGION,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,23
+Chariton,FOREST GREEN,State Auditor,,REP,Scott Fitzpatrick,36
+Chariton,FOREST GREEN,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,6
+Chariton,CLARK TWP BLDG,State Auditor,,REP,Scott Fitzpatrick,59
+Chariton,CLARK TWP BLDG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,8
+Chariton,SUMMER LEGION,State Auditor,,REP,Scott Fitzpatrick,41
+Chariton,SUMMER LEGION,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,4
+Chariton,COURTHOUSE,State Auditor,,REP,Scott Fitzpatrick,100
+Chariton,COURTHOUSE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,10
+Chariton,MENDON LIONS BLDG,State Auditor,,REP,Scott Fitzpatrick,77
+Chariton,MENDON LIONS BLDG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,14
+Chariton,LIBERTY BILLS,State Auditor,,REP,Scott Fitzpatrick,38
+Chariton,LIBERTY BILLS,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,3
+Chariton,KOC,State Auditor,,REP,Scott Fitzpatrick,291
+Chariton,KOC,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,43
+Chariton,WAYLAND TWP BLDG,State Auditor,,REP,Scott Fitzpatrick,41
+Chariton,WAYLAND TWP BLDG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,5
+Chariton,ROTHVILLE COMM BLDG,State Auditor,,REP,Scott Fitzpatrick,38
+Chariton,ROTHVILLE COMM BLDG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,6
+Chariton,CENTRAL POLL,State Auditor,,REP,Scott Fitzpatrick,6
+Chariton,CENTRAL POLL,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Chariton,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,48
+Chariton,ABSENTEE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,7
 Chariton,ST MARY'S,U.S. House,6,REP,Jim Ingram,9
 Chariton,ST MARY'S,U.S. House,6,REP,Chris Stigall,24
 Chariton,ST MARY'S,U.S. House,6,REP,Nathan Hall Willett,28
@@ -415,3 +415,29 @@ Chariton,CENTRAL POLL,Constitutional Amendment 5,,,Yes,1
 Chariton,CENTRAL POLL,Constitutional Amendment 5,,,No,6
 Chariton,ABSENTEE,Constitutional Amendment 5,,,Yes,21
 Chariton,ABSENTEE,Constitutional Amendment 5,,,No,90
+Chariton,ST MARY'S,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,49
+Chariton,ST MARY'S,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,44
+Chariton,BRUNSWICK LEGION,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,238
+Chariton,BRUNSWICK LEGION,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,67
+Chariton,FOREST GREEN,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,41
+Chariton,FOREST GREEN,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,34
+Chariton,CLARK TWP BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,62
+Chariton,CLARK TWP BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,51
+Chariton,SUMMER LEGION,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,45
+Chariton,SUMMER LEGION,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,23
+Chariton,COURTHOUSE,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,159
+Chariton,COURTHOUSE,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,66
+Chariton,MENDON LIONS BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,116
+Chariton,MENDON LIONS BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,31
+Chariton,LIBERTY BILLS,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,53
+Chariton,LIBERTY BILLS,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,43
+Chariton,KOC,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,361
+Chariton,KOC,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,186
+Chariton,WAYLAND TWP BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,47
+Chariton,WAYLAND TWP BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,26
+Chariton,ROTHVILLE COMM BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,48
+Chariton,ROTHVILLE COMM BLDG,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,26
+Chariton,CENTRAL POLL,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,6
+Chariton,CENTRAL POLL,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,1
+Chariton,ABSENTEE,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,Yes,74
+Chariton,ABSENTEE,Chariton County Amb. Dist. Proposition: Ambulance District Property Tax Relief,,,No,39

@@ -1,0 +1,6 @@
+PAGENO	8	of	8
+TITLE	Livingston County Ambulance District Ballot Question (Vote for 1)
+ROW	YES	-	125
+ROW	NO	-	72
+TV	197
+UW	0

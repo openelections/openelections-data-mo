@@ -1,0 +1,14 @@
+RACE	United States Representative in Congress 8th District (REP)	5
+CAND	Jason T. Smith	5
+CAND	Gordon Heslop	0
+WRITEIN	0
+RACE	United States Representative in Congress 8th District (DEM)	0
+CAND	Chris Reichard	0
+CAND	Frank A. Barnitz	0
+WRITEIN	0
+RACE	United States Representative in Congress 8th District (LIB)	0
+CAND	Rebecca Sharpe Lombard	0
+WRITEIN	0
+RACE	State Representative 153rd District (REP)	3
+CAND	Keith Wayne Elliott	3
+WRITEIN	0

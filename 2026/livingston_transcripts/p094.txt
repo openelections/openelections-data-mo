@@ -1,0 +1,14 @@
+PAGENO	6	8
+TITLE	Recorder of Deeds (REP) (Vote for 1)
+ROW	Amy Baker	REP	73
+TV	73
+UW	0
+TITLE	Prosecuting Attorney (REP) (Vote for 1)
+ROW	Andrew Scott Perkins	REP	71
+TV	71
+UW	0
+TITLE	Constitutional Amendment 1 (Vote for 1)
+ROW	YES	-	66
+ROW	NO	-	36
+TV	102
+UW	0

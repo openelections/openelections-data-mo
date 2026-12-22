@@ -1,0 +1,27 @@
+TITLE	STATE REPRESENTATIVE
+DISTRICT 3
+(DEMOCRATIC PARTY)
+CANDS	COREY LUEBBERING
+Jurisdiction Wide
+UNION NE	Normal	1198,32,32,100.00%
+UNION NE	Absentee	1198,0,0,-
+UNION SW	Normal	1014,7,7,100.00%
+UNION SW	Absentee	1014,0,0,-
+LINCOLN	Normal	215,4,4,100.00%
+LINCOLN	Absentee	215,0,0,-
+LIBERTY	Normal	160,3,3,100.00%
+LIBERTY	Absentee	160,0,0,-
+GRANT	Normal	161,4,4,100.00%
+GRANT	Absentee	161,0,0,-
+ELM	Normal	364,11,11,100.00%
+ELM	Absentee	364,0,0,-
+MEDICINE	Normal	112,3,3,100.00%
+MEDICINE	Absentee	112,0,0,-
+YORK	Normal	156,5,5,100.00%
+YORK	Absentee	156,0,0,-
+ABSENTEE	Normal	0,0,0,-
+ABSENTEE	Absentee	0,6,6,100.00%
+Total	Normal	3380,69,69,100.00%
+Total	Absentee	3380,6,6,100.00%
+Total	Total	3380,75,75,100.00%
+NOTE	page 12: printed banner on this page reads "Page 13/19"

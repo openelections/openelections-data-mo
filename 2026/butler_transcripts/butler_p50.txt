@@ -1,0 +1,30 @@
+TITLE	Constitutional Amendment 1 (Vote for 1)
+KIND	continuation
+CANDS	Unresolved	Write-in
+Brosely	0	0
+Cane Creek/Moark	0	0
+Fisk	0	0
+Hendrickson	0	0
+Hillview	0	0
+Kinyon	0	0
+Lake Road	0	0
+Neelyville	0	0
+Oak Brier	0	0
+Oak Grove	0	0
+Poplar Bluff-Wd.1	0	0
+Poplar Bluff-Wd.2	0	0
+Poplar Bluff-Wd.3	0	0
+Poplar Bluff-Wd.4	0	0
+Poplar Bluff-Wd.5	0	0
+Qulin/Oglesville/Fagus	0	0
+Rombauer	0	0
+Sale Barn	0	0
+Twin Springs	0	0
+Walton Chapel	0	0
+Wappapello	0	0
+Absentee	0	0
+Central Poll	0	0
+Provisional	0	0
+Federal	0	0
+Butler County - Total	0	0
+NOTE	p50: Unresolved/Write-in continuation of Constitutional Amendment 1; no Times Cast/Registered Voters and no Total Votes columns printed. Band rows County / Butler County and trailing Cumulative band row not transcribed as data. All Unresolved and Write-in values 0.

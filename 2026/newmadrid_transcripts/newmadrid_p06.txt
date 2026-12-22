@@ -1,0 +1,28 @@
+SECTION	LAFONT 1-2-3
+BALLOTS	455	147
+NOTE	Convention: printed Total Votes = sum of candidates; Undervote/Overvote printed in addition (candidate votes + UV + OV = total ballots 147 for amendments)
+BOX	CONSTITUTIONAL AMENDMENT NO. 1
+CANDS	YES	NO
+TOTAL	145
+UV	2
+OV	0
+ROW	LAFONT 1-2-3	110	35
+BOX	CONSTITUTIONAL AMENDMENT NO. 2
+CANDS	YES	NO
+TOTAL	139
+UV	8
+OV	0
+ROW	LAFONT 1-2-3	97	42
+BOX	CONSTITUTIONAL AMENDMENT NO. 4
+CANDS	YES	NO
+TOTAL	143
+UV	4
+OV	0
+ROW	LAFONT 1-2-3	24	119
+BOX	CONSTITUTIONAL AMENDMENT NO. 5
+CANDS	YES	NO
+TOTAL	143
+UV	4
+OV	0
+ROW	LAFONT 1-2-3	19	124
+NOTE	p06: all boxes check: sum(cands)+UV+OV = 147; sum(cands) = printed Total; Amendment No. 3 is not printed on this page

@@ -1,0 +1,415 @@
+county,precinct,office,district,party,candidate,votes
+Perry,ALTENBURG,State Auditor,,REP,Scott Fitzpatrick,95
+Perry,ALTENBURG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Perry,FROHNA,State Auditor,,REP,Scott Fitzpatrick,104
+Perry,FROHNA,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,22
+Perry,PERRY PARK CENTER (P-1 AND P-4),State Auditor,,REP,Scott Fitzpatrick,542
+Perry,PERRY PARK CENTER (P-1 AND P-4),State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,91
+Perry,PERRYVILLE P-2,State Auditor,,REP,Scott Fitzpatrick,263
+Perry,PERRYVILLE P-2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,34
+Perry,PERRYVILLE P-3,State Auditor,,REP,Scott Fitzpatrick,339
+Perry,PERRYVILLE P-3,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,68
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State Auditor,,REP,Scott Fitzpatrick,334
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,42
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State Auditor,,REP,Scott Fitzpatrick,262
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,34
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State Auditor,,REP,Scott Fitzpatrick,146
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State Auditor,,REP,Scott Fitzpatrick,260
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,39
+Perry,LONGTOWN/UNIONTOWN,State Auditor,,REP,Scott Fitzpatrick,242
+Perry,LONGTOWN/UNIONTOWN,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,27
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State Auditor,,REP,Scott Fitzpatrick,246
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,38
+Perry,CENTRAL POLL,State Auditor,,REP,Scott Fitzpatrick,54
+Perry,CENTRAL POLL,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,12
+Perry,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,358
+Perry,ABSENTEE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,64
+Perry,ALTENBURG,U.S. House,8,REP,Jason T. Smith,102
+Perry,ALTENBURG,U.S. House,8,REP,Gordon Heslop,16
+Perry,FROHNA,U.S. House,8,REP,Jason T. Smith,114
+Perry,FROHNA,U.S. House,8,REP,Gordon Heslop,14
+Perry,PERRY PARK CENTER (P-1 AND P-4),U.S. House,8,REP,Jason T. Smith,634
+Perry,PERRY PARK CENTER (P-1 AND P-4),U.S. House,8,REP,Gordon Heslop,89
+Perry,PERRYVILLE P-2,U.S. House,8,REP,Jason T. Smith,300
+Perry,PERRYVILLE P-2,U.S. House,8,REP,Gordon Heslop,47
+Perry,PERRYVILLE P-3,U.S. House,8,REP,Jason T. Smith,382
+Perry,PERRYVILLE P-3,U.S. House,8,REP,Gordon Heslop,68
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,U.S. House,8,REP,Jason T. Smith,407
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,U.S. House,8,REP,Gordon Heslop,37
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,U.S. House,8,REP,Jason T. Smith,310
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,U.S. House,8,REP,Gordon Heslop,37
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,U.S. House,8,REP,Jason T. Smith,170
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,U.S. House,8,REP,Gordon Heslop,11
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,U.S. House,8,REP,Jason T. Smith,302
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,U.S. House,8,REP,Gordon Heslop,35
+Perry,LONGTOWN/UNIONTOWN,U.S. House,8,REP,Jason T. Smith,280
+Perry,LONGTOWN/UNIONTOWN,U.S. House,8,REP,Gordon Heslop,24
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,U.S. House,8,REP,Jason T. Smith,280
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,U.S. House,8,REP,Gordon Heslop,34
+Perry,CENTRAL POLL,U.S. House,8,REP,Jason T. Smith,64
+Perry,CENTRAL POLL,U.S. House,8,REP,Gordon Heslop,8
+Perry,ABSENTEE,U.S. House,8,REP,Jason T. Smith,422
+Perry,ABSENTEE,U.S. House,8,REP,Gordon Heslop,69
+Perry,ALTENBURG,State House,145,REP,Bryant Wolfin,89
+Perry,ALTENBURG,State House,145,REP,Scott A Sattler,31
+Perry,FROHNA,State House,145,REP,Bryant Wolfin,92
+Perry,FROHNA,State House,145,REP,Scott A Sattler,44
+Perry,PERRY PARK CENTER (P-1 AND P-4),State House,145,REP,Bryant Wolfin,435
+Perry,PERRY PARK CENTER (P-1 AND P-4),State House,145,REP,Scott A Sattler,314
+Perry,PERRYVILLE P-2,State House,145,REP,Bryant Wolfin,222
+Perry,PERRYVILLE P-2,State House,145,REP,Scott A Sattler,141
+Perry,PERRYVILLE P-3,State House,145,REP,Bryant Wolfin,281
+Perry,PERRYVILLE P-3,State House,145,REP,Scott A Sattler,199
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State House,145,REP,Bryant Wolfin,233
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State House,145,REP,Scott A Sattler,230
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State House,145,REP,Bryant Wolfin,164
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State House,145,REP,Scott A Sattler,180
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State House,145,REP,Bryant Wolfin,90
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State House,145,REP,Scott A Sattler,92
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State House,145,REP,Bryant Wolfin,226
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State House,145,REP,Scott A Sattler,130
+Perry,LONGTOWN/UNIONTOWN,State House,145,REP,Bryant Wolfin,169
+Perry,LONGTOWN/UNIONTOWN,State House,145,REP,Scott A Sattler,132
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State House,145,REP,Bryant Wolfin,160
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State House,145,REP,Scott A Sattler,148
+Perry,CENTRAL POLL,State House,145,REP,Bryant Wolfin,34
+Perry,CENTRAL POLL,State House,145,REP,Scott A Sattler,43
+Perry,ABSENTEE,State House,145,REP,Bryant Wolfin,248
+Perry,ABSENTEE,State House,145,REP,Scott A Sattler,244
+Perry,ALTENBURG,Circuit Judge,32 Division 1,REP,Scott A. Lipke,108
+Perry,FROHNA,Circuit Judge,32 Division 1,REP,Scott A. Lipke,109
+Perry,PERRY PARK CENTER (P-1 AND P-4),Circuit Judge,32 Division 1,REP,Scott A. Lipke,585
+Perry,PERRYVILLE P-2,Circuit Judge,32 Division 1,REP,Scott A. Lipke,277
+Perry,PERRYVILLE P-3,Circuit Judge,32 Division 1,REP,Scott A. Lipke,371
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Circuit Judge,32 Division 1,REP,Scott A. Lipke,348
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Circuit Judge,32 Division 1,REP,Scott A. Lipke,257
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Circuit Judge,32 Division 1,REP,Scott A. Lipke,158
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Circuit Judge,32 Division 1,REP,Scott A. Lipke,265
+Perry,LONGTOWN/UNIONTOWN,Circuit Judge,32 Division 1,REP,Scott A. Lipke,229
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Circuit Judge,32 Division 1,REP,Scott A. Lipke,257
+Perry,CENTRAL POLL,Circuit Judge,32 Division 1,REP,Scott A. Lipke,65
+Perry,ABSENTEE,Circuit Judge,32 Division 1,REP,Scott A. Lipke,369
+Perry,ALTENBURG,Associate Circuit Judge,,REP,Craig D. Brewer,107
+Perry,FROHNA,Associate Circuit Judge,,REP,Craig D. Brewer,108
+Perry,PERRY PARK CENTER (P-1 AND P-4),Associate Circuit Judge,,REP,Craig D. Brewer,594
+Perry,PERRYVILLE P-2,Associate Circuit Judge,,REP,Craig D. Brewer,284
+Perry,PERRYVILLE P-3,Associate Circuit Judge,,REP,Craig D. Brewer,381
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Associate Circuit Judge,,REP,Craig D. Brewer,347
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Associate Circuit Judge,,REP,Craig D. Brewer,259
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Associate Circuit Judge,,REP,Craig D. Brewer,154
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Associate Circuit Judge,,REP,Craig D. Brewer,277
+Perry,LONGTOWN/UNIONTOWN,Associate Circuit Judge,,REP,Craig D. Brewer,232
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Associate Circuit Judge,,REP,Craig D. Brewer,256
+Perry,CENTRAL POLL,Associate Circuit Judge,,REP,Craig D. Brewer,67
+Perry,ABSENTEE,Associate Circuit Judge,,REP,Craig D. Brewer,388
+Perry,ALTENBURG,Presiding Commissioner,,REP,Jay Wengert,104
+Perry,FROHNA,Presiding Commissioner,,REP,Jay Wengert,108
+Perry,PERRY PARK CENTER (P-1 AND P-4),Presiding Commissioner,,REP,Jay Wengert,600
+Perry,PERRYVILLE P-2,Presiding Commissioner,,REP,Jay Wengert,282
+Perry,PERRYVILLE P-3,Presiding Commissioner,,REP,Jay Wengert,383
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Presiding Commissioner,,REP,Jay Wengert,365
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Presiding Commissioner,,REP,Jay Wengert,260
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Presiding Commissioner,,REP,Jay Wengert,151
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Presiding Commissioner,,REP,Jay Wengert,281
+Perry,LONGTOWN/UNIONTOWN,Presiding Commissioner,,REP,Jay Wengert,237
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Presiding Commissioner,,REP,Jay Wengert,261
+Perry,CENTRAL POLL,Presiding Commissioner,,REP,Jay Wengert,68
+Perry,ABSENTEE,Presiding Commissioner,,REP,Jay Wengert,397
+Perry,ALTENBURG,County Clerk,,REP,Jared W. Kutz,102
+Perry,FROHNA,County Clerk,,REP,Jared W. Kutz,107
+Perry,PERRY PARK CENTER (P-1 AND P-4),County Clerk,,REP,Jared W. Kutz,611
+Perry,PERRYVILLE P-2,County Clerk,,REP,Jared W. Kutz,291
+Perry,PERRYVILLE P-3,County Clerk,,REP,Jared W. Kutz,389
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,County Clerk,,REP,Jared W. Kutz,354
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,County Clerk,,REP,Jared W. Kutz,267
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,County Clerk,,REP,Jared W. Kutz,150
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,County Clerk,,REP,Jared W. Kutz,276
+Perry,LONGTOWN/UNIONTOWN,County Clerk,,REP,Jared W. Kutz,228
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,County Clerk,,REP,Jared W. Kutz,271
+Perry,CENTRAL POLL,County Clerk,,REP,Jared W. Kutz,65
+Perry,ABSENTEE,County Clerk,,REP,Jared W. Kutz,392
+Perry,ALTENBURG,Circuit Clerk,,REP,Jennifer A. Hotop,107
+Perry,FROHNA,Circuit Clerk,,REP,Jennifer A. Hotop,108
+Perry,PERRY PARK CENTER (P-1 AND P-4),Circuit Clerk,,REP,Jennifer A. Hotop,628
+Perry,PERRYVILLE P-2,Circuit Clerk,,REP,Jennifer A. Hotop,301
+Perry,PERRYVILLE P-3,Circuit Clerk,,REP,Jennifer A. Hotop,405
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Circuit Clerk,,REP,Jennifer A. Hotop,373
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Circuit Clerk,,REP,Jennifer A. Hotop,287
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Circuit Clerk,,REP,Jennifer A. Hotop,155
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Circuit Clerk,,REP,Jennifer A. Hotop,283
+Perry,LONGTOWN/UNIONTOWN,Circuit Clerk,,REP,Jennifer A. Hotop,235
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Circuit Clerk,,REP,Jennifer A. Hotop,272
+Perry,CENTRAL POLL,Circuit Clerk,,REP,Jennifer A. Hotop,66
+Perry,ABSENTEE,Circuit Clerk,,REP,Jennifer A. Hotop,404
+Perry,ALTENBURG,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,106
+Perry,FROHNA,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,102
+Perry,PERRY PARK CENTER (P-1 AND P-4),Recorder of Deeds,,REP,Dana (Ballman) Pritchard,623
+Perry,PERRYVILLE P-2,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,300
+Perry,PERRYVILLE P-3,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,395
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,365
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,276
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,154
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,288
+Perry,LONGTOWN/UNIONTOWN,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,236
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,270
+Perry,CENTRAL POLL,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,62
+Perry,ABSENTEE,Recorder of Deeds,,REP,Dana (Ballman) Pritchard,395
+Perry,ALTENBURG,Treasurer,,REP,Katie Schemel,108
+Perry,FROHNA,Treasurer,,REP,Katie Schemel,106
+Perry,PERRY PARK CENTER (P-1 AND P-4),Treasurer,,REP,Katie Schemel,604
+Perry,PERRYVILLE P-2,Treasurer,,REP,Katie Schemel,299
+Perry,PERRYVILLE P-3,Treasurer,,REP,Katie Schemel,390
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Treasurer,,REP,Katie Schemel,354
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Treasurer,,REP,Katie Schemel,276
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Treasurer,,REP,Katie Schemel,156
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Treasurer,,REP,Katie Schemel,285
+Perry,LONGTOWN/UNIONTOWN,Treasurer,,REP,Katie Schemel,235
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Treasurer,,REP,Katie Schemel,269
+Perry,CENTRAL POLL,Treasurer,,REP,Katie Schemel,65
+Perry,ABSENTEE,Treasurer,,REP,Katie Schemel,394
+Perry,ALTENBURG,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,103
+Perry,FROHNA,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,108
+Perry,PERRY PARK CENTER (P-1 AND P-4),Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,620
+Perry,PERRYVILLE P-2,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,289
+Perry,PERRYVILLE P-3,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,385
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,358
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,272
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,155
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,275
+Perry,LONGTOWN/UNIONTOWN,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,233
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,263
+Perry,CENTRAL POLL,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,65
+Perry,ABSENTEE,Prosecuting Attorney,,REP,Caitlin M. Hoeh Pistorio,399
+Perry,ALTENBURG,Collector of Revenue,,REP,Dena Preston,108
+Perry,FROHNA,Collector of Revenue,,REP,Dena Preston,106
+Perry,PERRY PARK CENTER (P-1 AND P-4),Collector of Revenue,,REP,Dena Preston,629
+Perry,PERRYVILLE P-2,Collector of Revenue,,REP,Dena Preston,304
+Perry,PERRYVILLE P-3,Collector of Revenue,,REP,Dena Preston,393
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Collector of Revenue,,REP,Dena Preston,378
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Collector of Revenue,,REP,Dena Preston,284
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Collector of Revenue,,REP,Dena Preston,155
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Collector of Revenue,,REP,Dena Preston,295
+Perry,LONGTOWN/UNIONTOWN,Collector of Revenue,,REP,Dena Preston,239
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Collector of Revenue,,REP,Dena Preston,271
+Perry,CENTRAL POLL,Collector of Revenue,,REP,Dena Preston,67
+Perry,ABSENTEE,Collector of Revenue,,REP,Dena Preston,407
+Perry,ALTENBURG,State Auditor,,DEM,Quentin Wilson,1
+Perry,ALTENBURG,State Auditor,,DEM,Gregory Upchurch,4
+Perry,FROHNA,State Auditor,,DEM,Quentin Wilson,5
+Perry,FROHNA,State Auditor,,DEM,Gregory Upchurch,4
+Perry,PERRY PARK CENTER (P-1 AND P-4),State Auditor,,DEM,Quentin Wilson,38
+Perry,PERRY PARK CENTER (P-1 AND P-4),State Auditor,,DEM,Gregory Upchurch,48
+Perry,PERRYVILLE P-2,State Auditor,,DEM,Quentin Wilson,50
+Perry,PERRYVILLE P-2,State Auditor,,DEM,Gregory Upchurch,23
+Perry,PERRYVILLE P-3,State Auditor,,DEM,Quentin Wilson,44
+Perry,PERRYVILLE P-3,State Auditor,,DEM,Gregory Upchurch,36
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State Auditor,,DEM,Quentin Wilson,18
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State Auditor,,DEM,Gregory Upchurch,14
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State Auditor,,DEM,Quentin Wilson,21
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State Auditor,,DEM,Gregory Upchurch,12
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State Auditor,,DEM,Quentin Wilson,11
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State Auditor,,DEM,Gregory Upchurch,8
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State Auditor,,DEM,Quentin Wilson,20
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State Auditor,,DEM,Gregory Upchurch,31
+Perry,LONGTOWN/UNIONTOWN,State Auditor,,DEM,Quentin Wilson,11
+Perry,LONGTOWN/UNIONTOWN,State Auditor,,DEM,Gregory Upchurch,4
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State Auditor,,DEM,Quentin Wilson,19
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State Auditor,,DEM,Gregory Upchurch,14
+Perry,CENTRAL POLL,State Auditor,,DEM,Quentin Wilson,4
+Perry,CENTRAL POLL,State Auditor,,DEM,Gregory Upchurch,5
+Perry,ABSENTEE,State Auditor,,DEM,Quentin Wilson,52
+Perry,ABSENTEE,State Auditor,,DEM,Gregory Upchurch,29
+Perry,ALTENBURG,U.S. House,8,DEM,Chris Reichard,4
+Perry,ALTENBURG,U.S. House,8,DEM,Frank A. Barnitz,1
+Perry,FROHNA,U.S. House,8,DEM,Chris Reichard,6
+Perry,FROHNA,U.S. House,8,DEM,Frank A. Barnitz,4
+Perry,PERRY PARK CENTER (P-1 AND P-4),U.S. House,8,DEM,Chris Reichard,49
+Perry,PERRY PARK CENTER (P-1 AND P-4),U.S. House,8,DEM,Frank A. Barnitz,39
+Perry,PERRYVILLE P-2,U.S. House,8,DEM,Chris Reichard,38
+Perry,PERRYVILLE P-2,U.S. House,8,DEM,Frank A. Barnitz,36
+Perry,PERRYVILLE P-3,U.S. House,8,DEM,Chris Reichard,52
+Perry,PERRYVILLE P-3,U.S. House,8,DEM,Frank A. Barnitz,26
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,U.S. House,8,DEM,Chris Reichard,19
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,U.S. House,8,DEM,Frank A. Barnitz,14
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,U.S. House,8,DEM,Chris Reichard,23
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,U.S. House,8,DEM,Frank A. Barnitz,10
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,U.S. House,8,DEM,Chris Reichard,14
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,U.S. House,8,DEM,Frank A. Barnitz,6
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,U.S. House,8,DEM,Chris Reichard,29
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,U.S. House,8,DEM,Frank A. Barnitz,22
+Perry,LONGTOWN/UNIONTOWN,U.S. House,8,DEM,Chris Reichard,9
+Perry,LONGTOWN/UNIONTOWN,U.S. House,8,DEM,Frank A. Barnitz,7
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,U.S. House,8,DEM,Chris Reichard,24
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,U.S. House,8,DEM,Frank A. Barnitz,13
+Perry,CENTRAL POLL,U.S. House,8,DEM,Chris Reichard,3
+Perry,CENTRAL POLL,U.S. House,8,DEM,Frank A. Barnitz,6
+Perry,ABSENTEE,U.S. House,8,DEM,Chris Reichard,59
+Perry,ABSENTEE,U.S. House,8,DEM,Frank A. Barnitz,28
+Perry,ALTENBURG,State House,145,DEM,Carl Kinsky,4
+Perry,FROHNA,State House,145,DEM,Carl Kinsky,6
+Perry,PERRY PARK CENTER (P-1 AND P-4),State House,145,DEM,Carl Kinsky,75
+Perry,PERRYVILLE P-2,State House,145,DEM,Carl Kinsky,71
+Perry,PERRYVILLE P-3,State House,145,DEM,Carl Kinsky,79
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State House,145,DEM,Carl Kinsky,31
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State House,145,DEM,Carl Kinsky,34
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State House,145,DEM,Carl Kinsky,18
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State House,145,DEM,Carl Kinsky,50
+Perry,LONGTOWN/UNIONTOWN,State House,145,DEM,Carl Kinsky,15
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State House,145,DEM,Carl Kinsky,32
+Perry,CENTRAL POLL,State House,145,DEM,Carl Kinsky,8
+Perry,ABSENTEE,State House,145,DEM,Carl Kinsky,81
+Perry,ALTENBURG,State Auditor,,LIB,Dustin Coffell,1
+Perry,FROHNA,State Auditor,,LIB,Dustin Coffell,0
+Perry,PERRY PARK CENTER (P-1 AND P-4),State Auditor,,LIB,Dustin Coffell,5
+Perry,PERRYVILLE P-2,State Auditor,,LIB,Dustin Coffell,5
+Perry,PERRYVILLE P-3,State Auditor,,LIB,Dustin Coffell,8
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,State Auditor,,LIB,Dustin Coffell,1
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,State Auditor,,LIB,Dustin Coffell,0
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,State Auditor,,LIB,Dustin Coffell,0
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,State Auditor,,LIB,Dustin Coffell,2
+Perry,LONGTOWN/UNIONTOWN,State Auditor,,LIB,Dustin Coffell,0
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,State Auditor,,LIB,Dustin Coffell,4
+Perry,CENTRAL POLL,State Auditor,,LIB,Dustin Coffell,0
+Perry,ABSENTEE,State Auditor,,LIB,Dustin Coffell,1
+Perry,ALTENBURG,U.S. House,8,LIB,Rebecca Sharpe Lombard,1
+Perry,FROHNA,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Perry,PERRY PARK CENTER (P-1 AND P-4),U.S. House,8,LIB,Rebecca Sharpe Lombard,5
+Perry,PERRYVILLE P-2,U.S. House,8,LIB,Rebecca Sharpe Lombard,5
+Perry,PERRYVILLE P-3,U.S. House,8,LIB,Rebecca Sharpe Lombard,8
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,U.S. House,8,LIB,Rebecca Sharpe Lombard,1
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,U.S. House,8,LIB,Rebecca Sharpe Lombard,2
+Perry,LONGTOWN/UNIONTOWN,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,U.S. House,8,LIB,Rebecca Sharpe Lombard,3
+Perry,CENTRAL POLL,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Perry,ABSENTEE,U.S. House,8,LIB,Rebecca Sharpe Lombard,1
+Perry,ALTENBURG,Constitutional Amendment 1,,,Yes,103
+Perry,ALTENBURG,Constitutional Amendment 1,,,No,36
+Perry,FROHNA,Constitutional Amendment 1,,,Yes,110
+Perry,FROHNA,Constitutional Amendment 1,,,No,40
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 1,,,Yes,746
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 1,,,No,192
+Perry,PERRYVILLE P-2,Constitutional Amendment 1,,,Yes,398
+Perry,PERRYVILLE P-2,Constitutional Amendment 1,,,No,103
+Perry,PERRYVILLE P-3,Constitutional Amendment 1,,,Yes,501
+Perry,PERRYVILLE P-3,Constitutional Amendment 1,,,No,130
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 1,,,Yes,432
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 1,,,No,125
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 1,,,Yes,317
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 1,,,No,101
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 1,,,Yes,161
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 1,,,No,57
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 1,,,Yes,325
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 1,,,No,123
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 1,,,Yes,237
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 1,,,No,114
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 1,,,Yes,316
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 1,,,No,98
+Perry,CENTRAL POLL,Constitutional Amendment 1,,,Yes,79
+Perry,CENTRAL POLL,Constitutional Amendment 1,,,No,23
+Perry,ABSENTEE,Constitutional Amendment 1,,,Yes,530
+Perry,ABSENTEE,Constitutional Amendment 1,,,No,113
+Perry,ALTENBURG,Constitutional Amendment 2,,,Yes,86
+Perry,ALTENBURG,Constitutional Amendment 2,,,No,52
+Perry,FROHNA,Constitutional Amendment 2,,,Yes,96
+Perry,FROHNA,Constitutional Amendment 2,,,No,52
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 2,,,Yes,699
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 2,,,No,217
+Perry,PERRYVILLE P-2,Constitutional Amendment 2,,,Yes,356
+Perry,PERRYVILLE P-2,Constitutional Amendment 2,,,No,129
+Perry,PERRYVILLE P-3,Constitutional Amendment 2,,,Yes,461
+Perry,PERRYVILLE P-3,Constitutional Amendment 2,,,No,145
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 2,,,Yes,387
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 2,,,No,145
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 2,,,Yes,294
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 2,,,No,104
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 2,,,Yes,167
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 2,,,No,46
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 2,,,Yes,319
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 2,,,No,118
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 2,,,Yes,214
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 2,,,No,115
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 2,,,Yes,298
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 2,,,No,103
+Perry,CENTRAL POLL,Constitutional Amendment 2,,,Yes,70
+Perry,CENTRAL POLL,Constitutional Amendment 2,,,No,26
+Perry,ABSENTEE,Constitutional Amendment 2,,,Yes,474
+Perry,ABSENTEE,Constitutional Amendment 2,,,No,141
+Perry,ALTENBURG,Constitutional Amendment 4,,,Yes,26
+Perry,ALTENBURG,Constitutional Amendment 4,,,No,113
+Perry,FROHNA,Constitutional Amendment 4,,,Yes,19
+Perry,FROHNA,Constitutional Amendment 4,,,No,135
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 4,,,Yes,182
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 4,,,No,772
+Perry,PERRYVILLE P-2,Constitutional Amendment 4,,,Yes,82
+Perry,PERRYVILLE P-2,Constitutional Amendment 4,,,No,424
+Perry,PERRYVILLE P-3,Constitutional Amendment 4,,,Yes,101
+Perry,PERRYVILLE P-3,Constitutional Amendment 4,,,No,541
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 4,,,Yes,120
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 4,,,No,432
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 4,,,Yes,89
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 4,,,No,328
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 4,,,Yes,57
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 4,,,No,167
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 4,,,Yes,74
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 4,,,No,380
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 4,,,Yes,64
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 4,,,No,285
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 4,,,Yes,72
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 4,,,No,347
+Perry,CENTRAL POLL,Constitutional Amendment 4,,,Yes,27
+Perry,CENTRAL POLL,Constitutional Amendment 4,,,No,74
+Perry,ABSENTEE,Constitutional Amendment 4,,,Yes,139
+Perry,ABSENTEE,Constitutional Amendment 4,,,No,508
+Perry,ALTENBURG,Constitutional Amendment 5,,,Yes,9
+Perry,ALTENBURG,Constitutional Amendment 5,,,No,131
+Perry,FROHNA,Constitutional Amendment 5,,,Yes,14
+Perry,FROHNA,Constitutional Amendment 5,,,No,139
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 5,,,Yes,117
+Perry,PERRY PARK CENTER (P-1 AND P-4),Constitutional Amendment 5,,,No,840
+Perry,PERRYVILLE P-2,Constitutional Amendment 5,,,Yes,55
+Perry,PERRYVILLE P-2,Constitutional Amendment 5,,,No,453
+Perry,PERRYVILLE P-3,Constitutional Amendment 5,,,Yes,73
+Perry,PERRYVILLE P-3,Constitutional Amendment 5,,,No,572
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 5,,,Yes,84
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Constitutional Amendment 5,,,No,469
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 5,,,Yes,53
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Constitutional Amendment 5,,,No,368
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 5,,,Yes,33
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Constitutional Amendment 5,,,No,190
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 5,,,Yes,53
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Constitutional Amendment 5,,,No,403
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 5,,,Yes,36
+Perry,LONGTOWN/UNIONTOWN,Constitutional Amendment 5,,,No,316
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 5,,,Yes,44
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Constitutional Amendment 5,,,No,375
+Perry,CENTRAL POLL,Constitutional Amendment 5,,,Yes,15
+Perry,CENTRAL POLL,Constitutional Amendment 5,,,No,87
+Perry,ABSENTEE,Constitutional Amendment 5,,,Yes,101
+Perry,ABSENTEE,Constitutional Amendment 5,,,No,552
+Perry,FROHNA,Perry County School District Proposition K.I.D.S.,,,Yes,10
+Perry,FROHNA,Perry County School District Proposition K.I.D.S.,,,No,6
+Perry,PERRY PARK CENTER (P-1 AND P-4),Perry County School District Proposition K.I.D.S.,,,Yes,608
+Perry,PERRY PARK CENTER (P-1 AND P-4),Perry County School District Proposition K.I.D.S.,,,No,362
+Perry,PERRYVILLE P-2,Perry County School District Proposition K.I.D.S.,,,Yes,314
+Perry,PERRYVILLE P-2,Perry County School District Proposition K.I.D.S.,,,No,198
+Perry,PERRYVILLE P-3,Perry County School District Proposition K.I.D.S.,,,Yes,378
+Perry,PERRYVILLE P-3,Perry County School District Proposition K.I.D.S.,,,No,270
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Perry County School District Proposition K.I.D.S.,,,Yes,303
+Perry,PERRYVILLE P-5/BELGIQUE-SERENO-ELKS LODGE HALL,Perry County School District Proposition K.I.D.S.,,,No,258
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Perry County School District Proposition K.I.D.S.,,,Yes,227
+Perry,BIEHLE/HIGHLAND - ST. MARUS PARISH CENTER,Perry County School District Proposition K.I.D.S.,,,No,200
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Perry County School District Proposition K.I.D.S.,,,Yes,138
+Perry,CROSSTOWN/FARRAR - BETHLEHEM BAPT. CHURCH,Perry County School District Proposition K.I.D.S.,,,No,82
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Perry County School District Proposition K.I.D.S.,,,Yes,245
+Perry,BREWER/LITHIUM - ELIZABETH SETON HALL,Perry County School District Proposition K.I.D.S.,,,No,214
+Perry,LONGTOWN/UNIONTOWN,Perry County School District Proposition K.I.D.S.,,,Yes,144
+Perry,LONGTOWN/UNIONTOWN,Perry County School District Proposition K.I.D.S.,,,No,192
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Perry County School District Proposition K.I.D.S.,,,Yes,187
+Perry,SILVER LAKE/YOUNT - ST. ROSE LIMA HALL,Perry County School District Proposition K.I.D.S.,,,No,217
+Perry,CENTRAL POLL,Perry County School District Proposition K.I.D.S.,,,Yes,59
+Perry,CENTRAL POLL,Perry County School District Proposition K.I.D.S.,,,No,40
+Perry,ABSENTEE,Perry County School District Proposition K.I.D.S.,,,Yes,424
+Perry,ABSENTEE,Perry County School District Proposition K.I.D.S.,,,No,224

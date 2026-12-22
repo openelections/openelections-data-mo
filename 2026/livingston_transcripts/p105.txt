@@ -1,0 +1,12 @@
+PAGENO	1	8
+PREC	Absentee - Central Poll
+TITLE	State Auditor (REP) (Vote for 1)
+ROW	Scott Fitzpatrick	REP	182
+ROW	Gerald (Jerry) Wistrand Jr.	REP	28
+TV	210
+UW	0
+TITLE	State Auditor (DEM) (Vote for 1)
+ROW	Quentin Wilson	DEM	58
+ROW	Gregory Upchurch	DEM	22
+TV	80
+UW	0

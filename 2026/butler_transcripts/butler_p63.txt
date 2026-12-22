@@ -1,0 +1,6 @@
+Constitutional Amendment 5 (Vote for 1)
+KIND	summary-only
+TOTAL	1	0	0	0.00%	1	100.00%	1
+TOTAL	1	0	0	0.00%	1	100.00%	1
+TOTAL	6,926	25,289	920	13.38%	5,955	86.62%	6,875
+NOTE	63: no contest title printed on page; title taken from page 61. TOTAL lines in printed order: Cumulative, Cumulative - Total, County - Total. This page's County - Total (6,926 / 25,289 / YES 920 / NO 5,955 / Total 6,875) includes the single Cumulative absentee vote and differs from page 61's Butler County - Total (6,925 / 25,289 / 920 / 5,954 / 6,874) as printed.

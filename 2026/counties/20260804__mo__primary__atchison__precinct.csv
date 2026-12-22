@@ -1,0 +1,161 @@
+county,precinct,office,district,party,candidate,votes
+Atchison,Tarkio,State Auditor,,REP,Scott Fitzpatrick,215
+Atchison,Rock Port,State Auditor,,REP,Scott Fitzpatrick,198
+Atchison,Fairfax,State Auditor,,REP,Scott Fitzpatrick,146
+Atchison,Westboro,State Auditor,,REP,Scott Fitzpatrick,46
+Atchison,Absentee,State Auditor,,REP,Scott Fitzpatrick,59
+Atchison,Tarkio,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,30
+Atchison,Rock Port,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,33
+Atchison,Fairfax,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,19
+Atchison,Westboro,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,9
+Atchison,Absentee,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,7
+Atchison,Tarkio,U.S. House,6,REP,Jim Ingram,10
+Atchison,Rock Port,U.S. House,6,REP,Jim Ingram,14
+Atchison,Fairfax,U.S. House,6,REP,Jim Ingram,5
+Atchison,Westboro,U.S. House,6,REP,Jim Ingram,1
+Atchison,Absentee,U.S. House,6,REP,Jim Ingram,7
+Atchison,Tarkio,U.S. House,6,REP,Chris Stigall,166
+Atchison,Rock Port,U.S. House,6,REP,Chris Stigall,86
+Atchison,Fairfax,U.S. House,6,REP,Chris Stigall,101
+Atchison,Westboro,U.S. House,6,REP,Chris Stigall,37
+Atchison,Absentee,U.S. House,6,REP,Chris Stigall,18
+Atchison,Tarkio,U.S. House,6,REP,Nathan Hall Willett,92
+Atchison,Rock Port,U.S. House,6,REP,Nathan Hall Willett,141
+Atchison,Fairfax,U.S. House,6,REP,Nathan Hall Willett,85
+Atchison,Westboro,U.S. House,6,REP,Nathan Hall Willett,23
+Atchison,Absentee,U.S. House,6,REP,Nathan Hall Willett,41
+Atchison,Tarkio,U.S. House,6,REP,Cody J. Oshel,4
+Atchison,Rock Port,U.S. House,6,REP,Cody J. Oshel,10
+Atchison,Fairfax,U.S. House,6,REP,Cody J. Oshel,0
+Atchison,Westboro,U.S. House,6,REP,Cody J. Oshel,1
+Atchison,Absentee,U.S. House,6,REP,Cody J. Oshel,0
+Atchison,Tarkio,U.S. House,6,REP,Nathanael Schultz,9
+Atchison,Rock Port,U.S. House,6,REP,Nathanael Schultz,19
+Atchison,Fairfax,U.S. House,6,REP,Nathanael Schultz,6
+Atchison,Westboro,U.S. House,6,REP,Nathanael Schultz,1
+Atchison,Absentee,U.S. House,6,REP,Nathanael Schultz,7
+Atchison,Tarkio,State Senate,12,REP,Rusty Black,244
+Atchison,Rock Port,State Senate,12,REP,Rusty Black,238
+Atchison,Fairfax,State Senate,12,REP,Rusty Black,168
+Atchison,Westboro,State Senate,12,REP,Rusty Black,53
+Atchison,Absentee,State Senate,12,REP,Rusty Black,64
+Atchison,Tarkio,State House,1,REP,Jeff Farnan,260
+Atchison,Rock Port,State House,1,REP,Jeff Farnan,243
+Atchison,Fairfax,State House,1,REP,Jeff Farnan,175
+Atchison,Westboro,State House,1,REP,Jeff Farnan,55
+Atchison,Absentee,State House,1,REP,Jeff Farnan,68
+Atchison,Tarkio,Associate Circuit Judge,,REP,Brett Hurst,268
+Atchison,Rock Port,Associate Circuit Judge,,REP,Brett Hurst,253
+Atchison,Fairfax,Associate Circuit Judge,,REP,Brett Hurst,184
+Atchison,Westboro,Associate Circuit Judge,,REP,Brett Hurst,57
+Atchison,Absentee,Associate Circuit Judge,,REP,Brett Hurst,73
+Atchison,Tarkio,Presiding Commissioner,,REP,Curtis Livengood,258
+Atchison,Rock Port,Presiding Commissioner,,REP,Curtis Livengood,249
+Atchison,Fairfax,Presiding Commissioner,,REP,Curtis Livengood,176
+Atchison,Westboro,Presiding Commissioner,,REP,Curtis Livengood,59
+Atchison,Absentee,Presiding Commissioner,,REP,Curtis Livengood,70
+Atchison,Tarkio,County Clerk,,REP,Susette m. Taylor,269
+Atchison,Rock Port,County Clerk,,REP,Susette m. Taylor,254
+Atchison,Fairfax,County Clerk,,REP,Susette m. Taylor,184
+Atchison,Westboro,County Clerk,,REP,Susette m. Taylor,60
+Atchison,Absentee,County Clerk,,REP,Susette m. Taylor,70
+Atchison,Tarkio,Circuit Clerk,,REP,Thyra (Davis) Beckman,261
+Atchison,Rock Port,Circuit Clerk,,REP,Thyra (Davis) Beckman,254
+Atchison,Fairfax,Circuit Clerk,,REP,Thyra (Davis) Beckman,180
+Atchison,Westboro,Circuit Clerk,,REP,Thyra (Davis) Beckman,58
+Atchison,Absentee,Circuit Clerk,,REP,Thyra (Davis) Beckman,71
+Atchison,Tarkio,Recorder of Deeds,,REP,Eliza Beasing,269
+Atchison,Rock Port,Recorder of Deeds,,REP,Eliza Beasing,253
+Atchison,Fairfax,Recorder of Deeds,,REP,Eliza Beasing,179
+Atchison,Westboro,Recorder of Deeds,,REP,Eliza Beasing,57
+Atchison,Absentee,Recorder of Deeds,,REP,Eliza Beasing,71
+Atchison,Tarkio,County Treasurer,,REP,Tasha Zach,266
+Atchison,Rock Port,County Treasurer,,REP,Tasha Zach,259
+Atchison,Fairfax,County Treasurer,,REP,Tasha Zach,176
+Atchison,Westboro,County Treasurer,,REP,Tasha Zach,58
+Atchison,Absentee,County Treasurer,,REP,Tasha Zach,70
+Atchison,Tarkio,County Collector,,REP,Diane Livengood,271
+Atchison,Rock Port,County Collector,,REP,Diane Livengood,259
+Atchison,Fairfax,County Collector,,REP,Diane Livengood,188
+Atchison,Westboro,County Collector,,REP,Diane Livengood,60
+Atchison,Absentee,County Collector,,REP,Diane Livengood,71
+Atchison,Tarkio,State Auditor,,DEM,Quentin Wilson,17
+Atchison,Rock Port,State Auditor,,DEM,Quentin Wilson,28
+Atchison,Fairfax,State Auditor,,DEM,Quentin Wilson,21
+Atchison,Westboro,State Auditor,,DEM,Quentin Wilson,8
+Atchison,Absentee,State Auditor,,DEM,Quentin Wilson,14
+Atchison,Tarkio,State Auditor,,DEM,Gregory Upchurch,10
+Atchison,Rock Port,State Auditor,,DEM,Gregory Upchurch,15
+Atchison,Fairfax,State Auditor,,DEM,Gregory Upchurch,11
+Atchison,Westboro,State Auditor,,DEM,Gregory Upchurch,1
+Atchison,Absentee,State Auditor,,DEM,Gregory Upchurch,7
+Atchison,Tarkio,U.S. House,6,DEM,Josh Smead,20
+Atchison,Rock Port,U.S. House,6,DEM,Josh Smead,25
+Atchison,Fairfax,U.S. House,6,DEM,Josh Smead,15
+Atchison,Westboro,U.S. House,6,DEM,Josh Smead,5
+Atchison,Absentee,U.S. House,6,DEM,Josh Smead,10
+Atchison,Tarkio,U.S. House,6,DEM,Scot Pondelick,2
+Atchison,Rock Port,U.S. House,6,DEM,Scot Pondelick,7
+Atchison,Fairfax,U.S. House,6,DEM,Scot Pondelick,6
+Atchison,Westboro,U.S. House,6,DEM,Scot Pondelick,2
+Atchison,Absentee,U.S. House,6,DEM,Scot Pondelick,7
+Atchison,Tarkio,U.S. House,6,DEM,Matt Levine,11
+Atchison,Rock Port,U.S. House,6,DEM,Matt Levine,14
+Atchison,Fairfax,U.S. House,6,DEM,Matt Levine,13
+Atchison,Westboro,U.S. House,6,DEM,Matt Levine,2
+Atchison,Absentee,U.S. House,6,DEM,Matt Levine,3
+Atchison,Tarkio,State Senate,12,DEM,Judy McNeece,31
+Atchison,Rock Port,State Senate,12,DEM,Judy McNeece,44
+Atchison,Fairfax,State Senate,12,DEM,Judy McNeece,33
+Atchison,Westboro,State Senate,12,DEM,Judy McNeece,8
+Atchison,Absentee,State Senate,12,DEM,Judy McNeece,20
+Atchison,Tarkio,State Auditor,,LIB,Dustin Coffell,1
+Atchison,Rock Port,State Auditor,,LIB,Dustin Coffell,0
+Atchison,Fairfax,State Auditor,,LIB,Dustin Coffell,1
+Atchison,Westboro,State Auditor,,LIB,Dustin Coffell,1
+Atchison,Absentee,State Auditor,,LIB,Dustin Coffell,0
+Atchison,Tarkio,U.S. House,6,LIB,Andy Maidment,1
+Atchison,Rock Port,U.S. House,6,LIB,Andy Maidment,0
+Atchison,Fairfax,U.S. House,6,LIB,Andy Maidment,1
+Atchison,Westboro,U.S. House,6,LIB,Andy Maidment,1
+Atchison,Absentee,U.S. House,6,LIB,Andy Maidment,0
+Atchison,Tarkio,Constitutional Amendment 1,,,Yes,271
+Atchison,Rock Port,Constitutional Amendment 1,,,Yes,285
+Atchison,Fairfax,Constitutional Amendment 1,,,Yes,205
+Atchison,Westboro,Constitutional Amendment 1,,,Yes,61
+Atchison,Absentee,Constitutional Amendment 1,,,Yes,99
+Atchison,Tarkio,Constitutional Amendment 1,,,No,59
+Atchison,Rock Port,Constitutional Amendment 1,,,No,67
+Atchison,Fairfax,Constitutional Amendment 1,,,No,40
+Atchison,Westboro,Constitutional Amendment 1,,,No,17
+Atchison,Absentee,Constitutional Amendment 1,,,No,9
+Atchison,Tarkio,Constitutional Amendment 2,,,Yes,267
+Atchison,Rock Port,Constitutional Amendment 2,,,Yes,279
+Atchison,Fairfax,Constitutional Amendment 2,,,Yes,193
+Atchison,Westboro,Constitutional Amendment 2,,,Yes,55
+Atchison,Absentee,Constitutional Amendment 2,,,Yes,89
+Atchison,Tarkio,Constitutional Amendment 2,,,No,58
+Atchison,Rock Port,Constitutional Amendment 2,,,No,62
+Atchison,Fairfax,Constitutional Amendment 2,,,No,45
+Atchison,Westboro,Constitutional Amendment 2,,,No,23
+Atchison,Absentee,Constitutional Amendment 2,,,No,15
+Atchison,Tarkio,Constitutional Amendment 4,,,Yes,87
+Atchison,Rock Port,Constitutional Amendment 4,,,Yes,96
+Atchison,Fairfax,Constitutional Amendment 4,,,Yes,67
+Atchison,Westboro,Constitutional Amendment 4,,,Yes,23
+Atchison,Absentee,Constitutional Amendment 4,,,Yes,35
+Atchison,Tarkio,Constitutional Amendment 4,,,No,247
+Atchison,Rock Port,Constitutional Amendment 4,,,No,256
+Atchison,Fairfax,Constitutional Amendment 4,,,No,181
+Atchison,Westboro,Constitutional Amendment 4,,,No,54
+Atchison,Absentee,Constitutional Amendment 4,,,No,73
+Atchison,Tarkio,Constitutional Amendment 5,,,Yes,66
+Atchison,Rock Port,Constitutional Amendment 5,,,Yes,58
+Atchison,Fairfax,Constitutional Amendment 5,,,Yes,41
+Atchison,Westboro,Constitutional Amendment 5,,,Yes,16
+Atchison,Absentee,Constitutional Amendment 5,,,Yes,23
+Atchison,Tarkio,Constitutional Amendment 5,,,No,266
+Atchison,Rock Port,Constitutional Amendment 5,,,No,294
+Atchison,Fairfax,Constitutional Amendment 5,,,No,209
+Atchison,Westboro,Constitutional Amendment 5,,,No,61
+Atchison,Absentee,Constitutional Amendment 5,,,No,85

@@ -1,0 +1,27 @@
+SECTION	ABSENTEE
+BALLOTS	0	319
+BOX	CONSTITUTIONAL AMENDMENT NO. 1
+CANDS	YES	NO
+TOTAL	305
+UV	14
+OV	0
+ROW	ABSENTEE	233	72
+BOX	CONSTITUTIONAL AMENDMENT NO. 2
+CANDS	YES	NO
+TOTAL	294
+UV	25
+OV	0
+ROW	ABSENTEE	222	72
+BOX	CONSTITUTIONAL AMENDMENT NO. 4
+CANDS	YES	NO
+TOTAL	299
+UV	20
+OV	0
+ROW	ABSENTEE	87	212
+BOX	CONSTITUTIONAL AMENDMENT NO. 5
+CANDS	YES	NO
+TOTAL	300
+UV	19
+OV	0
+ROW	ABSENTEE	74	226
+NOTE	18: header strip reads "Registered Voters 0 - Total Ballots 319 : N/A - Blank Ballots 2". All boxes — Total = sum of YES/NO as printed; Undervote printed separately and NOT included in Total (Total + UV = ballots cast, 319); percentages computed on Total; no arithmetic error.

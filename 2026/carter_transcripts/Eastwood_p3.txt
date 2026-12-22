@@ -1,0 +1,12 @@
+RACE	State Representative 153rd District (DEM)	5
+CAND	Les Majors	5
+WRITEIN	0
+RACE	Circuit Judge Circuit 36 (REP)	30
+CAND	Kacey L. Proctor	30
+WRITEIN	0
+RACE	Associate Circuit Judge Division (REP)	35
+CAND	Steven F. Lynxwiler	35
+WRITEIN	0
+RACE	Presiding Commissioner of the County Commission (REP)	42
+CAND	Ron Keeney	42
+WRITEIN	0

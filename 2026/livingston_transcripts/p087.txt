@@ -1,0 +1,16 @@
+PAGENO	7	8
+TITLE	Constitutional Amendment 2 (Vote for 1)
+ROW	YES	-	164
+ROW	NO	-	99
+TV	263
+UW	0
+TITLE	Constitutional Amendment 4 (Vote for 1)
+ROW	YES	-	48
+ROW	NO	-	224
+TV	272
+UW	0
+TITLE	Constitutional Amendment 5 (Vote for 1)
+ROW	YES	-	31
+ROW	NO	-	238
+TV	269
+UW	0

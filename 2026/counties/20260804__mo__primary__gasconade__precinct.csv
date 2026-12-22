@@ -1,0 +1,743 @@
+county,precinct,office,district,party,candidate,votes
+Gasconade,Bland/Canaan,State Auditor,,REP,Scott Fitzpatrick,183
+Gasconade,Bland/Canaan,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,39
+Gasconade,Boulware,State Auditor,,REP,Scott Fitzpatrick,126
+Gasconade,Boulware,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,11
+Gasconade,Drake,State Auditor,,REP,Scott Fitzpatrick,101
+Gasconade,Drake,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Gasconade,Gasconade/Stolpe,State Auditor,,REP,Scott Fitzpatrick,76
+Gasconade,Gasconade/Stolpe,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,6
+Gasconade,Hermann 1,State Auditor,,REP,Scott Fitzpatrick,182
+Gasconade,Hermann 1,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,33
+Gasconade,Hermann 2,State Auditor,,REP,Scott Fitzpatrick,138
+Gasconade,Hermann 2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,23
+Gasconade,Little Berger,State Auditor,,REP,Scott Fitzpatrick,302
+Gasconade,Little Berger,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,34
+Gasconade,Morrison/Rural Morrison,State Auditor,,REP,Scott Fitzpatrick,59
+Gasconade,Morrison/Rural Morrison,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,14
+Gasconade,Owensville 1,State Auditor,,REP,Scott Fitzpatrick,165
+Gasconade,Owensville 1,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,18
+Gasconade,Owensville 2,State Auditor,,REP,Scott Fitzpatrick,120
+Gasconade,Owensville 2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Gasconade,Redbird,State Auditor,,REP,Scott Fitzpatrick,78
+Gasconade,Redbird,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,14
+Gasconade,Rosebud,State Auditor,,REP,Scott Fitzpatrick,46
+Gasconade,Rosebud,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,13
+Gasconade,Rural Canaan,State Auditor,,REP,Scott Fitzpatrick,307
+Gasconade,Rural Canaan,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,55
+Gasconade,Swiss,State Auditor,,REP,Scott Fitzpatrick,123
+Gasconade,Swiss,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,29
+Gasconade,Tayloe,State Auditor,,REP,Scott Fitzpatrick,109
+Gasconade,Tayloe,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,17
+Gasconade,Third Creek,State Auditor,,REP,Scott Fitzpatrick,120
+Gasconade,Third Creek,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,18
+Gasconade,Absentee,State Auditor,,REP,Scott Fitzpatrick,90
+Gasconade,Absentee,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,27
+Gasconade,Central Poll,State Auditor,,REP,Scott Fitzpatrick,0
+Gasconade,Central Poll,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Gasconade,Provisional,State Auditor,,REP,Scott Fitzpatrick,0
+Gasconade,Provisional,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Gasconade,Federal,State Auditor,,REP,Scott Fitzpatrick,0
+Gasconade,Federal,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Gasconade,Bland/Canaan,State Auditor,,DEM,Quentin Wilson,26
+Gasconade,Bland/Canaan,State Auditor,,DEM,Gregory Upchurch,22
+Gasconade,Boulware,State Auditor,,DEM,Quentin Wilson,17
+Gasconade,Boulware,State Auditor,,DEM,Gregory Upchurch,6
+Gasconade,Drake,State Auditor,,DEM,Quentin Wilson,10
+Gasconade,Drake,State Auditor,,DEM,Gregory Upchurch,6
+Gasconade,Gasconade/Stolpe,State Auditor,,DEM,Quentin Wilson,3
+Gasconade,Gasconade/Stolpe,State Auditor,,DEM,Gregory Upchurch,9
+Gasconade,Hermann 1,State Auditor,,DEM,Quentin Wilson,27
+Gasconade,Hermann 1,State Auditor,,DEM,Gregory Upchurch,15
+Gasconade,Hermann 2,State Auditor,,DEM,Quentin Wilson,23
+Gasconade,Hermann 2,State Auditor,,DEM,Gregory Upchurch,7
+Gasconade,Little Berger,State Auditor,,DEM,Quentin Wilson,19
+Gasconade,Little Berger,State Auditor,,DEM,Gregory Upchurch,17
+Gasconade,Morrison/Rural Morrison,State Auditor,,DEM,Quentin Wilson,8
+Gasconade,Morrison/Rural Morrison,State Auditor,,DEM,Gregory Upchurch,6
+Gasconade,Owensville 1,State Auditor,,DEM,Quentin Wilson,15
+Gasconade,Owensville 1,State Auditor,,DEM,Gregory Upchurch,12
+Gasconade,Owensville 2,State Auditor,,DEM,Quentin Wilson,20
+Gasconade,Owensville 2,State Auditor,,DEM,Gregory Upchurch,15
+Gasconade,Redbird,State Auditor,,DEM,Quentin Wilson,9
+Gasconade,Redbird,State Auditor,,DEM,Gregory Upchurch,7
+Gasconade,Rosebud,State Auditor,,DEM,Quentin Wilson,4
+Gasconade,Rosebud,State Auditor,,DEM,Gregory Upchurch,2
+Gasconade,Rural Canaan,State Auditor,,DEM,Quentin Wilson,40
+Gasconade,Rural Canaan,State Auditor,,DEM,Gregory Upchurch,38
+Gasconade,Swiss,State Auditor,,DEM,Quentin Wilson,9
+Gasconade,Swiss,State Auditor,,DEM,Gregory Upchurch,8
+Gasconade,Tayloe,State Auditor,,DEM,Quentin Wilson,23
+Gasconade,Tayloe,State Auditor,,DEM,Gregory Upchurch,13
+Gasconade,Third Creek,State Auditor,,DEM,Quentin Wilson,13
+Gasconade,Third Creek,State Auditor,,DEM,Gregory Upchurch,13
+Gasconade,Absentee,State Auditor,,DEM,Quentin Wilson,27
+Gasconade,Absentee,State Auditor,,DEM,Gregory Upchurch,16
+Gasconade,Central Poll,State Auditor,,DEM,Quentin Wilson,0
+Gasconade,Central Poll,State Auditor,,DEM,Gregory Upchurch,1
+Gasconade,Provisional,State Auditor,,DEM,Quentin Wilson,0
+Gasconade,Provisional,State Auditor,,DEM,Gregory Upchurch,0
+Gasconade,Federal,State Auditor,,DEM,Quentin Wilson,0
+Gasconade,Federal,State Auditor,,DEM,Gregory Upchurch,0
+Gasconade,Bland/Canaan,State Auditor,,LIB,Dustin Coffell,1
+Gasconade,Boulware,State Auditor,,LIB,Dustin Coffell,1
+Gasconade,Drake,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Gasconade/Stolpe,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Hermann 1,State Auditor,,LIB,Dustin Coffell,1
+Gasconade,Hermann 2,State Auditor,,LIB,Dustin Coffell,2
+Gasconade,Little Berger,State Auditor,,LIB,Dustin Coffell,3
+Gasconade,Morrison/Rural Morrison,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Owensville 1,State Auditor,,LIB,Dustin Coffell,2
+Gasconade,Owensville 2,State Auditor,,LIB,Dustin Coffell,3
+Gasconade,Redbird,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Rosebud,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Rural Canaan,State Auditor,,LIB,Dustin Coffell,2
+Gasconade,Swiss,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Tayloe,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Third Creek,State Auditor,,LIB,Dustin Coffell,2
+Gasconade,Absentee,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Central Poll,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Provisional,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Federal,State Auditor,,LIB,Dustin Coffell,0
+Gasconade,Bland/Canaan,U.S. House,2,REP,Peter A. Pfeifer,32
+Gasconade,Bland/Canaan,U.S. House,2,REP,Brandon Wilkinson,32
+Gasconade,Bland/Canaan,U.S. House,2,REP,Ann Wagner,122
+Gasconade,Bland/Canaan,U.S. House,2,REP,Matthew R. Grant,26
+Gasconade,Bland/Canaan,U.S. House,2,REP,Elizabeth Sparks-Holmes,18
+Gasconade,Boulware,U.S. House,2,REP,Peter A. Pfeifer,14
+Gasconade,Boulware,U.S. House,2,REP,Brandon Wilkinson,10
+Gasconade,Boulware,U.S. House,2,REP,Ann Wagner,96
+Gasconade,Boulware,U.S. House,2,REP,Matthew R. Grant,13
+Gasconade,Boulware,U.S. House,2,REP,Elizabeth Sparks-Holmes,7
+Gasconade,Drake,U.S. House,2,REP,Peter A. Pfeifer,10
+Gasconade,Drake,U.S. House,2,REP,Brandon Wilkinson,16
+Gasconade,Drake,U.S. House,2,REP,Ann Wagner,79
+Gasconade,Drake,U.S. House,2,REP,Matthew R. Grant,13
+Gasconade,Drake,U.S. House,2,REP,Elizabeth Sparks-Holmes,7
+Gasconade,Gasconade/Stolpe,U.S. House,2,REP,Peter A. Pfeifer,11
+Gasconade,Gasconade/Stolpe,U.S. House,2,REP,Brandon Wilkinson,10
+Gasconade,Gasconade/Stolpe,U.S. House,2,REP,Ann Wagner,51
+Gasconade,Gasconade/Stolpe,U.S. House,2,REP,Matthew R. Grant,8
+Gasconade,Gasconade/Stolpe,U.S. House,2,REP,Elizabeth Sparks-Holmes,4
+Gasconade,Hermann 1,U.S. House,2,REP,Peter A. Pfeifer,16
+Gasconade,Hermann 1,U.S. House,2,REP,Brandon Wilkinson,26
+Gasconade,Hermann 1,U.S. House,2,REP,Ann Wagner,146
+Gasconade,Hermann 1,U.S. House,2,REP,Matthew R. Grant,16
+Gasconade,Hermann 1,U.S. House,2,REP,Elizabeth Sparks-Holmes,15
+Gasconade,Hermann 2,U.S. House,2,REP,Peter A. Pfeifer,8
+Gasconade,Hermann 2,U.S. House,2,REP,Brandon Wilkinson,16
+Gasconade,Hermann 2,U.S. House,2,REP,Ann Wagner,106
+Gasconade,Hermann 2,U.S. House,2,REP,Matthew R. Grant,13
+Gasconade,Hermann 2,U.S. House,2,REP,Elizabeth Sparks-Holmes,17
+Gasconade,Little Berger,U.S. House,2,REP,Peter A. Pfeifer,39
+Gasconade,Little Berger,U.S. House,2,REP,Brandon Wilkinson,24
+Gasconade,Little Berger,U.S. House,2,REP,Ann Wagner,244
+Gasconade,Little Berger,U.S. House,2,REP,Matthew R. Grant,25
+Gasconade,Little Berger,U.S. House,2,REP,Elizabeth Sparks-Holmes,18
+Gasconade,Morrison/Rural Morrison,U.S. House,2,REP,Peter A. Pfeifer,5
+Gasconade,Morrison/Rural Morrison,U.S. House,2,REP,Brandon Wilkinson,11
+Gasconade,Morrison/Rural Morrison,U.S. House,2,REP,Ann Wagner,44
+Gasconade,Morrison/Rural Morrison,U.S. House,2,REP,Matthew R. Grant,8
+Gasconade,Morrison/Rural Morrison,U.S. House,2,REP,Elizabeth Sparks-Holmes,6
+Gasconade,Owensville 1,U.S. House,2,REP,Peter A. Pfeifer,25
+Gasconade,Owensville 1,U.S. House,2,REP,Brandon Wilkinson,19
+Gasconade,Owensville 1,U.S. House,2,REP,Ann Wagner,123
+Gasconade,Owensville 1,U.S. House,2,REP,Matthew R. Grant,11
+Gasconade,Owensville 1,U.S. House,2,REP,Elizabeth Sparks-Holmes,11
+Gasconade,Owensville 2,U.S. House,2,REP,Peter A. Pfeifer,14
+Gasconade,Owensville 2,U.S. House,2,REP,Brandon Wilkinson,22
+Gasconade,Owensville 2,U.S. House,2,REP,Ann Wagner,86
+Gasconade,Owensville 2,U.S. House,2,REP,Matthew R. Grant,9
+Gasconade,Owensville 2,U.S. House,2,REP,Elizabeth Sparks-Holmes,18
+Gasconade,Redbird,U.S. House,2,REP,Peter A. Pfeifer,12
+Gasconade,Redbird,U.S. House,2,REP,Brandon Wilkinson,19
+Gasconade,Redbird,U.S. House,2,REP,Ann Wagner,48
+Gasconade,Redbird,U.S. House,2,REP,Matthew R. Grant,9
+Gasconade,Redbird,U.S. House,2,REP,Elizabeth Sparks-Holmes,3
+Gasconade,Rosebud,U.S. House,2,REP,Peter A. Pfeifer,9
+Gasconade,Rosebud,U.S. House,2,REP,Brandon Wilkinson,7
+Gasconade,Rosebud,U.S. House,2,REP,Ann Wagner,41
+Gasconade,Rosebud,U.S. House,2,REP,Matthew R. Grant,3
+Gasconade,Rosebud,U.S. House,2,REP,Elizabeth Sparks-Holmes,1
+Gasconade,Rural Canaan,U.S. House,2,REP,Peter A. Pfeifer,57
+Gasconade,Rural Canaan,U.S. House,2,REP,Brandon Wilkinson,36
+Gasconade,Rural Canaan,U.S. House,2,REP,Ann Wagner,244
+Gasconade,Rural Canaan,U.S. House,2,REP,Matthew R. Grant,27
+Gasconade,Rural Canaan,U.S. House,2,REP,Elizabeth Sparks-Holmes,22
+Gasconade,Swiss,U.S. House,2,REP,Peter A. Pfeifer,20
+Gasconade,Swiss,U.S. House,2,REP,Brandon Wilkinson,9
+Gasconade,Swiss,U.S. House,2,REP,Ann Wagner,105
+Gasconade,Swiss,U.S. House,2,REP,Matthew R. Grant,10
+Gasconade,Swiss,U.S. House,2,REP,Elizabeth Sparks-Holmes,10
+Gasconade,Tayloe,U.S. House,2,REP,Peter A. Pfeifer,17
+Gasconade,Tayloe,U.S. House,2,REP,Brandon Wilkinson,14
+Gasconade,Tayloe,U.S. House,2,REP,Ann Wagner,79
+Gasconade,Tayloe,U.S. House,2,REP,Matthew R. Grant,7
+Gasconade,Tayloe,U.S. House,2,REP,Elizabeth Sparks-Holmes,9
+Gasconade,Third Creek,U.S. House,2,REP,Peter A. Pfeifer,17
+Gasconade,Third Creek,U.S. House,2,REP,Brandon Wilkinson,25
+Gasconade,Third Creek,U.S. House,2,REP,Ann Wagner,77
+Gasconade,Third Creek,U.S. House,2,REP,Matthew R. Grant,13
+Gasconade,Third Creek,U.S. House,2,REP,Elizabeth Sparks-Holmes,9
+Gasconade,Absentee,U.S. House,2,REP,Peter A. Pfeifer,16
+Gasconade,Absentee,U.S. House,2,REP,Brandon Wilkinson,15
+Gasconade,Absentee,U.S. House,2,REP,Ann Wagner,77
+Gasconade,Absentee,U.S. House,2,REP,Matthew R. Grant,5
+Gasconade,Absentee,U.S. House,2,REP,Elizabeth Sparks-Holmes,12
+Gasconade,Central Poll,U.S. House,2,REP,Peter A. Pfeifer,0
+Gasconade,Central Poll,U.S. House,2,REP,Brandon Wilkinson,0
+Gasconade,Central Poll,U.S. House,2,REP,Ann Wagner,0
+Gasconade,Central Poll,U.S. House,2,REP,Matthew R. Grant,0
+Gasconade,Central Poll,U.S. House,2,REP,Elizabeth Sparks-Holmes,0
+Gasconade,Provisional,U.S. House,2,REP,Peter A. Pfeifer,0
+Gasconade,Provisional,U.S. House,2,REP,Brandon Wilkinson,0
+Gasconade,Provisional,U.S. House,2,REP,Ann Wagner,0
+Gasconade,Provisional,U.S. House,2,REP,Matthew R. Grant,0
+Gasconade,Provisional,U.S. House,2,REP,Elizabeth Sparks-Holmes,0
+Gasconade,Federal,U.S. House,2,REP,Peter A. Pfeifer,0
+Gasconade,Federal,U.S. House,2,REP,Brandon Wilkinson,0
+Gasconade,Federal,U.S. House,2,REP,Ann Wagner,0
+Gasconade,Federal,U.S. House,2,REP,Matthew R. Grant,0
+Gasconade,Federal,U.S. House,2,REP,Elizabeth Sparks-Holmes,0
+Gasconade,Bland/Canaan,U.S. House,2,DEM,Timothy D. Bilash,5
+Gasconade,Bland/Canaan,U.S. House,2,DEM,Joan VonDras,25
+Gasconade,Bland/Canaan,U.S. House,2,DEM,Fred Wellman,19
+Gasconade,Boulware,U.S. House,2,DEM,Timothy D. Bilash,4
+Gasconade,Boulware,U.S. House,2,DEM,Joan VonDras,11
+Gasconade,Boulware,U.S. House,2,DEM,Fred Wellman,8
+Gasconade,Drake,U.S. House,2,DEM,Timothy D. Bilash,2
+Gasconade,Drake,U.S. House,2,DEM,Joan VonDras,7
+Gasconade,Drake,U.S. House,2,DEM,Fred Wellman,7
+Gasconade,Gasconade/Stolpe,U.S. House,2,DEM,Timothy D. Bilash,4
+Gasconade,Gasconade/Stolpe,U.S. House,2,DEM,Joan VonDras,6
+Gasconade,Gasconade/Stolpe,U.S. House,2,DEM,Fred Wellman,2
+Gasconade,Hermann 1,U.S. House,2,DEM,Timothy D. Bilash,10
+Gasconade,Hermann 1,U.S. House,2,DEM,Joan VonDras,22
+Gasconade,Hermann 1,U.S. House,2,DEM,Fred Wellman,15
+Gasconade,Hermann 2,U.S. House,2,DEM,Timothy D. Bilash,8
+Gasconade,Hermann 2,U.S. House,2,DEM,Joan VonDras,14
+Gasconade,Hermann 2,U.S. House,2,DEM,Fred Wellman,10
+Gasconade,Little Berger,U.S. House,2,DEM,Timothy D. Bilash,4
+Gasconade,Little Berger,U.S. House,2,DEM,Joan VonDras,23
+Gasconade,Little Berger,U.S. House,2,DEM,Fred Wellman,10
+Gasconade,Morrison/Rural Morrison,U.S. House,2,DEM,Timothy D. Bilash,1
+Gasconade,Morrison/Rural Morrison,U.S. House,2,DEM,Joan VonDras,4
+Gasconade,Morrison/Rural Morrison,U.S. House,2,DEM,Fred Wellman,9
+Gasconade,Owensville 1,U.S. House,2,DEM,Timothy D. Bilash,8
+Gasconade,Owensville 1,U.S. House,2,DEM,Joan VonDras,14
+Gasconade,Owensville 1,U.S. House,2,DEM,Fred Wellman,8
+Gasconade,Owensville 2,U.S. House,2,DEM,Timothy D. Bilash,9
+Gasconade,Owensville 2,U.S. House,2,DEM,Joan VonDras,18
+Gasconade,Owensville 2,U.S. House,2,DEM,Fred Wellman,12
+Gasconade,Redbird,U.S. House,2,DEM,Timothy D. Bilash,2
+Gasconade,Redbird,U.S. House,2,DEM,Joan VonDras,4
+Gasconade,Redbird,U.S. House,2,DEM,Fred Wellman,10
+Gasconade,Rosebud,U.S. House,2,DEM,Timothy D. Bilash,3
+Gasconade,Rosebud,U.S. House,2,DEM,Joan VonDras,3
+Gasconade,Rosebud,U.S. House,2,DEM,Fred Wellman,0
+Gasconade,Rural Canaan,U.S. House,2,DEM,Timothy D. Bilash,6
+Gasconade,Rural Canaan,U.S. House,2,DEM,Joan VonDras,30
+Gasconade,Rural Canaan,U.S. House,2,DEM,Fred Wellman,43
+Gasconade,Swiss,U.S. House,2,DEM,Timothy D. Bilash,3
+Gasconade,Swiss,U.S. House,2,DEM,Joan VonDras,9
+Gasconade,Swiss,U.S. House,2,DEM,Fred Wellman,5
+Gasconade,Tayloe,U.S. House,2,DEM,Timothy D. Bilash,7
+Gasconade,Tayloe,U.S. House,2,DEM,Joan VonDras,16
+Gasconade,Tayloe,U.S. House,2,DEM,Fred Wellman,13
+Gasconade,Third Creek,U.S. House,2,DEM,Timothy D. Bilash,7
+Gasconade,Third Creek,U.S. House,2,DEM,Joan VonDras,10
+Gasconade,Third Creek,U.S. House,2,DEM,Fred Wellman,9
+Gasconade,Absentee,U.S. House,2,DEM,Timothy D. Bilash,3
+Gasconade,Absentee,U.S. House,2,DEM,Joan VonDras,19
+Gasconade,Absentee,U.S. House,2,DEM,Fred Wellman,22
+Gasconade,Central Poll,U.S. House,2,DEM,Timothy D. Bilash,0
+Gasconade,Central Poll,U.S. House,2,DEM,Joan VonDras,1
+Gasconade,Central Poll,U.S. House,2,DEM,Fred Wellman,0
+Gasconade,Provisional,U.S. House,2,DEM,Timothy D. Bilash,0
+Gasconade,Provisional,U.S. House,2,DEM,Joan VonDras,0
+Gasconade,Provisional,U.S. House,2,DEM,Fred Wellman,0
+Gasconade,Federal,U.S. House,2,DEM,Timothy D. Bilash,0
+Gasconade,Federal,U.S. House,2,DEM,Joan VonDras,0
+Gasconade,Federal,U.S. House,2,DEM,Fred Wellman,0
+Gasconade,Bland/Canaan,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Gasconade,Boulware,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Gasconade,Drake,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Gasconade/Stolpe,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Hermann 1,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Gasconade,Hermann 2,U.S. House,2,LIB,Brandon Coulter Daugherty,2
+Gasconade,Little Berger,U.S. House,2,LIB,Brandon Coulter Daugherty,3
+Gasconade,Morrison/Rural Morrison,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Owensville 1,U.S. House,2,LIB,Brandon Coulter Daugherty,2
+Gasconade,Owensville 2,U.S. House,2,LIB,Brandon Coulter Daugherty,3
+Gasconade,Redbird,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Rosebud,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Rural Canaan,U.S. House,2,LIB,Brandon Coulter Daugherty,2
+Gasconade,Swiss,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Tayloe,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Third Creek,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Gasconade,Absentee,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Central Poll,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Provisional,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Federal,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Gasconade,Bland/Canaan,State Senate,26,REP,Ben Brown,214
+Gasconade,Boulware,State Senate,26,REP,Ben Brown,126
+Gasconade,Drake,State Senate,26,REP,Ben Brown,117
+Gasconade,Gasconade/Stolpe,State Senate,26,REP,Ben Brown,76
+Gasconade,Hermann 1,State Senate,26,REP,Ben Brown,194
+Gasconade,Hermann 2,State Senate,26,REP,Ben Brown,142
+Gasconade,Little Berger,State Senate,26,REP,Ben Brown,329
+Gasconade,Morrison/Rural Morrison,State Senate,26,REP,Ben Brown,67
+Gasconade,Owensville 1,State Senate,26,REP,Ben Brown,181
+Gasconade,Owensville 2,State Senate,26,REP,Ben Brown,127
+Gasconade,Redbird,State Senate,26,REP,Ben Brown,82
+Gasconade,Rosebud,State Senate,26,REP,Ben Brown,54
+Gasconade,Rural Canaan,State Senate,26,REP,Ben Brown,326
+Gasconade,Swiss,State Senate,26,REP,Ben Brown,142
+Gasconade,Tayloe,State Senate,26,REP,Ben Brown,111
+Gasconade,Third Creek,State Senate,26,REP,Ben Brown,129
+Gasconade,Absentee,State Senate,26,REP,Ben Brown,101
+Gasconade,Central Poll,State Senate,26,REP,Ben Brown,0
+Gasconade,Provisional,State Senate,26,REP,Ben Brown,0
+Gasconade,Federal,State Senate,26,REP,Ben Brown,0
+Gasconade,Bland/Canaan,State Senate,26,DEM,Vicky Wors,47
+Gasconade,Boulware,State Senate,26,DEM,Vicky Wors,22
+Gasconade,Drake,State Senate,26,DEM,Vicky Wors,13
+Gasconade,Gasconade/Stolpe,State Senate,26,DEM,Vicky Wors,11
+Gasconade,Hermann 1,State Senate,26,DEM,Vicky Wors,45
+Gasconade,Hermann 2,State Senate,26,DEM,Vicky Wors,31
+Gasconade,Little Berger,State Senate,26,DEM,Vicky Wors,36
+Gasconade,Morrison/Rural Morrison,State Senate,26,DEM,Vicky Wors,14
+Gasconade,Owensville 1,State Senate,26,DEM,Vicky Wors,28
+Gasconade,Owensville 2,State Senate,26,DEM,Vicky Wors,38
+Gasconade,Redbird,State Senate,26,DEM,Vicky Wors,14
+Gasconade,Rosebud,State Senate,26,DEM,Vicky Wors,5
+Gasconade,Rural Canaan,State Senate,26,DEM,Vicky Wors,79
+Gasconade,Swiss,State Senate,26,DEM,Vicky Wors,16
+Gasconade,Tayloe,State Senate,26,DEM,Vicky Wors,35
+Gasconade,Third Creek,State Senate,26,DEM,Vicky Wors,24
+Gasconade,Absentee,State Senate,26,DEM,Vicky Wors,38
+Gasconade,Central Poll,State Senate,26,DEM,Vicky Wors,1
+Gasconade,Provisional,State Senate,26,DEM,Vicky Wors,0
+Gasconade,Federal,State Senate,26,DEM,Vicky Wors,0
+Gasconade,Bland/Canaan,State House,61,REP,John Grady,135
+Gasconade,Bland/Canaan,State House,61,REP,Bruce Sassmann,123
+Gasconade,Boulware,State House,61,REP,John Grady,64
+Gasconade,Boulware,State House,61,REP,Bruce Sassmann,78
+Gasconade,Drake,State House,61,REP,John Grady,71
+Gasconade,Drake,State House,61,REP,Bruce Sassmann,64
+Gasconade,Gasconade/Stolpe,State House,61,REP,John Grady,38
+Gasconade,Gasconade/Stolpe,State House,61,REP,Bruce Sassmann,41
+Gasconade,Hermann 1,State House,61,REP,John Grady,77
+Gasconade,Hermann 1,State House,61,REP,Bruce Sassmann,147
+Gasconade,Hermann 2,State House,61,REP,John Grady,58
+Gasconade,Hermann 2,State House,61,REP,Bruce Sassmann,110
+Gasconade,Little Berger,State House,61,REP,John Grady,136
+Gasconade,Little Berger,State House,61,REP,Bruce Sassmann,213
+Gasconade,Morrison/Rural Morrison,State House,61,REP,John Grady,26
+Gasconade,Morrison/Rural Morrison,State House,61,REP,Bruce Sassmann,50
+Gasconade,Owensville 1,State House,61,REP,John Grady,97
+Gasconade,Owensville 1,State House,61,REP,Bruce Sassmann,111
+Gasconade,Owensville 2,State House,61,REP,John Grady,62
+Gasconade,Owensville 2,State House,61,REP,Bruce Sassmann,89
+Gasconade,Redbird,State House,61,REP,John Grady,38
+Gasconade,Redbird,State House,61,REP,Bruce Sassmann,60
+Gasconade,Rosebud,State House,61,REP,John Grady,32
+Gasconade,Rosebud,State House,61,REP,Bruce Sassmann,33
+Gasconade,Rural Canaan,State House,61,REP,John Grady,209
+Gasconade,Rural Canaan,State House,61,REP,Bruce Sassmann,206
+Gasconade,Swiss,State House,61,REP,John Grady,60
+Gasconade,Swiss,State House,61,REP,Bruce Sassmann,96
+Gasconade,Tayloe,State House,61,REP,John Grady,46
+Gasconade,Tayloe,State House,61,REP,Bruce Sassmann,89
+Gasconade,Third Creek,State House,61,REP,John Grady,50
+Gasconade,Third Creek,State House,61,REP,Bruce Sassmann,96
+Gasconade,Absentee,State House,61,REP,John Grady,45
+Gasconade,Absentee,State House,61,REP,Bruce Sassmann,81
+Gasconade,Central Poll,State House,61,REP,John Grady,0
+Gasconade,Central Poll,State House,61,REP,Bruce Sassmann,0
+Gasconade,Provisional,State House,61,REP,John Grady,0
+Gasconade,Provisional,State House,61,REP,Bruce Sassmann,0
+Gasconade,Federal,State House,61,REP,John Grady,0
+Gasconade,Federal,State House,61,REP,Bruce Sassmann,0
+Gasconade,Bland/Canaan,State House,61,DEM,Stacy Bax,47
+Gasconade,Boulware,State House,61,DEM,Stacy Bax,21
+Gasconade,Drake,State House,61,DEM,Stacy Bax,12
+Gasconade,Gasconade/Stolpe,State House,61,DEM,Stacy Bax,11
+Gasconade,Hermann 1,State House,61,DEM,Stacy Bax,45
+Gasconade,Hermann 2,State House,61,DEM,Stacy Bax,29
+Gasconade,Little Berger,State House,61,DEM,Stacy Bax,36
+Gasconade,Morrison/Rural Morrison,State House,61,DEM,Stacy Bax,13
+Gasconade,Owensville 1,State House,61,DEM,Stacy Bax,27
+Gasconade,Owensville 2,State House,61,DEM,Stacy Bax,37
+Gasconade,Redbird,State House,61,DEM,Stacy Bax,15
+Gasconade,Rosebud,State House,61,DEM,Stacy Bax,6
+Gasconade,Rural Canaan,State House,61,DEM,Stacy Bax,81
+Gasconade,Swiss,State House,61,DEM,Stacy Bax,16
+Gasconade,Tayloe,State House,61,DEM,Stacy Bax,35
+Gasconade,Third Creek,State House,61,DEM,Stacy Bax,26
+Gasconade,Absentee,State House,61,DEM,Stacy Bax,40
+Gasconade,Central Poll,State House,61,DEM,Stacy Bax,1
+Gasconade,Provisional,State House,61,DEM,Stacy Bax,0
+Gasconade,Federal,State House,61,DEM,Stacy Bax,0
+Gasconade,Bland/Canaan,Associate Circuit Judge,,REP,Ada Brehe-Krueger,223
+Gasconade,Boulware,Associate Circuit Judge,,REP,Ada Brehe-Krueger,139
+Gasconade,Drake,Associate Circuit Judge,,REP,Ada Brehe-Krueger,115
+Gasconade,Gasconade/Stolpe,Associate Circuit Judge,,REP,Ada Brehe-Krueger,83
+Gasconade,Hermann 1,Associate Circuit Judge,,REP,Ada Brehe-Krueger,216
+Gasconade,Hermann 2,Associate Circuit Judge,,REP,Ada Brehe-Krueger,160
+Gasconade,Little Berger,Associate Circuit Judge,,REP,Ada Brehe-Krueger,343
+Gasconade,Morrison/Rural Morrison,Associate Circuit Judge,,REP,Ada Brehe-Krueger,72
+Gasconade,Owensville 1,Associate Circuit Judge,,REP,Ada Brehe-Krueger,185
+Gasconade,Owensville 2,Associate Circuit Judge,,REP,Ada Brehe-Krueger,127
+Gasconade,Redbird,Associate Circuit Judge,,REP,Ada Brehe-Krueger,81
+Gasconade,Rosebud,Associate Circuit Judge,,REP,Ada Brehe-Krueger,61
+Gasconade,Rural Canaan,Associate Circuit Judge,,REP,Ada Brehe-Krueger,347
+Gasconade,Swiss,Associate Circuit Judge,,REP,Ada Brehe-Krueger,153
+Gasconade,Tayloe,Associate Circuit Judge,,REP,Ada Brehe-Krueger,119
+Gasconade,Third Creek,Associate Circuit Judge,,REP,Ada Brehe-Krueger,134
+Gasconade,Absentee,Associate Circuit Judge,,REP,Ada Brehe-Krueger,114
+Gasconade,Central Poll,Associate Circuit Judge,,REP,Ada Brehe-Krueger,0
+Gasconade,Provisional,Associate Circuit Judge,,REP,Ada Brehe-Krueger,0
+Gasconade,Federal,Associate Circuit Judge,,REP,Ada Brehe-Krueger,0
+Gasconade,Bland/Canaan,Presiding Commissioner,,REP,Mark Mundwiller,142
+Gasconade,Bland/Canaan,Presiding Commissioner,,REP,Tim Schulte,109
+Gasconade,Boulware,Presiding Commissioner,,REP,Mark Mundwiller,83
+Gasconade,Boulware,Presiding Commissioner,,REP,Tim Schulte,59
+Gasconade,Drake,Presiding Commissioner,,REP,Mark Mundwiller,82
+Gasconade,Drake,Presiding Commissioner,,REP,Tim Schulte,52
+Gasconade,Gasconade/Stolpe,Presiding Commissioner,,REP,Mark Mundwiller,41
+Gasconade,Gasconade/Stolpe,Presiding Commissioner,,REP,Tim Schulte,50
+Gasconade,Hermann 1,Presiding Commissioner,,REP,Mark Mundwiller,108
+Gasconade,Hermann 1,Presiding Commissioner,,REP,Tim Schulte,140
+Gasconade,Hermann 2,Presiding Commissioner,,REP,Mark Mundwiller,98
+Gasconade,Hermann 2,Presiding Commissioner,,REP,Tim Schulte,89
+Gasconade,Little Berger,Presiding Commissioner,,REP,Mark Mundwiller,214
+Gasconade,Little Berger,Presiding Commissioner,,REP,Tim Schulte,168
+Gasconade,Morrison/Rural Morrison,Presiding Commissioner,,REP,Mark Mundwiller,35
+Gasconade,Morrison/Rural Morrison,Presiding Commissioner,,REP,Tim Schulte,46
+Gasconade,Owensville 1,Presiding Commissioner,,REP,Mark Mundwiller,107
+Gasconade,Owensville 1,Presiding Commissioner,,REP,Tim Schulte,92
+Gasconade,Owensville 2,Presiding Commissioner,,REP,Mark Mundwiller,77
+Gasconade,Owensville 2,Presiding Commissioner,,REP,Tim Schulte,78
+Gasconade,Redbird,Presiding Commissioner,,REP,Mark Mundwiller,61
+Gasconade,Redbird,Presiding Commissioner,,REP,Tim Schulte,36
+Gasconade,Rosebud,Presiding Commissioner,,REP,Mark Mundwiller,30
+Gasconade,Rosebud,Presiding Commissioner,,REP,Tim Schulte,36
+Gasconade,Rural Canaan,Presiding Commissioner,,REP,Mark Mundwiller,180
+Gasconade,Rural Canaan,Presiding Commissioner,,REP,Tim Schulte,226
+Gasconade,Swiss,Presiding Commissioner,,REP,Mark Mundwiller,96
+Gasconade,Swiss,Presiding Commissioner,,REP,Tim Schulte,78
+Gasconade,Tayloe,Presiding Commissioner,,REP,Mark Mundwiller,57
+Gasconade,Tayloe,Presiding Commissioner,,REP,Tim Schulte,85
+Gasconade,Third Creek,Presiding Commissioner,,REP,Mark Mundwiller,79
+Gasconade,Third Creek,Presiding Commissioner,,REP,Tim Schulte,69
+Gasconade,Absentee,Presiding Commissioner,,REP,Mark Mundwiller,58
+Gasconade,Absentee,Presiding Commissioner,,REP,Tim Schulte,75
+Gasconade,Central Poll,Presiding Commissioner,,REP,Mark Mundwiller,0
+Gasconade,Central Poll,Presiding Commissioner,,REP,Tim Schulte,0
+Gasconade,Provisional,Presiding Commissioner,,REP,Mark Mundwiller,0
+Gasconade,Provisional,Presiding Commissioner,,REP,Tim Schulte,0
+Gasconade,Federal,Presiding Commissioner,,REP,Mark Mundwiller,0
+Gasconade,Federal,Presiding Commissioner,,REP,Tim Schulte,0
+Gasconade,Bland/Canaan,Clerk of the Circuit Court,,REP,Jenny Schneider,211
+Gasconade,Boulware,Clerk of the Circuit Court,,REP,Jenny Schneider,133
+Gasconade,Drake,Clerk of the Circuit Court,,REP,Jenny Schneider,114
+Gasconade,Gasconade/Stolpe,Clerk of the Circuit Court,,REP,Jenny Schneider,80
+Gasconade,Hermann 1,Clerk of the Circuit Court,,REP,Jenny Schneider,206
+Gasconade,Hermann 2,Clerk of the Circuit Court,,REP,Jenny Schneider,155
+Gasconade,Little Berger,Clerk of the Circuit Court,,REP,Jenny Schneider,342
+Gasconade,Morrison/Rural Morrison,Clerk of the Circuit Court,,REP,Jenny Schneider,70
+Gasconade,Owensville 1,Clerk of the Circuit Court,,REP,Jenny Schneider,175
+Gasconade,Owensville 2,Clerk of the Circuit Court,,REP,Jenny Schneider,124
+Gasconade,Redbird,Clerk of the Circuit Court,,REP,Jenny Schneider,82
+Gasconade,Rosebud,Clerk of the Circuit Court,,REP,Jenny Schneider,51
+Gasconade,Rural Canaan,Clerk of the Circuit Court,,REP,Jenny Schneider,326
+Gasconade,Swiss,Clerk of the Circuit Court,,REP,Jenny Schneider,141
+Gasconade,Tayloe,Clerk of the Circuit Court,,REP,Jenny Schneider,113
+Gasconade,Third Creek,Clerk of the Circuit Court,,REP,Jenny Schneider,128
+Gasconade,Absentee,Clerk of the Circuit Court,,REP,Jenny Schneider,114
+Gasconade,Central Poll,Clerk of the Circuit Court,,REP,Jenny Schneider,0
+Gasconade,Provisional,Clerk of the Circuit Court,,REP,Jenny Schneider,0
+Gasconade,Federal,Clerk of the Circuit Court,,REP,Jenny Schneider,0
+Gasconade,Bland/Canaan,Clerk of the County Commission,,REP,Danielle I Norsic,210
+Gasconade,Boulware,Clerk of the County Commission,,REP,Danielle I Norsic,130
+Gasconade,Drake,Clerk of the County Commission,,REP,Danielle I Norsic,111
+Gasconade,Gasconade/Stolpe,Clerk of the County Commission,,REP,Danielle I Norsic,77
+Gasconade,Hermann 1,Clerk of the County Commission,,REP,Danielle I Norsic,200
+Gasconade,Hermann 2,Clerk of the County Commission,,REP,Danielle I Norsic,145
+Gasconade,Little Berger,Clerk of the County Commission,,REP,Danielle I Norsic,322
+Gasconade,Morrison/Rural Morrison,Clerk of the County Commission,,REP,Danielle I Norsic,66
+Gasconade,Owensville 1,Clerk of the County Commission,,REP,Danielle I Norsic,170
+Gasconade,Owensville 2,Clerk of the County Commission,,REP,Danielle I Norsic,123
+Gasconade,Redbird,Clerk of the County Commission,,REP,Danielle I Norsic,80
+Gasconade,Rosebud,Clerk of the County Commission,,REP,Danielle I Norsic,53
+Gasconade,Rural Canaan,Clerk of the County Commission,,REP,Danielle I Norsic,324
+Gasconade,Swiss,Clerk of the County Commission,,REP,Danielle I Norsic,136
+Gasconade,Tayloe,Clerk of the County Commission,,REP,Danielle I Norsic,112
+Gasconade,Third Creek,Clerk of the County Commission,,REP,Danielle I Norsic,125
+Gasconade,Absentee,Clerk of the County Commission,,REP,Danielle I Norsic,110
+Gasconade,Central Poll,Clerk of the County Commission,,REP,Danielle I Norsic,0
+Gasconade,Provisional,Clerk of the County Commission,,REP,Danielle I Norsic,0
+Gasconade,Federal,Clerk of the County Commission,,REP,Danielle I Norsic,0
+Gasconade,Bland/Canaan,Recorder of Deeds,,REP,Jessica Diebal,213
+Gasconade,Boulware,Recorder of Deeds,,REP,Jessica Diebal,135
+Gasconade,Drake,Recorder of Deeds,,REP,Jessica Diebal,114
+Gasconade,Gasconade/Stolpe,Recorder of Deeds,,REP,Jessica Diebal,78
+Gasconade,Hermann 1,Recorder of Deeds,,REP,Jessica Diebal,203
+Gasconade,Hermann 2,Recorder of Deeds,,REP,Jessica Diebal,150
+Gasconade,Little Berger,Recorder of Deeds,,REP,Jessica Diebal,341
+Gasconade,Morrison/Rural Morrison,Recorder of Deeds,,REP,Jessica Diebal,70
+Gasconade,Owensville 1,Recorder of Deeds,,REP,Jessica Diebal,173
+Gasconade,Owensville 2,Recorder of Deeds,,REP,Jessica Diebal,123
+Gasconade,Redbird,Recorder of Deeds,,REP,Jessica Diebal,83
+Gasconade,Rosebud,Recorder of Deeds,,REP,Jessica Diebal,53
+Gasconade,Rural Canaan,Recorder of Deeds,,REP,Jessica Diebal,326
+Gasconade,Swiss,Recorder of Deeds,,REP,Jessica Diebal,150
+Gasconade,Tayloe,Recorder of Deeds,,REP,Jessica Diebal,113
+Gasconade,Third Creek,Recorder of Deeds,,REP,Jessica Diebal,132
+Gasconade,Absentee,Recorder of Deeds,,REP,Jessica Diebal,109
+Gasconade,Central Poll,Recorder of Deeds,,REP,Jessica Diebal,0
+Gasconade,Provisional,Recorder of Deeds,,REP,Jessica Diebal,0
+Gasconade,Federal,Recorder of Deeds,,REP,Jessica Diebal,0
+Gasconade,Bland/Canaan,Prosecuting Attorney,,REP,Mary E Weston,208
+Gasconade,Boulware,Prosecuting Attorney,,REP,Mary E Weston,127
+Gasconade,Drake,Prosecuting Attorney,,REP,Mary E Weston,106
+Gasconade,Gasconade/Stolpe,Prosecuting Attorney,,REP,Mary E Weston,74
+Gasconade,Hermann 1,Prosecuting Attorney,,REP,Mary E Weston,201
+Gasconade,Hermann 2,Prosecuting Attorney,,REP,Mary E Weston,146
+Gasconade,Little Berger,Prosecuting Attorney,,REP,Mary E Weston,329
+Gasconade,Morrison/Rural Morrison,Prosecuting Attorney,,REP,Mary E Weston,66
+Gasconade,Owensville 1,Prosecuting Attorney,,REP,Mary E Weston,173
+Gasconade,Owensville 2,Prosecuting Attorney,,REP,Mary E Weston,116
+Gasconade,Redbird,Prosecuting Attorney,,REP,Mary E Weston,77
+Gasconade,Rosebud,Prosecuting Attorney,,REP,Mary E Weston,54
+Gasconade,Rural Canaan,Prosecuting Attorney,,REP,Mary E Weston,323
+Gasconade,Swiss,Prosecuting Attorney,,REP,Mary E Weston,134
+Gasconade,Tayloe,Prosecuting Attorney,,REP,Mary E Weston,111
+Gasconade,Third Creek,Prosecuting Attorney,,REP,Mary E Weston,127
+Gasconade,Absentee,Prosecuting Attorney,,REP,Mary E Weston,109
+Gasconade,Central Poll,Prosecuting Attorney,,REP,Mary E Weston,0
+Gasconade,Provisional,Prosecuting Attorney,,REP,Mary E Weston,0
+Gasconade,Federal,Prosecuting Attorney,,REP,Mary E Weston,0
+Gasconade,Bland/Canaan,Collector of Revenue,,REP,Glenda Shockley,210
+Gasconade,Boulware,Collector of Revenue,,REP,Glenda Shockley,130
+Gasconade,Drake,Collector of Revenue,,REP,Glenda Shockley,111
+Gasconade,Gasconade/Stolpe,Collector of Revenue,,REP,Glenda Shockley,79
+Gasconade,Hermann 1,Collector of Revenue,,REP,Glenda Shockley,207
+Gasconade,Hermann 2,Collector of Revenue,,REP,Glenda Shockley,152
+Gasconade,Little Berger,Collector of Revenue,,REP,Glenda Shockley,339
+Gasconade,Morrison/Rural Morrison,Collector of Revenue,,REP,Glenda Shockley,68
+Gasconade,Owensville 1,Collector of Revenue,,REP,Glenda Shockley,179
+Gasconade,Owensville 2,Collector of Revenue,,REP,Glenda Shockley,124
+Gasconade,Redbird,Collector of Revenue,,REP,Glenda Shockley,81
+Gasconade,Rosebud,Collector of Revenue,,REP,Glenda Shockley,52
+Gasconade,Rural Canaan,Collector of Revenue,,REP,Glenda Shockley,326
+Gasconade,Swiss,Collector of Revenue,,REP,Glenda Shockley,143
+Gasconade,Tayloe,Collector of Revenue,,REP,Glenda Shockley,112
+Gasconade,Third Creek,Collector of Revenue,,REP,Glenda Shockley,131
+Gasconade,Absentee,Collector of Revenue,,REP,Glenda Shockley,116
+Gasconade,Central Poll,Collector of Revenue,,REP,Glenda Shockley,0
+Gasconade,Provisional,Collector of Revenue,,REP,Glenda Shockley,0
+Gasconade,Federal,Collector of Revenue,,REP,Glenda Shockley,0
+Gasconade,Bland/Canaan,Treasurer,,REP,Natasha Hesemann,213
+Gasconade,Boulware,Treasurer,,REP,Natasha Hesemann,136
+Gasconade,Drake,Treasurer,,REP,Natasha Hesemann,121
+Gasconade,Gasconade/Stolpe,Treasurer,,REP,Natasha Hesemann,77
+Gasconade,Hermann 1,Treasurer,,REP,Natasha Hesemann,205
+Gasconade,Hermann 2,Treasurer,,REP,Natasha Hesemann,146
+Gasconade,Little Berger,Treasurer,,REP,Natasha Hesemann,339
+Gasconade,Morrison/Rural Morrison,Treasurer,,REP,Natasha Hesemann,67
+Gasconade,Owensville 1,Treasurer,,REP,Natasha Hesemann,181
+Gasconade,Owensville 2,Treasurer,,REP,Natasha Hesemann,123
+Gasconade,Redbird,Treasurer,,REP,Natasha Hesemann,81
+Gasconade,Rosebud,Treasurer,,REP,Natasha Hesemann,54
+Gasconade,Rural Canaan,Treasurer,,REP,Natasha Hesemann,338
+Gasconade,Swiss,Treasurer,,REP,Natasha Hesemann,144
+Gasconade,Tayloe,Treasurer,,REP,Natasha Hesemann,114
+Gasconade,Third Creek,Treasurer,,REP,Natasha Hesemann,132
+Gasconade,Absentee,Treasurer,,REP,Natasha Hesemann,108
+Gasconade,Central Poll,Treasurer,,REP,Natasha Hesemann,0
+Gasconade,Provisional,Treasurer,,REP,Natasha Hesemann,0
+Gasconade,Federal,Treasurer,,REP,Natasha Hesemann,0
+Gasconade,Bland/Canaan,Constitutional Amendment 1,,,Yes,232
+Gasconade,Bland/Canaan,Constitutional Amendment 1,,,No,98
+Gasconade,Boulware,Constitutional Amendment 1,,,Yes,135
+Gasconade,Boulware,Constitutional Amendment 1,,,No,45
+Gasconade,Drake,Constitutional Amendment 1,,,Yes,113
+Gasconade,Drake,Constitutional Amendment 1,,,No,54
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 1,,,Yes,75
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 1,,,No,35
+Gasconade,Hermann 1,Constitutional Amendment 1,,,Yes,264
+Gasconade,Hermann 1,Constitutional Amendment 1,,,No,55
+Gasconade,Hermann 2,Constitutional Amendment 1,,,Yes,180
+Gasconade,Hermann 2,Constitutional Amendment 1,,,No,48
+Gasconade,Little Berger,Constitutional Amendment 1,,,Yes,338
+Gasconade,Little Berger,Constitutional Amendment 1,,,No,94
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 1,,,Yes,68
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 1,,,No,35
+Gasconade,Owensville 1,Constitutional Amendment 1,,,Yes,206
+Gasconade,Owensville 1,Constitutional Amendment 1,,,No,52
+Gasconade,Owensville 2,Constitutional Amendment 1,,,Yes,164
+Gasconade,Owensville 2,Constitutional Amendment 1,,,No,49
+Gasconade,Redbird,Constitutional Amendment 1,,,Yes,80
+Gasconade,Redbird,Constitutional Amendment 1,,,No,50
+Gasconade,Rosebud,Constitutional Amendment 1,,,Yes,53
+Gasconade,Rosebud,Constitutional Amendment 1,,,No,21
+Gasconade,Rural Canaan,Constitutional Amendment 1,,,Yes,419
+Gasconade,Rural Canaan,Constitutional Amendment 1,,,No,133
+Gasconade,Swiss,Constitutional Amendment 1,,,Yes,131
+Gasconade,Swiss,Constitutional Amendment 1,,,No,65
+Gasconade,Tayloe,Constitutional Amendment 1,,,Yes,142
+Gasconade,Tayloe,Constitutional Amendment 1,,,No,62
+Gasconade,Third Creek,Constitutional Amendment 1,,,Yes,143
+Gasconade,Third Creek,Constitutional Amendment 1,,,No,59
+Gasconade,Absentee,Constitutional Amendment 1,,,Yes,159
+Gasconade,Absentee,Constitutional Amendment 1,,,No,32
+Gasconade,Central Poll,Constitutional Amendment 1,,,Yes,1
+Gasconade,Central Poll,Constitutional Amendment 1,,,No,0
+Gasconade,Provisional,Constitutional Amendment 1,,,Yes,0
+Gasconade,Provisional,Constitutional Amendment 1,,,No,0
+Gasconade,Federal,Constitutional Amendment 1,,,Yes,0
+Gasconade,Federal,Constitutional Amendment 1,,,No,0
+Gasconade,Bland/Canaan,Constitutional Amendment 2,,,Yes,216
+Gasconade,Bland/Canaan,Constitutional Amendment 2,,,No,109
+Gasconade,Boulware,Constitutional Amendment 2,,,Yes,136
+Gasconade,Boulware,Constitutional Amendment 2,,,No,42
+Gasconade,Drake,Constitutional Amendment 2,,,Yes,112
+Gasconade,Drake,Constitutional Amendment 2,,,No,53
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 2,,,Yes,79
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 2,,,No,30
+Gasconade,Hermann 1,Constitutional Amendment 2,,,Yes,253
+Gasconade,Hermann 1,Constitutional Amendment 2,,,No,57
+Gasconade,Hermann 2,Constitutional Amendment 2,,,Yes,169
+Gasconade,Hermann 2,Constitutional Amendment 2,,,No,54
+Gasconade,Little Berger,Constitutional Amendment 2,,,Yes,315
+Gasconade,Little Berger,Constitutional Amendment 2,,,No,107
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 2,,,Yes,68
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 2,,,No,34
+Gasconade,Owensville 1,Constitutional Amendment 2,,,Yes,189
+Gasconade,Owensville 1,Constitutional Amendment 2,,,No,63
+Gasconade,Owensville 2,Constitutional Amendment 2,,,Yes,141
+Gasconade,Owensville 2,Constitutional Amendment 2,,,No,61
+Gasconade,Redbird,Constitutional Amendment 2,,,Yes,75
+Gasconade,Redbird,Constitutional Amendment 2,,,No,49
+Gasconade,Rosebud,Constitutional Amendment 2,,,Yes,54
+Gasconade,Rosebud,Constitutional Amendment 2,,,No,19
+Gasconade,Rural Canaan,Constitutional Amendment 2,,,Yes,343
+Gasconade,Rural Canaan,Constitutional Amendment 2,,,No,189
+Gasconade,Swiss,Constitutional Amendment 2,,,Yes,107
+Gasconade,Swiss,Constitutional Amendment 2,,,No,87
+Gasconade,Tayloe,Constitutional Amendment 2,,,Yes,138
+Gasconade,Tayloe,Constitutional Amendment 2,,,No,58
+Gasconade,Third Creek,Constitutional Amendment 2,,,Yes,148
+Gasconade,Third Creek,Constitutional Amendment 2,,,No,50
+Gasconade,Absentee,Constitutional Amendment 2,,,Yes,140
+Gasconade,Absentee,Constitutional Amendment 2,,,No,41
+Gasconade,Central Poll,Constitutional Amendment 2,,,Yes,1
+Gasconade,Central Poll,Constitutional Amendment 2,,,No,0
+Gasconade,Provisional,Constitutional Amendment 2,,,Yes,0
+Gasconade,Provisional,Constitutional Amendment 2,,,No,0
+Gasconade,Federal,Constitutional Amendment 2,,,Yes,0
+Gasconade,Federal,Constitutional Amendment 2,,,No,0
+Gasconade,Bland/Canaan,Constitutional Amendment 4,,,Yes,62
+Gasconade,Bland/Canaan,Constitutional Amendment 4,,,No,271
+Gasconade,Boulware,Constitutional Amendment 4,,,Yes,39
+Gasconade,Boulware,Constitutional Amendment 4,,,No,143
+Gasconade,Drake,Constitutional Amendment 4,,,Yes,41
+Gasconade,Drake,Constitutional Amendment 4,,,No,126
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 4,,,Yes,14
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 4,,,No,95
+Gasconade,Hermann 1,Constitutional Amendment 4,,,Yes,54
+Gasconade,Hermann 1,Constitutional Amendment 4,,,No,265
+Gasconade,Hermann 2,Constitutional Amendment 4,,,Yes,39
+Gasconade,Hermann 2,Constitutional Amendment 4,,,No,194
+Gasconade,Little Berger,Constitutional Amendment 4,,,Yes,85
+Gasconade,Little Berger,Constitutional Amendment 4,,,No,349
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 4,,,Yes,14
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 4,,,No,91
+Gasconade,Owensville 1,Constitutional Amendment 4,,,Yes,49
+Gasconade,Owensville 1,Constitutional Amendment 4,,,No,212
+Gasconade,Owensville 2,Constitutional Amendment 4,,,Yes,45
+Gasconade,Owensville 2,Constitutional Amendment 4,,,No,167
+Gasconade,Redbird,Constitutional Amendment 4,,,Yes,29
+Gasconade,Redbird,Constitutional Amendment 4,,,No,101
+Gasconade,Rosebud,Constitutional Amendment 4,,,Yes,19
+Gasconade,Rosebud,Constitutional Amendment 4,,,No,57
+Gasconade,Rural Canaan,Constitutional Amendment 4,,,Yes,87
+Gasconade,Rural Canaan,Constitutional Amendment 4,,,No,469
+Gasconade,Swiss,Constitutional Amendment 4,,,Yes,49
+Gasconade,Swiss,Constitutional Amendment 4,,,No,145
+Gasconade,Tayloe,Constitutional Amendment 4,,,Yes,42
+Gasconade,Tayloe,Constitutional Amendment 4,,,No,162
+Gasconade,Third Creek,Constitutional Amendment 4,,,Yes,54
+Gasconade,Third Creek,Constitutional Amendment 4,,,No,145
+Gasconade,Absentee,Constitutional Amendment 4,,,Yes,39
+Gasconade,Absentee,Constitutional Amendment 4,,,No,149
+Gasconade,Central Poll,Constitutional Amendment 4,,,Yes,0
+Gasconade,Central Poll,Constitutional Amendment 4,,,No,1
+Gasconade,Provisional,Constitutional Amendment 4,,,Yes,0
+Gasconade,Provisional,Constitutional Amendment 4,,,No,0
+Gasconade,Federal,Constitutional Amendment 4,,,Yes,0
+Gasconade,Federal,Constitutional Amendment 4,,,No,0
+Gasconade,Bland/Canaan,Constitutional Amendment 5,,,Yes,36
+Gasconade,Bland/Canaan,Constitutional Amendment 5,,,No,297
+Gasconade,Boulware,Constitutional Amendment 5,,,Yes,24
+Gasconade,Boulware,Constitutional Amendment 5,,,No,159
+Gasconade,Drake,Constitutional Amendment 5,,,Yes,28
+Gasconade,Drake,Constitutional Amendment 5,,,No,140
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 5,,,Yes,11
+Gasconade,Gasconade/Stolpe,Constitutional Amendment 5,,,No,97
+Gasconade,Hermann 1,Constitutional Amendment 5,,,Yes,50
+Gasconade,Hermann 1,Constitutional Amendment 5,,,No,267
+Gasconade,Hermann 2,Constitutional Amendment 5,,,Yes,22
+Gasconade,Hermann 2,Constitutional Amendment 5,,,No,210
+Gasconade,Little Berger,Constitutional Amendment 5,,,Yes,58
+Gasconade,Little Berger,Constitutional Amendment 5,,,No,378
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 5,,,Yes,15
+Gasconade,Morrison/Rural Morrison,Constitutional Amendment 5,,,No,90
+Gasconade,Owensville 1,Constitutional Amendment 5,,,Yes,36
+Gasconade,Owensville 1,Constitutional Amendment 5,,,No,226
+Gasconade,Owensville 2,Constitutional Amendment 5,,,Yes,29
+Gasconade,Owensville 2,Constitutional Amendment 5,,,No,180
+Gasconade,Redbird,Constitutional Amendment 5,,,Yes,14
+Gasconade,Redbird,Constitutional Amendment 5,,,No,115
+Gasconade,Rosebud,Constitutional Amendment 5,,,Yes,16
+Gasconade,Rosebud,Constitutional Amendment 5,,,No,59
+Gasconade,Rural Canaan,Constitutional Amendment 5,,,Yes,38
+Gasconade,Rural Canaan,Constitutional Amendment 5,,,No,519
+Gasconade,Swiss,Constitutional Amendment 5,,,Yes,24
+Gasconade,Swiss,Constitutional Amendment 5,,,No,171
+Gasconade,Tayloe,Constitutional Amendment 5,,,Yes,25
+Gasconade,Tayloe,Constitutional Amendment 5,,,No,180
+Gasconade,Third Creek,Constitutional Amendment 5,,,Yes,40
+Gasconade,Third Creek,Constitutional Amendment 5,,,No,160
+Gasconade,Absentee,Constitutional Amendment 5,,,Yes,23
+Gasconade,Absentee,Constitutional Amendment 5,,,No,167
+Gasconade,Central Poll,Constitutional Amendment 5,,,Yes,0
+Gasconade,Central Poll,Constitutional Amendment 5,,,No,1
+Gasconade,Provisional,Constitutional Amendment 5,,,Yes,0
+Gasconade,Provisional,Constitutional Amendment 5,,,No,0
+Gasconade,Federal,Constitutional Amendment 5,,,Yes,0
+Gasconade,Federal,Constitutional Amendment 5,,,No,0
+Gasconade,Bland/Canaan,City of Bland Question,,,Yes,33
+Gasconade,Bland/Canaan,City of Bland Question,,,No,30
+Gasconade,Absentee,City of Bland Question,,,Yes,1
+Gasconade,Absentee,City of Bland Question,,,No,1
+Gasconade,Central Poll,City of Bland Question,,,Yes,0
+Gasconade,Central Poll,City of Bland Question,,,No,0
+Gasconade,Provisional,City of Bland Question,,,Yes,0
+Gasconade,Provisional,City of Bland Question,,,No,0
+Gasconade,Federal,City of Bland Question,,,Yes,0
+Gasconade,Federal,City of Bland Question,,,No,0
+Gasconade,Morrison/Rural Morrison,Osage County R-II School District Proposition T,,,Yes,3
+Gasconade,Morrison/Rural Morrison,Osage County R-II School District Proposition T,,,No,0
+Gasconade,Third Creek,Osage County R-II School District Proposition T,,,Yes,0
+Gasconade,Third Creek,Osage County R-II School District Proposition T,,,No,2
+Gasconade,Absentee,Osage County R-II School District Proposition T,,,Yes,0
+Gasconade,Absentee,Osage County R-II School District Proposition T,,,No,0
+Gasconade,Central Poll,Osage County R-II School District Proposition T,,,Yes,0
+Gasconade,Central Poll,Osage County R-II School District Proposition T,,,No,0
+Gasconade,Provisional,Osage County R-II School District Proposition T,,,Yes,0
+Gasconade,Provisional,Osage County R-II School District Proposition T,,,No,0
+Gasconade,Federal,Osage County R-II School District Proposition T,,,Yes,0
+Gasconade,Federal,Osage County R-II School District Proposition T,,,No,0

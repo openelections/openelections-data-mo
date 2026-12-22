@@ -1,0 +1,415 @@
+county,precinct,office,district,party,candidate,votes
+Douglas,AMERICAN LEGION,State Auditor,,REP,Scott Fitzpatrick,205
+Douglas,AMERICAN LEGION,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,27
+Douglas,AVA COMMUNITY CENTER,State Auditor,,REP,Scott Fitzpatrick,234
+Douglas,AVA COMMUNITY CENTER,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,43
+Douglas,STAR CHAPEL CHURCH,State Auditor,,REP,Scott Fitzpatrick,130
+Douglas,STAR CHAPEL CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Douglas,BETHANY BAPTIST CHURCH,State Auditor,,REP,Scott Fitzpatrick,91
+Douglas,BETHANY BAPTIST CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,18
+Douglas,VANZANT COMMUNITY BUILDING,State Auditor,,REP,Scott Fitzpatrick,92
+Douglas,VANZANT COMMUNITY BUILDING,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,11
+Douglas,GOODHOPE NAZARENE CHURCH,State Auditor,,REP,Scott Fitzpatrick,211
+Douglas,GOODHOPE NAZARENE CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,33
+Douglas,BRUSHYKNOB CHURCH,State Auditor,,REP,Scott Fitzpatrick,135
+Douglas,BRUSHYKNOB CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,41
+Douglas,PLEASANT HOME CHURCH,State Auditor,,REP,Scott Fitzpatrick,99
+Douglas,PLEASANT HOME CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Douglas,GENTRY CHURCH,State Auditor,,REP,Scott Fitzpatrick,113
+Douglas,GENTRY CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,15
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State Auditor,,REP,Scott Fitzpatrick,95
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Douglas,EASTERN DOUGLAS COUNTY,State Auditor,,REP,Scott Fitzpatrick,71
+Douglas,EASTERN DOUGLAS COUNTY,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,13
+Douglas,HIGHWAY NAZARENE CHURCH,State Auditor,,REP,Scott Fitzpatrick,123
+Douglas,HIGHWAY NAZARENE CHURCH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,13
+Douglas,SQUIRES COMMUNITY BUILDING,State Auditor,,REP,Scott Fitzpatrick,203
+Douglas,SQUIRES COMMUNITY BUILDING,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,41
+Douglas,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,194
+Douglas,ABSENTEE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Douglas,AMERICAN LEGION,U.S. House,8,REP,Jason T. Smith,227
+Douglas,AMERICAN LEGION,U.S. House,8,REP,Gordon Heslop,20
+Douglas,AVA COMMUNITY CENTER,U.S. House,8,REP,Jason T. Smith,260
+Douglas,AVA COMMUNITY CENTER,U.S. House,8,REP,Gordon Heslop,45
+Douglas,STAR CHAPEL CHURCH,U.S. House,8,REP,Jason T. Smith,142
+Douglas,STAR CHAPEL CHURCH,U.S. House,8,REP,Gordon Heslop,19
+Douglas,BETHANY BAPTIST CHURCH,U.S. House,8,REP,Jason T. Smith,105
+Douglas,BETHANY BAPTIST CHURCH,U.S. House,8,REP,Gordon Heslop,19
+Douglas,VANZANT COMMUNITY BUILDING,U.S. House,8,REP,Jason T. Smith,99
+Douglas,VANZANT COMMUNITY BUILDING,U.S. House,8,REP,Gordon Heslop,15
+Douglas,GOODHOPE NAZARENE CHURCH,U.S. House,8,REP,Jason T. Smith,222
+Douglas,GOODHOPE NAZARENE CHURCH,U.S. House,8,REP,Gordon Heslop,42
+Douglas,BRUSHYKNOB CHURCH,U.S. House,8,REP,Jason T. Smith,155
+Douglas,BRUSHYKNOB CHURCH,U.S. House,8,REP,Gordon Heslop,32
+Douglas,PLEASANT HOME CHURCH,U.S. House,8,REP,Jason T. Smith,108
+Douglas,PLEASANT HOME CHURCH,U.S. House,8,REP,Gordon Heslop,14
+Douglas,GENTRY CHURCH,U.S. House,8,REP,Jason T. Smith,115
+Douglas,GENTRY CHURCH,U.S. House,8,REP,Gordon Heslop,19
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,U.S. House,8,REP,Jason T. Smith,104
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,U.S. House,8,REP,Gordon Heslop,18
+Douglas,EASTERN DOUGLAS COUNTY,U.S. House,8,REP,Jason T. Smith,76
+Douglas,EASTERN DOUGLAS COUNTY,U.S. House,8,REP,Gordon Heslop,15
+Douglas,HIGHWAY NAZARENE CHURCH,U.S. House,8,REP,Jason T. Smith,130
+Douglas,HIGHWAY NAZARENE CHURCH,U.S. House,8,REP,Gordon Heslop,14
+Douglas,SQUIRES COMMUNITY BUILDING,U.S. House,8,REP,Jason T. Smith,250
+Douglas,SQUIRES COMMUNITY BUILDING,U.S. House,8,REP,Gordon Heslop,25
+Douglas,ABSENTEE,U.S. House,8,REP,Jason T. Smith,206
+Douglas,ABSENTEE,U.S. House,8,REP,Gordon Heslop,21
+Douglas,VANZANT COMMUNITY BUILDING,State House,141,REP,Melissa Schmidt,54
+Douglas,BRUSHYKNOB CHURCH,State House,141,REP,Melissa Schmidt,99
+Douglas,PLEASANT HOME CHURCH,State House,141,REP,Melissa Schmidt,114
+Douglas,GENTRY CHURCH,State House,141,REP,Melissa Schmidt,126
+Douglas,HIGHWAY NAZARENE CHURCH,State House,141,REP,Melissa Schmidt,133
+Douglas,SQUIRES COMMUNITY BUILDING,State House,141,REP,Melissa Schmidt,0
+Douglas,ABSENTEE,State House,141,REP,Melissa Schmidt,46
+Douglas,AMERICAN LEGION,State House,155,REP,Matthew Overcast,231
+Douglas,AVA COMMUNITY CENTER,State House,155,REP,Matthew Overcast,279
+Douglas,STAR CHAPEL CHURCH,State House,155,REP,Matthew Overcast,138
+Douglas,BETHANY BAPTIST CHURCH,State House,155,REP,Matthew Overcast,106
+Douglas,VANZANT COMMUNITY BUILDING,State House,155,REP,Matthew Overcast,49
+Douglas,GOODHOPE NAZARENE CHURCH,State House,155,REP,Matthew Overcast,249
+Douglas,BRUSHYKNOB CHURCH,State House,155,REP,Matthew Overcast,57
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State House,155,REP,Matthew Overcast,118
+Douglas,EASTERN DOUGLAS COUNTY,State House,155,REP,Matthew Overcast,83
+Douglas,SQUIRES COMMUNITY BUILDING,State House,155,REP,Matthew Overcast,247
+Douglas,ABSENTEE,State House,155,REP,Matthew Overcast,150
+Douglas,AMERICAN LEGION,Associate Circuit Judge,,REP,Christopher S. Hatley,207
+Douglas,AVA COMMUNITY CENTER,Associate Circuit Judge,,REP,Christopher S. Hatley,268
+Douglas,STAR CHAPEL CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,132
+Douglas,BETHANY BAPTIST CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,100
+Douglas,VANZANT COMMUNITY BUILDING,Associate Circuit Judge,,REP,Christopher S. Hatley,102
+Douglas,GOODHOPE NAZARENE CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,231
+Douglas,BRUSHYKNOB CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,147
+Douglas,PLEASANT HOME CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,112
+Douglas,GENTRY CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,122
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,110
+Douglas,EASTERN DOUGLAS COUNTY,Associate Circuit Judge,,REP,Christopher S. Hatley,80
+Douglas,HIGHWAY NAZARENE CHURCH,Associate Circuit Judge,,REP,Christopher S. Hatley,126
+Douglas,SQUIRES COMMUNITY BUILDING,Associate Circuit Judge,,REP,Christopher S. Hatley,221
+Douglas,ABSENTEE,Associate Circuit Judge,,REP,Christopher S. Hatley,185
+Douglas,AMERICAN LEGION,Presiding Commissioner,,REP,Rodney Clouse,228
+Douglas,AVA COMMUNITY CENTER,Presiding Commissioner,,REP,Rodney Clouse,288
+Douglas,STAR CHAPEL CHURCH,Presiding Commissioner,,REP,Rodney Clouse,140
+Douglas,BETHANY BAPTIST CHURCH,Presiding Commissioner,,REP,Rodney Clouse,102
+Douglas,VANZANT COMMUNITY BUILDING,Presiding Commissioner,,REP,Rodney Clouse,101
+Douglas,GOODHOPE NAZARENE CHURCH,Presiding Commissioner,,REP,Rodney Clouse,235
+Douglas,BRUSHYKNOB CHURCH,Presiding Commissioner,,REP,Rodney Clouse,155
+Douglas,PLEASANT HOME CHURCH,Presiding Commissioner,,REP,Rodney Clouse,116
+Douglas,GENTRY CHURCH,Presiding Commissioner,,REP,Rodney Clouse,127
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Presiding Commissioner,,REP,Rodney Clouse,110
+Douglas,EASTERN DOUGLAS COUNTY,Presiding Commissioner,,REP,Rodney Clouse,79
+Douglas,HIGHWAY NAZARENE CHURCH,Presiding Commissioner,,REP,Rodney Clouse,132
+Douglas,SQUIRES COMMUNITY BUILDING,Presiding Commissioner,,REP,Rodney Clouse,243
+Douglas,ABSENTEE,Presiding Commissioner,,REP,Rodney Clouse,217
+Douglas,AMERICAN LEGION,County Clerk,,REP,Karry Davis,237
+Douglas,AVA COMMUNITY CENTER,County Clerk,,REP,Karry Davis,292
+Douglas,STAR CHAPEL CHURCH,County Clerk,,REP,Karry Davis,143
+Douglas,BETHANY BAPTIST CHURCH,County Clerk,,REP,Karry Davis,104
+Douglas,VANZANT COMMUNITY BUILDING,County Clerk,,REP,Karry Davis,103
+Douglas,GOODHOPE NAZARENE CHURCH,County Clerk,,REP,Karry Davis,251
+Douglas,BRUSHYKNOB CHURCH,County Clerk,,REP,Karry Davis,166
+Douglas,PLEASANT HOME CHURCH,County Clerk,,REP,Karry Davis,114
+Douglas,GENTRY CHURCH,County Clerk,,REP,Karry Davis,127
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,County Clerk,,REP,Karry Davis,114
+Douglas,EASTERN DOUGLAS COUNTY,County Clerk,,REP,Karry Davis,84
+Douglas,HIGHWAY NAZARENE CHURCH,County Clerk,,REP,Karry Davis,135
+Douglas,SQUIRES COMMUNITY BUILDING,County Clerk,,REP,Karry Davis,251
+Douglas,ABSENTEE,County Clerk,,REP,Karry Davis,229
+Douglas,AMERICAN LEGION,Circuit Clerk,,REP,Kayla Barnum,232
+Douglas,AVA COMMUNITY CENTER,Circuit Clerk,,REP,Kayla Barnum,287
+Douglas,STAR CHAPEL CHURCH,Circuit Clerk,,REP,Kayla Barnum,138
+Douglas,BETHANY BAPTIST CHURCH,Circuit Clerk,,REP,Kayla Barnum,100
+Douglas,VANZANT COMMUNITY BUILDING,Circuit Clerk,,REP,Kayla Barnum,103
+Douglas,GOODHOPE NAZARENE CHURCH,Circuit Clerk,,REP,Kayla Barnum,246
+Douglas,BRUSHYKNOB CHURCH,Circuit Clerk,,REP,Kayla Barnum,159
+Douglas,PLEASANT HOME CHURCH,Circuit Clerk,,REP,Kayla Barnum,115
+Douglas,GENTRY CHURCH,Circuit Clerk,,REP,Kayla Barnum,125
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Circuit Clerk,,REP,Kayla Barnum,112
+Douglas,EASTERN DOUGLAS COUNTY,Circuit Clerk,,REP,Kayla Barnum,82
+Douglas,HIGHWAY NAZARENE CHURCH,Circuit Clerk,,REP,Kayla Barnum,131
+Douglas,SQUIRES COMMUNITY BUILDING,Circuit Clerk,,REP,Kayla Barnum,246
+Douglas,ABSENTEE,Circuit Clerk,,REP,Kayla Barnum,222
+Douglas,AMERICAN LEGION,Recorder of Deeds,,REP,Jacinda Sheppard,234
+Douglas,AVA COMMUNITY CENTER,Recorder of Deeds,,REP,Jacinda Sheppard,289
+Douglas,STAR CHAPEL CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,137
+Douglas,BETHANY BAPTIST CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,103
+Douglas,VANZANT COMMUNITY BUILDING,Recorder of Deeds,,REP,Jacinda Sheppard,104
+Douglas,GOODHOPE NAZARENE CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,250
+Douglas,BRUSHYKNOB CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,157
+Douglas,PLEASANT HOME CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,115
+Douglas,GENTRY CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,122
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,112
+Douglas,EASTERN DOUGLAS COUNTY,Recorder of Deeds,,REP,Jacinda Sheppard,86
+Douglas,HIGHWAY NAZARENE CHURCH,Recorder of Deeds,,REP,Jacinda Sheppard,131
+Douglas,SQUIRES COMMUNITY BUILDING,Recorder of Deeds,,REP,Jacinda Sheppard,243
+Douglas,ABSENTEE,Recorder of Deeds,,REP,Jacinda Sheppard,222
+Douglas,AMERICAN LEGION,County Treasurer,,REP,Theresa L. Miller,236
+Douglas,AVA COMMUNITY CENTER,County Treasurer,,REP,Theresa L. Miller,288
+Douglas,STAR CHAPEL CHURCH,County Treasurer,,REP,Theresa L. Miller,141
+Douglas,BETHANY BAPTIST CHURCH,County Treasurer,,REP,Theresa L. Miller,100
+Douglas,VANZANT COMMUNITY BUILDING,County Treasurer,,REP,Theresa L. Miller,102
+Douglas,GOODHOPE NAZARENE CHURCH,County Treasurer,,REP,Theresa L. Miller,247
+Douglas,BRUSHYKNOB CHURCH,County Treasurer,,REP,Theresa L. Miller,162
+Douglas,PLEASANT HOME CHURCH,County Treasurer,,REP,Theresa L. Miller,119
+Douglas,GENTRY CHURCH,County Treasurer,,REP,Theresa L. Miller,125
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,County Treasurer,,REP,Theresa L. Miller,114
+Douglas,EASTERN DOUGLAS COUNTY,County Treasurer,,REP,Theresa L. Miller,78
+Douglas,HIGHWAY NAZARENE CHURCH,County Treasurer,,REP,Theresa L. Miller,132
+Douglas,SQUIRES COMMUNITY BUILDING,County Treasurer,,REP,Theresa L. Miller,246
+Douglas,ABSENTEE,County Treasurer,,REP,Theresa L. Miller,219
+Douglas,AMERICAN LEGION,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,223
+Douglas,AVA COMMUNITY CENTER,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,278
+Douglas,STAR CHAPEL CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,138
+Douglas,BETHANY BAPTIST CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,98
+Douglas,VANZANT COMMUNITY BUILDING,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,104
+Douglas,GOODHOPE NAZARENE CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,229
+Douglas,BRUSHYKNOB CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,154
+Douglas,PLEASANT HOME CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,114
+Douglas,GENTRY CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,123
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,110
+Douglas,EASTERN DOUGLAS COUNTY,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,80
+Douglas,HIGHWAY NAZARENE CHURCH,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,130
+Douglas,SQUIRES COMMUNITY BUILDING,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,226
+Douglas,ABSENTEE,Prosecuting Attorney,,REP,Matthew Thomas Weatherman,196
+Douglas,AMERICAN LEGION,Collector of Revenue,,REP,Laura Stillings,242
+Douglas,AVA COMMUNITY CENTER,Collector of Revenue,,REP,Laura Stillings,290
+Douglas,STAR CHAPEL CHURCH,Collector of Revenue,,REP,Laura Stillings,142
+Douglas,BETHANY BAPTIST CHURCH,Collector of Revenue,,REP,Laura Stillings,107
+Douglas,VANZANT COMMUNITY BUILDING,Collector of Revenue,,REP,Laura Stillings,106
+Douglas,GOODHOPE NAZARENE CHURCH,Collector of Revenue,,REP,Laura Stillings,257
+Douglas,BRUSHYKNOB CHURCH,Collector of Revenue,,REP,Laura Stillings,172
+Douglas,PLEASANT HOME CHURCH,Collector of Revenue,,REP,Laura Stillings,118
+Douglas,GENTRY CHURCH,Collector of Revenue,,REP,Laura Stillings,128
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Collector of Revenue,,REP,Laura Stillings,118
+Douglas,EASTERN DOUGLAS COUNTY,Collector of Revenue,,REP,Laura Stillings,86
+Douglas,HIGHWAY NAZARENE CHURCH,Collector of Revenue,,REP,Laura Stillings,137
+Douglas,SQUIRES COMMUNITY BUILDING,Collector of Revenue,,REP,Laura Stillings,254
+Douglas,ABSENTEE,Collector of Revenue,,REP,Laura Stillings,228
+Douglas,AMERICAN LEGION,State Auditor,,DEM,Quentin Wilson,18
+Douglas,AMERICAN LEGION,State Auditor,,DEM,Gregory Upchurch,10
+Douglas,AVA COMMUNITY CENTER,State Auditor,,DEM,Quentin Wilson,33
+Douglas,AVA COMMUNITY CENTER,State Auditor,,DEM,Gregory Upchurch,19
+Douglas,STAR CHAPEL CHURCH,State Auditor,,DEM,Quentin Wilson,9
+Douglas,STAR CHAPEL CHURCH,State Auditor,,DEM,Gregory Upchurch,14
+Douglas,BETHANY BAPTIST CHURCH,State Auditor,,DEM,Quentin Wilson,2
+Douglas,BETHANY BAPTIST CHURCH,State Auditor,,DEM,Gregory Upchurch,3
+Douglas,VANZANT COMMUNITY BUILDING,State Auditor,,DEM,Quentin Wilson,3
+Douglas,VANZANT COMMUNITY BUILDING,State Auditor,,DEM,Gregory Upchurch,4
+Douglas,GOODHOPE NAZARENE CHURCH,State Auditor,,DEM,Quentin Wilson,8
+Douglas,GOODHOPE NAZARENE CHURCH,State Auditor,,DEM,Gregory Upchurch,9
+Douglas,BRUSHYKNOB CHURCH,State Auditor,,DEM,Quentin Wilson,21
+Douglas,BRUSHYKNOB CHURCH,State Auditor,,DEM,Gregory Upchurch,7
+Douglas,PLEASANT HOME CHURCH,State Auditor,,DEM,Quentin Wilson,7
+Douglas,PLEASANT HOME CHURCH,State Auditor,,DEM,Gregory Upchurch,7
+Douglas,GENTRY CHURCH,State Auditor,,DEM,Quentin Wilson,10
+Douglas,GENTRY CHURCH,State Auditor,,DEM,Gregory Upchurch,7
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State Auditor,,DEM,Quentin Wilson,10
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State Auditor,,DEM,Gregory Upchurch,4
+Douglas,EASTERN DOUGLAS COUNTY,State Auditor,,DEM,Quentin Wilson,10
+Douglas,EASTERN DOUGLAS COUNTY,State Auditor,,DEM,Gregory Upchurch,3
+Douglas,HIGHWAY NAZARENE CHURCH,State Auditor,,DEM,Quentin Wilson,4
+Douglas,HIGHWAY NAZARENE CHURCH,State Auditor,,DEM,Gregory Upchurch,6
+Douglas,SQUIRES COMMUNITY BUILDING,State Auditor,,DEM,Quentin Wilson,9
+Douglas,SQUIRES COMMUNITY BUILDING,State Auditor,,DEM,Gregory Upchurch,7
+Douglas,ABSENTEE,State Auditor,,DEM,Quentin Wilson,27
+Douglas,ABSENTEE,State Auditor,,DEM,Gregory Upchurch,18
+Douglas,AMERICAN LEGION,U.S. House,8,DEM,Chris Reichard,12
+Douglas,AMERICAN LEGION,U.S. House,8,DEM,Frank A. Barnitz,15
+Douglas,AVA COMMUNITY CENTER,U.S. House,8,DEM,Chris Reichard,33
+Douglas,AVA COMMUNITY CENTER,U.S. House,8,DEM,Frank A. Barnitz,19
+Douglas,STAR CHAPEL CHURCH,U.S. House,8,DEM,Chris Reichard,14
+Douglas,STAR CHAPEL CHURCH,U.S. House,8,DEM,Frank A. Barnitz,8
+Douglas,BETHANY BAPTIST CHURCH,U.S. House,8,DEM,Chris Reichard,5
+Douglas,BETHANY BAPTIST CHURCH,U.S. House,8,DEM,Frank A. Barnitz,1
+Douglas,VANZANT COMMUNITY BUILDING,U.S. House,8,DEM,Chris Reichard,4
+Douglas,VANZANT COMMUNITY BUILDING,U.S. House,8,DEM,Frank A. Barnitz,5
+Douglas,GOODHOPE NAZARENE CHURCH,U.S. House,8,DEM,Chris Reichard,10
+Douglas,GOODHOPE NAZARENE CHURCH,U.S. House,8,DEM,Frank A. Barnitz,9
+Douglas,BRUSHYKNOB CHURCH,U.S. House,8,DEM,Chris Reichard,15
+Douglas,BRUSHYKNOB CHURCH,U.S. House,8,DEM,Frank A. Barnitz,14
+Douglas,PLEASANT HOME CHURCH,U.S. House,8,DEM,Chris Reichard,4
+Douglas,PLEASANT HOME CHURCH,U.S. House,8,DEM,Frank A. Barnitz,11
+Douglas,GENTRY CHURCH,U.S. House,8,DEM,Chris Reichard,10
+Douglas,GENTRY CHURCH,U.S. House,8,DEM,Frank A. Barnitz,6
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,U.S. House,8,DEM,Chris Reichard,6
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,U.S. House,8,DEM,Frank A. Barnitz,9
+Douglas,EASTERN DOUGLAS COUNTY,U.S. House,8,DEM,Chris Reichard,5
+Douglas,EASTERN DOUGLAS COUNTY,U.S. House,8,DEM,Frank A. Barnitz,8
+Douglas,HIGHWAY NAZARENE CHURCH,U.S. House,8,DEM,Chris Reichard,5
+Douglas,HIGHWAY NAZARENE CHURCH,U.S. House,8,DEM,Frank A. Barnitz,5
+Douglas,SQUIRES COMMUNITY BUILDING,U.S. House,8,DEM,Chris Reichard,8
+Douglas,SQUIRES COMMUNITY BUILDING,U.S. House,8,DEM,Frank A. Barnitz,8
+Douglas,ABSENTEE,U.S. House,8,DEM,Chris Reichard,30
+Douglas,ABSENTEE,U.S. House,8,DEM,Frank A. Barnitz,15
+Douglas,VANZANT COMMUNITY BUILDING,State House,141,DEM,Darrel (Mike) Swofford,4
+Douglas,BRUSHYKNOB CHURCH,State House,141,DEM,Darrel (Mike) Swofford,9
+Douglas,PLEASANT HOME CHURCH,State House,141,DEM,Darrel (Mike) Swofford,16
+Douglas,GENTRY CHURCH,State House,141,DEM,Darrel (Mike) Swofford,16
+Douglas,HIGHWAY NAZARENE CHURCH,State House,141,DEM,Darrel (Mike) Swofford,9
+Douglas,SQUIRES COMMUNITY BUILDING,State House,141,DEM,Darrel (Mike) Swofford,0
+Douglas,ABSENTEE,State House,141,DEM,Darrel (Mike) Swofford,14
+Douglas,AMERICAN LEGION,State House,155,DEM,Joshua Berzins,25
+Douglas,AVA COMMUNITY CENTER,State House,155,DEM,Joshua Berzins,55
+Douglas,STAR CHAPEL CHURCH,State House,155,DEM,Joshua Berzins,26
+Douglas,BETHANY BAPTIST CHURCH,State House,155,DEM,Joshua Berzins,4
+Douglas,VANZANT COMMUNITY BUILDING,State House,155,DEM,Joshua Berzins,3
+Douglas,GOODHOPE NAZARENE CHURCH,State House,155,DEM,Joshua Berzins,19
+Douglas,BRUSHYKNOB CHURCH,State House,155,DEM,Joshua Berzins,16
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State House,155,DEM,Joshua Berzins,13
+Douglas,EASTERN DOUGLAS COUNTY,State House,155,DEM,Joshua Berzins,10
+Douglas,SQUIRES COMMUNITY BUILDING,State House,155,DEM,Joshua Berzins,14
+Douglas,ABSENTEE,State House,155,DEM,Joshua Berzins,30
+Douglas,AMERICAN LEGION,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,24
+Douglas,AVA COMMUNITY CENTER,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,53
+Douglas,STAR CHAPEL CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,24
+Douglas,BETHANY BAPTIST CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,4
+Douglas,VANZANT COMMUNITY BUILDING,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,7
+Douglas,GOODHOPE NAZARENE CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,16
+Douglas,BRUSHYKNOB CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,25
+Douglas,PLEASANT HOME CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,16
+Douglas,GENTRY CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,17
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,12
+Douglas,EASTERN DOUGLAS COUNTY,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,11
+Douglas,HIGHWAY NAZARENE CHURCH,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,8
+Douglas,SQUIRES COMMUNITY BUILDING,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,13
+Douglas,ABSENTEE,Presiding Commissioner,,DEM,Gerald (Jerry) Cass,42
+Douglas,AMERICAN LEGION,State Auditor,,LIB,Dustin Coffell,1
+Douglas,AVA COMMUNITY CENTER,State Auditor,,LIB,Dustin Coffell,0
+Douglas,STAR CHAPEL CHURCH,State Auditor,,LIB,Dustin Coffell,1
+Douglas,BETHANY BAPTIST CHURCH,State Auditor,,LIB,Dustin Coffell,3
+Douglas,VANZANT COMMUNITY BUILDING,State Auditor,,LIB,Dustin Coffell,0
+Douglas,GOODHOPE NAZARENE CHURCH,State Auditor,,LIB,Dustin Coffell,4
+Douglas,BRUSHYKNOB CHURCH,State Auditor,,LIB,Dustin Coffell,0
+Douglas,PLEASANT HOME CHURCH,State Auditor,,LIB,Dustin Coffell,0
+Douglas,GENTRY CHURCH,State Auditor,,LIB,Dustin Coffell,0
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,State Auditor,,LIB,Dustin Coffell,3
+Douglas,EASTERN DOUGLAS COUNTY,State Auditor,,LIB,Dustin Coffell,0
+Douglas,HIGHWAY NAZARENE CHURCH,State Auditor,,LIB,Dustin Coffell,2
+Douglas,SQUIRES COMMUNITY BUILDING,State Auditor,,LIB,Dustin Coffell,0
+Douglas,ABSENTEE,State Auditor,,LIB,Dustin Coffell,0
+Douglas,AMERICAN LEGION,U.S. House,8,LIB,Rebecca Sharpe Lombard,2
+Douglas,AVA COMMUNITY CENTER,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,STAR CHAPEL CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,1
+Douglas,BETHANY BAPTIST CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,2
+Douglas,VANZANT COMMUNITY BUILDING,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,GOODHOPE NAZARENE CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,4
+Douglas,BRUSHYKNOB CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,PLEASANT HOME CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,GENTRY CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,3
+Douglas,EASTERN DOUGLAS COUNTY,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,HIGHWAY NAZARENE CHURCH,U.S. House,8,LIB,Rebecca Sharpe Lombard,3
+Douglas,SQUIRES COMMUNITY BUILDING,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,ABSENTEE,U.S. House,8,LIB,Rebecca Sharpe Lombard,0
+Douglas,AMERICAN LEGION,Constitutional Amendment 1,,,Yes,231
+Douglas,AMERICAN LEGION,Constitutional Amendment 1,,,No,84
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 1,,,Yes,284
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 1,,,No,105
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 1,,,Yes,150
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 1,,,No,61
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 1,,,Yes,89
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 1,,,No,58
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 1,,,Yes,89
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 1,,,No,47
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 1,,,Yes,214
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 1,,,No,120
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 1,,,Yes,155
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 1,,,No,90
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 1,,,Yes,106
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 1,,,No,47
+Douglas,GENTRY CHURCH,Constitutional Amendment 1,,,Yes,115
+Douglas,GENTRY CHURCH,Constitutional Amendment 1,,,No,55
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 1,,,Yes,113
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 1,,,No,56
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 1,,,Yes,67
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 1,,,No,39
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 1,,,Yes,113
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 1,,,No,58
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 1,,,Yes,228
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 1,,,No,96
+Douglas,ABSENTEE,Constitutional Amendment 1,,,Yes,212
+Douglas,ABSENTEE,Constitutional Amendment 1,,,No,87
+Douglas,AMERICAN LEGION,Constitutional Amendment 2,,,Yes,234
+Douglas,AMERICAN LEGION,Constitutional Amendment 2,,,No,78
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 2,,,Yes,290
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 2,,,No,95
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 2,,,Yes,154
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 2,,,No,55
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 2,,,Yes,105
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 2,,,No,42
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 2,,,Yes,93
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 2,,,No,38
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 2,,,Yes,240
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 2,,,No,80
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 2,,,Yes,172
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 2,,,No,67
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 2,,,Yes,114
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 2,,,No,38
+Douglas,GENTRY CHURCH,Constitutional Amendment 2,,,Yes,136
+Douglas,GENTRY CHURCH,Constitutional Amendment 2,,,No,30
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 2,,,Yes,115
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 2,,,No,50
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 2,,,Yes,65
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 2,,,No,43
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 2,,,Yes,131
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 2,,,No,41
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 2,,,Yes,237
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 2,,,No,82
+Douglas,ABSENTEE,Constitutional Amendment 2,,,Yes,233
+Douglas,ABSENTEE,Constitutional Amendment 2,,,No,61
+Douglas,AMERICAN LEGION,Constitutional Amendment 4,,,Yes,86
+Douglas,AMERICAN LEGION,Constitutional Amendment 4,,,No,233
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 4,,,Yes,126
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 4,,,No,268
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 4,,,Yes,73
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 4,,,No,142
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 4,,,Yes,57
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 4,,,No,94
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 4,,,Yes,42
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 4,,,No,96
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 4,,,Yes,141
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 4,,,No,196
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 4,,,Yes,97
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 4,,,No,148
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 4,,,Yes,35
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 4,,,No,121
+Douglas,GENTRY CHURCH,Constitutional Amendment 4,,,Yes,73
+Douglas,GENTRY CHURCH,Constitutional Amendment 4,,,No,98
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 4,,,Yes,52
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 4,,,No,117
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 4,,,Yes,27
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 4,,,No,79
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 4,,,Yes,69
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 4,,,No,102
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 4,,,Yes,145
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 4,,,No,183
+Douglas,ABSENTEE,Constitutional Amendment 4,,,Yes,117
+Douglas,ABSENTEE,Constitutional Amendment 4,,,No,185
+Douglas,AMERICAN LEGION,Constitutional Amendment 5,,,Yes,38
+Douglas,AMERICAN LEGION,Constitutional Amendment 5,,,No,279
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 5,,,Yes,62
+Douglas,AVA COMMUNITY CENTER,Constitutional Amendment 5,,,No,331
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 5,,,Yes,24
+Douglas,STAR CHAPEL CHURCH,Constitutional Amendment 5,,,No,192
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 5,,,Yes,29
+Douglas,BETHANY BAPTIST CHURCH,Constitutional Amendment 5,,,No,122
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 5,,,Yes,17
+Douglas,VANZANT COMMUNITY BUILDING,Constitutional Amendment 5,,,No,121
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 5,,,Yes,70
+Douglas,GOODHOPE NAZARENE CHURCH,Constitutional Amendment 5,,,No,269
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 5,,,Yes,48
+Douglas,BRUSHYKNOB CHURCH,Constitutional Amendment 5,,,No,198
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 5,,,Yes,18
+Douglas,PLEASANT HOME CHURCH,Constitutional Amendment 5,,,No,139
+Douglas,GENTRY CHURCH,Constitutional Amendment 5,,,Yes,19
+Douglas,GENTRY CHURCH,Constitutional Amendment 5,,,No,150
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 5,,,Yes,44
+Douglas,PLEASANT RIDGE SOUTHERN BAPTIST CHURCH,Constitutional Amendment 5,,,No,125
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 5,,,Yes,16
+Douglas,EASTERN DOUGLAS COUNTY,Constitutional Amendment 5,,,No,90
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 5,,,Yes,43
+Douglas,HIGHWAY NAZARENE CHURCH,Constitutional Amendment 5,,,No,126
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 5,,,Yes,57
+Douglas,SQUIRES COMMUNITY BUILDING,Constitutional Amendment 5,,,No,274
+Douglas,ABSENTEE,Constitutional Amendment 5,,,Yes,46
+Douglas,ABSENTEE,Constitutional Amendment 5,,,No,258

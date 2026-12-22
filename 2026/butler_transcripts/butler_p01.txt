@@ -1,0 +1,30 @@
+TURNOUT
+Brosely	697	179
+Cane Creek/Moark	2401	730
+Fisk	657	171
+Hendrickson	760	227
+Hillview	1414	376
+Kinyon	1475	405
+Lake Road	1487	340
+Neelyville	589	137
+Oak Brier	358	134
+Oak Grove	2139	576
+Poplar Bluff-Wd.1	1513	208
+Poplar Bluff-Wd.2	1771	406
+Poplar Bluff-Wd.3	1173	117
+Poplar Bluff-Wd.4	2077	602
+Poplar Bluff-Wd.5	1464	273
+Qulin/Oglesville/Fagus	899	219
+Rombauer	0	0
+Sale Barn	846	178
+Twin Springs	2252	607
+Walton Chapel	342	145
+Wappapello	975	289
+Absentee	0	546
+Central Poll	0	60
+Provisional	0	0
+Federal	0	0
+Cumulative	0	1
+Cumulative - Total	0	1
+County - Total	25289	6926
+TOTAL	25289	6925

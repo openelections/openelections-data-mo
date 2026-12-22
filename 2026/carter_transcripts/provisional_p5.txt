@@ -1,0 +1,14 @@
+RACE	Collector of Revenue (DEM)	0
+CAND	Lisa Rodgers	0
+WRITEIN	0
+RACE	Treasurer (REP)	3
+CAND	Velvet Ricker	3
+WRITEIN	0
+RACE	East Carter County R-II School District Proposition Keeping Redbirds Strong	6
+CAND	YES	2
+CAND	NO	4
+WRITEIN	0
+RACE	Constitutional Amendment 1	7
+CAND	YES	5
+CAND	NO	2
+WRITEIN	0

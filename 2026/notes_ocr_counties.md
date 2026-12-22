@@ -463,3 +463,230 @@ gated on the 4 external test groups + image/text spot verification.
   accepted as a source-vs-SOS convention difference; printed values kept.
 - The certified county file itself is a first-class deliverable
   (20261103__mo__general__county.csv), written by scrape_county_results.py.
+
+# 2026-12-21 — VISION-transcribed batch: Atchison, Dade, Ozark, Putnam, Ripley — DONE
+
+Five image-only PDFs parsed by rendering pages (pdftoppm -r 200, sips -r 270
+for the two rotated SOVC counties), transcribing every page visually into
+2026/<county>_transcripts/pNN.txt (TITLE/CANDS/rows TSV; new shared walker
+2026/parse_transcript_common.py), then thin county parsers
+2026/parse_primary_<county>.py -> finalize() (certified _reconcile_names +
+crosscheck) + parse_primary_gates.gates + 4 test groups. All 5 GREEN.
+
+- Atchison (1 page): county matrix, candidate rows x precinct columns
+  [TARKIO, ROCK PORT, FAIRFAX, WESTBORO, ABSENTEE]. 160 rows / 5 precincts /
+  15 contests; crosscheck 0 (25 certified keys), tests OK. Local offices
+  (ACJ Brett Hurst, PresComm Curtis Livengood, County Clerk SUSETTE M.
+  TAYLOR, Circuit Clerk Thyra (Davis) Beckman, Recorder Eliza Beasing,
+  Treasurer Tasha Zach, Collector Diane Livengood) kept as [?]. The page
+  prints 'GERALD (JERRY) WISTRAND FR.' and 'JUDY MCEECE'; renamed to the
+  certified spellings (Wistrand Jr./McNeece) via a parser RENAME map.
+- Dade (Dominion SOVC, 21 pages, rotated; sips -r 270): 5 precinct banners
+  (ARCOLA LIONS CLUB, DADEVILLE COMMUNITY BUILDING, EVERETON COMMUNITY
+  BUILDING, LOCKWOOD AMERICAN LEGION, GREENFIELD ELEMENTARY) + ABSENTEE
+  block riding the county Total rows. 228 rows / 6 precincts / 21 contests;
+  crosscheck 0 (30 keys), tests OK. Printed 'HARTZELL GRAY III' ->
+  certified 'Hartzell Gray 3rd' via _reconcile_names. Last page
+  (p21) is a district-restricted school question, 'STOCKTON R-I PROPOSITION
+  STUDENTS FIRST' (Yes/No), printed only for ARCOLA/DADEVILLE/ABSENTEE —
+  kept as [?]. No write-ins printed.
+- Ozark (Dominion Precinct Summary, 20 pages = 10 sections x 2 pages, NOT
+  rotated): precincts BARREN FORK, BIG CREE, THORNFIELD, BRIDGES, BAYOU,
+  DAWT, LICK CREEK, PONTIAC, RICHLAND + ABSENTEE. Every VOTES box sum ==
+  Total Votes (~190 boxes); 310 rows / 10 precincts / 19 contests;
+  crosscheck 0 (20 keys), tests OK. ABSENTEE section's turnout prints
+  '0 / 249 / N/A' (transcript TURNOUT 0 249 N/A). Amendment 3 not on the
+  ballot (1/2/4/5 only).
+- Putnam (Dominion SOVC, 19 pages, rotated): 8 precincts (UNION NE,
+  UNION SW, LINCOLN, LIBERTY, GRANT, ELM, MEDICINE, YORK) + ABSENTEE
+  (rides Total/Absentee row — no ABSENTEE block digits). 342 rows /
+  9 precincts / 19 contests; crosscheck 0 (31 keys), tests OK. quirks:
+  (a) scan page order scrambled — printed 'Page 11/19' is PDF p16 (after
+  printed 12-16); NOTE lines in the transcripts record it. (b) titles wrap
+  across multiple bare lines ('STATE REPRESENTATIVE'/'DISTRICT 3'/'(
+  DEMOCRATIC PARTY)') — read_pages folds bare continuation lines into the
+  open TITLE; 'Jurisdiction Wide' bare banner lines skipped. (c) local:
+  ACJ Anthony Horvath, PresComm Munden/Pearson/Altiser, Clerk Brooks,
+  Circuit Clerk Ream, Recorder 'DOTTSIE WOOD' (office prints RECORDER not
+  RECORDER OF DEEDS).
+- Ripley (Dominion Precinct Summary, 21 pages = 7 sections x 3 pages, NOT
+  rotated): ST. BENEDICT, CORNER CAFE, ELLIOTT'S COMMUNITY CENTER,
+  J AND N FARMS, GATEWOOD SCHOOL, PILGRIMS REST CHURCH + ABSENTEE.
+  274 rows / 7 precincts / 26 contests; crosscheck 0 (21 keys), tests OK.
+  128 sum-verified boxes. CIRCUIT JUDGE CIRCUIT 36 -> certified
+  ('Circuit Judge','36'). Local extras [?]: ACJ Devin S Kirby, PresComm
+  Jesse Roy, County Clerk Michael A. Williams, Clerk of the Circuit Court
+  Ruth Austin, Recorder of Deeds Christi Kirby 750 vs 'DONNIE JOHNSON, JR.' 209
+  (St. Benedict), Treasurer Terry L Slayton, Collector of Revenue Marcia Tackett,
+  Public Administrator Shalee Padilla, Pros Attorney (DEM) Matt Michel,
+  DONIPHAN TWP COMMITTEEMAN (Collins vs Jerry "Shaky" Lynxwiler, printed
+  only in St. Benedict + Absentee). District-restricted: RIPLEY COUNTY FPD
+  DIRECTORS (Vote For 5: Aldrich/Dasch (BO)/Shepard/Pigg/Griffin) and
+  RIPLEY COUNTY FPD ESTABLISH A FIRE PROTECTION DISTRICT (Yes/No, covers
+  all precincts incl. all-zero Corner Cafe), plus EAST CARTER CO. R-II
+  PROPOSITION KEEPING REDBIRDS STRONG (Corner Cafe + Absentee only).
+
+Method/per-op notes for future batches:
+- Concurrent transcription agents MUST use per-county zoom filenames in
+  /tmp — shared /tmp/zoom.png collided between the Dade and Putnam agents
+  (each noticed the foreign page and re-zoomed with unique names; gate
+  sums proved no contaminated digits leaked into either transcript).
+- Absentee precincts always emitted as "Absentee" (poll banners kept as
+  printed, uppercase).
+- Certified-file spellings win for certified keys (_reconcile_names by
+  difflib on lowercase candidate keys, threshold ok for Wistrand III -> Jr,
+  Gray III -> 3rd, Mceece -> McNeece).
+
+# Gasconade / Douglas / Perry (vision transcription, Dec 21) — DONE
+Three counties done WITHOUT any OCR service, by reading rendered page images
+(pdftoppm -r 200/300 PNGs read visually by Claude) and hand-transcribing to
+`2026/<county>_transcripts/pNN.txt` (TSV: TITLE/CANDS/rows/TOTAL, '#'
+comments, a leading 2nd cell on TOTAL = contest Total Votes, optional REG
+lines; a transcript file may continue an unterminated block). Parser
+`2026/parse_primary_four.py` parses all three, asserts per-contest column
+sums against the printed TOTAL, then crosschecks vs the certified county
+file. All four external test groups OK for each CSV.
+
+- **Gasconade** — "Results per Precinct" scan (each contest = its own small
+  list table with TOTAL row; Total includes ABSENTEE/CENTRAL POLL/
+  PROVISIONAL/FEDERAL as own precincts). 742 rows, 21 precincts
+  (16 named + Absentee/Central Poll/Provisional/Federal), 24 contests.
+  Crosscheck 0 (27 certified candidates), reverse-check clean. Local rows
+  kept as [?] (Associate Circuit Judge Ada Brehe-Krueger, Presiding
+  Commissioner Mundwiller/Schulte, Clerk of the Circuit Court Jenny
+  Schneider, Clerk of the County Commission Danielle I Norsic, Collector
+  Glenda Shockley, Prosecuting Attorney Mary E Weston, Recorder of Deeds
+  Jessica Diebal, Treasurer Natasha Hesemann) + district-restricted City of
+  Bland Question (33/30 + Absentee 1/1) and Osage County R-II School
+  District Proposition T (Morrison/Rural Morrison 3/0, Third Creek 0/2).
+- **Douglas** — Dominion SOVC landscape, image-only (23 report pages + 3
+  summary pages + 1 blank; PDF's 27). One contest/page, 13 precincts +
+  ABSENTEE. 414 rows, 23 contests, crosscheck 0 (22 certified), reverse
+  check clean. Local rows kept as [?]. The county Summary Report pages
+  (p25-27, totals-only) were used to resolve the SOVC's odd column wrap
+  for Associate Circuit Judge: summary prints CHRISTOPHER S. HATLEY,
+  which is kept.
+- **Perry** — Dominion SOVC in portrait with the table rotated 90°; read
+  after PIL-rotating the 300dpi renders. 22 report pages, 22 contests.
+  414 rows, 13 precincts + Central Poll + Absentee (12 district-restricted
+  contests drop ineligible precincts; Amd/Contest pages show district
+  Reg.-Voters for FROHNA/LONGTOWN/SILVER LAKE where restricted). Crosscheck
+  0 (22 certified incl. Circuit Judge / Scott A. Lipke with district
+  '32 Division 1' exactly as certified), reverse-check clean. Local rows
+  kept as [?] + district-restricted Perry County School District
+  Proposition K.I.D.S. (Total 5300, Yes 3037 / No 2263; excludes
+  Altenburg). Precinct label kept as printed: "BIEHLE/HIGHLAND - ST. MARUS
+  PARISH CENTER" (print spells MARUS).
+- Transcription errors caught by the printed-TOTAL asserts (Perry p01/p02
+  Absentee rows initially read as 0; print shows ABSENTEE 358/64 (SA REP)
+  and 422/69 (USH8 REP); Perry p03 Sattler column and p22 No column had
+  two-cell shifts, both fixed from 300dpi re-reads).
+
+## Montgomery primary — DEAD END (partial coverage)
+"Montgomery MO Primary <Location>-Precinct-..." files (Absentee 8p,
+Bellflower 7p, Big Spring 7p, Central Polling 8p) are Dominion Election
+Summary reports: per-contest blocks with a single Total column, NO
+per-precinct tables (matches the earlier OCR'd 8p "Official" file, county
+totals only). Coverage check of State Auditor REP: Absentee 277+52=329,
+Bellflower 192+47=239, Big Spring 113+17=130, Central Polling 10+5=15 →
+sum 713 vs certified 2381/519 (total 2900): 9 of 13 precincts carry ~75%
+of the vote and are absent from every source file → no precinct CSV
+possible for the 2026 primary.
+
+# 2026-12-21 — additional-primary-batch campaign summary (coordinator record)
+
+Round 3 of the Aug 2026 primary (user added ~50 counties' worth of source files).
+All outputs 2026/counties/20260804__mo__primary__<county>__precinct.csv; certified
+crosscheck file 2026/20260804__mo__primary__county.csv. Full-repo run of all 4
+external test groups passes.
+
+## Parsed this round (18 counties)
+- Warren — 832 rows, 26 precincts (26 Jasper-style text PDFs; Summary file used
+  only to validate grand totals; Absentee/Central Poll/Provisional/Federal kept;
+  LOCAL_NAME_FIX for 'Rodney W. McKinney'). parse_primary_warren.py.
+- Franklin — 1589 rows, 36 precincts, single wide XLSX (merged-cell contest
+  blocks, party inferred by certified map + arithmetic; ABSENTEE RV=0 as printed).
+  parse_primary_franklin.py.
+- Pettis — 500 rows, 11 precincts + ALL POLLS (absentee counting group; needed
+  for reconciliation). Garbled text layer (rotated candidate headers) → 150/300dpi
+  render transcription. parse_primary_pettis.py.
+- Webster — 506 rows, 12 precinct columns from 300dpi render of diagonal headers
+  (both Webster files byte-identical, parsed once). parse_primary_webster.py.
+- Washington — 485 rows, 14 sections (Dominion Precinct Summary, OCR cache;
+  ALL 42 data pages image-verified by 4 subagents; undervote/overvote skip,
+  merged-cell + split-name + merged-contest fixes; 6 orphan-table office repairs
+  via certified-key inference). parse_primary_washington.py.
+- Moniteau — 457 rows, 11 precincts; garbled text layer parsed from pdfminer
+  line geometry + VOTE_FIX table; ALL 33 pages image-verified. parse_primary_moniteau.py.
+- Audrain — 606 rows, 16 precincts (Dominion SOVC rotated 90°, vision transcripts).
+  parse_primary_audrain.py. Vandalia spans county lines (two Reg-Voter values, literal).
+- Livingston — 480 rows, 13 groups (Dominion ESR per-county-group blocks; 6
+  transcription subagents). parse_primary_livingston.py + livingston_transcripts/.
+- Butler — 1097 rows, 25 precincts + CUMULATIVE (real 1-ballot adjustment row;
+  emitted only where the cumulative equals the certified total: USH8 REP Smith,
+  SH152 REP Shawan; amendment +1 tails NOT certified → not emitted).
+  parse_primary_butler.py + butler_transcripts/.
+- New Madrid — 434 rows, 14 sections (Dominion PS; 'Renee Westmoreland Smith' one
+  wrapped candidate, 300dpi x3). parse_primary_new_madrid.py.
+- Atchison 160/5, Dade 228/6, Ozark 310/10, Putnam 342/9, Ripley 274/7 —
+  vision-transcribed (see that batch's section above; shared walker
+  parse_transcript_common.py).
+- Gasconade 742/21, Douglas 414/13+ABSENTEE, Perry 414/13+Central Poll+ABSENTEE
+  (parse_primary_four.py; see that batch's section).
+
+## Chariton — extended in place (2 patches)
+1. New scan "Chariton MO Primary.pdf" (8/11 OFFICIAL, md5 939fe349…) vs the
+   already-parsed 8/4 file: all 20 shared contests per-precinct IDENTICAL
+   (chariton2_compare.py); only addition = page-21 "Chariton County Amb. Dist.
+   Proposition: Ambulance District Property Tax Relief" (Yes 1299 / No 637 /
+   over 1; 26 rows appended, image-verified at 300dpi, crosscheck + tests OK).
+2. Pre-existing quirk fixed: the CSV's 26 State Auditor REP rows had a blank
+   party column; now party=REP + certified spelling 'Gerald (Jerry) Wistrand Jr.'
+   (26 rows, tests re-run OK).
+
+## Dead ends documented this round (32 counties)
+- County-totals-only (Dominion ESR unless noted): Barry, Bates, Callaway,
+  Carroll, Cedar (7-of-9 anyway), Clinton, Daviess, Dent, Iron, Lewis, Morgan,
+  Pulaski, Saline, Scotland, Taney, Osage, Pemiscot (its SOVC pages are absent —
+  only the turnout table survived), Polk, Randolph (counting groups ED/A only),
+  DeKalb, Jefferson, Ralls, Pike (ES&S All-Groups), Phelps (ES&S All-Groups),
+  Knox (ALL file is totals-only; Baring/Edina/Absentee cover 3 of 6), Dunklin
+  (web print, counting-group progress lines only), Vernon (ES&S canvass),
+  Wright (county-website summary), Washington-Election-Summary (the 47p
+  Certified file IS the Precinct Summary → parsed, unlike the summary twin).
+- Partial coverage (counts short of certified): Bollinger (6 of 7+ groups,
+  ~199-284 short; partial CSV deleted, transcripts+parser kept in 2026/),
+  Carter (6 of 9 locations, reports self-report "7 of 9 / 77.78%"), Montgomery
+  (4 of 13 locations carry ~25% of votes).
+- Mislabeled source: "Cooper MO 2026 Primary.csv" is Cooper's Nov 3 2026
+  GENERAL (slate + per-precinct sums match 20261103 certified ±3; no Aug 4
+  primary races present) — do not parse as primary; candidate source for the
+  general campaign.
+
+## CERTIFIED-FILE DATA FLAG
+20260804__mo__primary__county.csv gives Cooper, Pettis (+probably more counties)
+U.S. House **5** candidate slates (Patty/Hueffmeier/Burks/Brattin… +
+Cleaver/Langkraehr side) that match no Cooper source; Pettis's own canvass agrees
+with certificate D5. Likely an SOS-ENR race-id mapping artifact for one or more
+House races — worth a dedicated audit before trusting district labels built from
+this file. Crosschecks used here just matched certified as printed.
+
+## Operational lessons
+- VISION-FIRST pivot: every image-only county was parsed by rendering at 200dpi
+  (pdftoppm) + visual transcription per the Henry precedent — no PaddleOCR calls
+  were needed this round; the singleton background converter was left running as
+  a cache-builder only. Transcription subagents asserted per-block row sums
+  against printed totals, which caught every error (e.g. Perry's rotated-table
+  column shifts) before any CSV was written.
+- NEVER let parallel visual agents share one zoom/scratch image path
+  (/tmp/zoom.png cross-contaminated observed pages in batch 1 — all agents
+  switched to per-county paths and re-verified; mandate per-county paths).
+- Test-runner invocation confirmed (cd /Users/dwillis/code):
+  uv run openelections-data-tests/run_tests.py <group> ./openelections-data-mo
+  --files 2026/counties/<file.csv>  (--files paths are relative to root_path).
+- Duplicates: "Audrain MO 2026 Primary.pdf"="Audrain MO Primary.pdf",
+  "Butler MO 2026 Primary.pdf"="Butler MO Primary.pdf",
+  "Webster MO Primary.pdf"="Webster MO Final Official Results 08.04.26.pdf"
+  (md5 pairs); parse once.
+- 2026/inventory_primary_sources.py: per-county source inventory (pages,
+  text-layer, OCR-cache status, vendor sniff) — use it at the start of any batch.

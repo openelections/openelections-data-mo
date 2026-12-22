@@ -1,0 +1,2 @@
+TITLE	Associate Circuit Judge Division 3 (REP) (Vote for 1)
+KIND	summary-only

@@ -1,0 +1,3 @@
+TITLE	Prosecuting Attorney (REP) (Vote for 1)
+KIND	summary-only
+NOTE	p44: contest title not printed on page; carried from main table page 43. Turnout summary rows: Cumulative 0 / 0, Cumulative - Total 0 / 0, County - Total 5,652 / 25,289. Votes summary rows: Cumulative Liszewski 0 / Total 0; Cumulative - Total Liszewski 0 / Total 0; County - Total Liszewski 4,653 100.00% / Total 4,653; Unresolved and Write-in columns 0.

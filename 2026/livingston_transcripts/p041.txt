@@ -1,0 +1,12 @@
+PAGENO	1	of	8
+PREC	Blue Mound TWP - Monroe TWP
+TITLE	State Auditor (REP) (Vote for 1)
+ROW	Scott Fitzpatrick	REP	139
+ROW	Gerald (Jerry) Wistrand Jr.	REP	17
+TV	156
+UW	0
+TITLE	State Auditor (DEM) (Vote for 1)
+ROW	Quentin Wilson	DEM	14
+ROW	Gregory Upchurch	DEM	5
+TV	19
+UW	0

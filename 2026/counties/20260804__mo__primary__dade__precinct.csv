@@ -1,0 +1,229 @@
+county,precinct,office,district,party,candidate,votes
+Dade,ARCOLA LIONS CLUB,State Auditor,,REP,Scott Fitzpatrick,125
+Dade,ARCOLA LIONS CLUB,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,21
+Dade,DADEVILLE COMMUNITY BUILDING,State Auditor,,REP,Scott Fitzpatrick,225
+Dade,DADEVILLE COMMUNITY BUILDING,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,23
+Dade,EVERETON COMMUNITY BUILDING,State Auditor,,REP,Scott Fitzpatrick,199
+Dade,EVERETON COMMUNITY BUILDING,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,36
+Dade,LOCKWOOD AMERICAN LEGION,State Auditor,,REP,Scott Fitzpatrick,425
+Dade,LOCKWOOD AMERICAN LEGION,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,72
+Dade,GREENFIELD ELEMENTARY,State Auditor,,REP,Scott Fitzpatrick,508
+Dade,GREENFIELD ELEMENTARY,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,62
+Dade,Absentee,State Auditor,,REP,Scott Fitzpatrick,105
+Dade,Absentee,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Dade,ARCOLA LIONS CLUB,U.S. House,4,REP,Mark Alford,109
+Dade,ARCOLA LIONS CLUB,U.S. House,4,REP,Heather Shelton,26
+Dade,ARCOLA LIONS CLUB,U.S. House,4,REP,Scott Vincent Vera,11
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,REP,Mark Alford,192
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,REP,Heather Shelton,46
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,REP,Scott Vincent Vera,12
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,REP,Mark Alford,180
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,REP,Heather Shelton,43
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,REP,Scott Vincent Vera,11
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,REP,Mark Alford,380
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,REP,Heather Shelton,99
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,REP,Scott Vincent Vera,30
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,REP,Mark Alford,453
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,REP,Heather Shelton,101
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,REP,Scott Vincent Vera,29
+Dade,Absentee,U.S. House,4,REP,Mark Alford,92
+Dade,Absentee,U.S. House,4,REP,Heather Shelton,28
+Dade,Absentee,U.S. House,4,REP,Scott Vincent Vera,9
+Dade,ARCOLA LIONS CLUB,State Senate,20,REP,Lori Rook,62
+Dade,ARCOLA LIONS CLUB,State Senate,20,REP,Curtis Trent,88
+Dade,DADEVILLE COMMUNITY BUILDING,State Senate,20,REP,Lori Rook,124
+Dade,DADEVILLE COMMUNITY BUILDING,State Senate,20,REP,Curtis Trent,146
+Dade,EVERETON COMMUNITY BUILDING,State Senate,20,REP,Lori Rook,140
+Dade,EVERETON COMMUNITY BUILDING,State Senate,20,REP,Curtis Trent,122
+Dade,LOCKWOOD AMERICAN LEGION,State Senate,20,REP,Lori Rook,207
+Dade,LOCKWOOD AMERICAN LEGION,State Senate,20,REP,Curtis Trent,338
+Dade,GREENFIELD ELEMENTARY,State Senate,20,REP,Lori Rook,269
+Dade,GREENFIELD ELEMENTARY,State Senate,20,REP,Curtis Trent,366
+Dade,Absentee,State Senate,20,REP,Lori Rook,66
+Dade,Absentee,State Senate,20,REP,Curtis Trent,73
+Dade,ARCOLA LIONS CLUB,State House,127,REP,Ryan Hagedorn,22
+Dade,ARCOLA LIONS CLUB,State House,127,REP,Brenden J. Kelley,131
+Dade,DADEVILLE COMMUNITY BUILDING,State House,127,REP,Ryan Hagedorn,65
+Dade,DADEVILLE COMMUNITY BUILDING,State House,127,REP,Brenden J. Kelley,210
+Dade,EVERETON COMMUNITY BUILDING,State House,127,REP,Ryan Hagedorn,96
+Dade,EVERETON COMMUNITY BUILDING,State House,127,REP,Brenden J. Kelley,165
+Dade,LOCKWOOD AMERICAN LEGION,State House,127,REP,Ryan Hagedorn,96
+Dade,LOCKWOOD AMERICAN LEGION,State House,127,REP,Brenden J. Kelley,477
+Dade,GREENFIELD ELEMENTARY,State House,127,REP,Ryan Hagedorn,111
+Dade,GREENFIELD ELEMENTARY,State House,127,REP,Brenden J. Kelley,526
+Dade,Absentee,State House,127,REP,Ryan Hagedorn,18
+Dade,Absentee,State House,127,REP,Brenden J. Kelley,121
+Dade,ARCOLA LIONS CLUB,Associate Circuit Judge,,REP,Gary Troxell,130
+Dade,DADEVILLE COMMUNITY BUILDING,Associate Circuit Judge,,REP,Gary Troxell,237
+Dade,EVERETON COMMUNITY BUILDING,Associate Circuit Judge,,REP,Gary Troxell,220
+Dade,LOCKWOOD AMERICAN LEGION,Associate Circuit Judge,,REP,Gary Troxell,476
+Dade,GREENFIELD ELEMENTARY,Associate Circuit Judge,,REP,Gary Troxell,535
+Dade,Absentee,Associate Circuit Judge,,REP,Gary Troxell,113
+Dade,ARCOLA LIONS CLUB,Presiding Commissioner,,REP,Kim Kinder,86
+Dade,ARCOLA LIONS CLUB,Presiding Commissioner,,REP,Wayne West,74
+Dade,DADEVILLE COMMUNITY BUILDING,Presiding Commissioner,,REP,Kim Kinder,174
+Dade,DADEVILLE COMMUNITY BUILDING,Presiding Commissioner,,REP,Wayne West,98
+Dade,EVERETON COMMUNITY BUILDING,Presiding Commissioner,,REP,Kim Kinder,127
+Dade,EVERETON COMMUNITY BUILDING,Presiding Commissioner,,REP,Wayne West,129
+Dade,LOCKWOOD AMERICAN LEGION,Presiding Commissioner,,REP,Kim Kinder,195
+Dade,LOCKWOOD AMERICAN LEGION,Presiding Commissioner,,REP,Wayne West,382
+Dade,GREENFIELD ELEMENTARY,Presiding Commissioner,,REP,Kim Kinder,344
+Dade,GREENFIELD ELEMENTARY,Presiding Commissioner,,REP,Wayne West,296
+Dade,Absentee,Presiding Commissioner,,REP,Kim Kinder,81
+Dade,Absentee,Presiding Commissioner,,REP,Wayne West,64
+Dade,ARCOLA LIONS CLUB,County Clerk,,REP,Melinda Wright,139
+Dade,DADEVILLE COMMUNITY BUILDING,County Clerk,,REP,Melinda Wright,247
+Dade,EVERETON COMMUNITY BUILDING,County Clerk,,REP,Melinda Wright,230
+Dade,LOCKWOOD AMERICAN LEGION,County Clerk,,REP,Melinda Wright,501
+Dade,GREENFIELD ELEMENTARY,County Clerk,,REP,Melinda Wright,555
+Dade,Absentee,County Clerk,,REP,Melinda Wright,128
+Dade,ARCOLA LIONS CLUB,Circuit Clerk,,REP,Kayla Getman,135
+Dade,DADEVILLE COMMUNITY BUILDING,Circuit Clerk,,REP,Kayla Getman,249
+Dade,EVERETON COMMUNITY BUILDING,Circuit Clerk,,REP,Kayla Getman,221
+Dade,LOCKWOOD AMERICAN LEGION,Circuit Clerk,,REP,Kayla Getman,502
+Dade,GREENFIELD ELEMENTARY,Circuit Clerk,,REP,Kayla Getman,551
+Dade,Absentee,Circuit Clerk,,REP,Kayla Getman,121
+Dade,ARCOLA LIONS CLUB,Recorder of Deeds,,REP,Karen Richter Roby,138
+Dade,DADEVILLE COMMUNITY BUILDING,Recorder of Deeds,,REP,Karen Richter Roby,241
+Dade,EVERETON COMMUNITY BUILDING,Recorder of Deeds,,REP,Karen Richter Roby,226
+Dade,LOCKWOOD AMERICAN LEGION,Recorder of Deeds,,REP,Karen Richter Roby,501
+Dade,GREENFIELD ELEMENTARY,Recorder of Deeds,,REP,Karen Richter Roby,560
+Dade,Absentee,Recorder of Deeds,,REP,Karen Richter Roby,122
+Dade,ARCOLA LIONS CLUB,County Treasurer,,REP,Susan Crouch,138
+Dade,DADEVILLE COMMUNITY BUILDING,County Treasurer,,REP,Susan Crouch,240
+Dade,EVERETON COMMUNITY BUILDING,County Treasurer,,REP,Susan Crouch,223
+Dade,LOCKWOOD AMERICAN LEGION,County Treasurer,,REP,Susan Crouch,498
+Dade,GREENFIELD ELEMENTARY,County Treasurer,,REP,Susan Crouch,551
+Dade,Absentee,County Treasurer,,REP,Susan Crouch,120
+Dade,ARCOLA LIONS CLUB,State Auditor,,DEM,Quentin Wilson,4
+Dade,ARCOLA LIONS CLUB,State Auditor,,DEM,Gregory Upchurch,2
+Dade,DADEVILLE COMMUNITY BUILDING,State Auditor,,DEM,Quentin Wilson,6
+Dade,DADEVILLE COMMUNITY BUILDING,State Auditor,,DEM,Gregory Upchurch,9
+Dade,EVERETON COMMUNITY BUILDING,State Auditor,,DEM,Quentin Wilson,31
+Dade,EVERETON COMMUNITY BUILDING,State Auditor,,DEM,Gregory Upchurch,20
+Dade,LOCKWOOD AMERICAN LEGION,State Auditor,,DEM,Quentin Wilson,34
+Dade,LOCKWOOD AMERICAN LEGION,State Auditor,,DEM,Gregory Upchurch,5
+Dade,GREENFIELD ELEMENTARY,State Auditor,,DEM,Quentin Wilson,33
+Dade,GREENFIELD ELEMENTARY,State Auditor,,DEM,Gregory Upchurch,23
+Dade,Absentee,State Auditor,,DEM,Quentin Wilson,9
+Dade,Absentee,State Auditor,,DEM,Gregory Upchurch,11
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,Jordan Herrera,3
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,Wayne Russell,0
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,Hartzell Gray 3rd,0
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,G Rick,0
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,Jeanette Cass,0
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,Ashleigh Rogers,4
+Dade,ARCOLA LIONS CLUB,U.S. House,4,DEM,Randy Miller,0
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,Jordan Herrera,2
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,Wayne Russell,2
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,Hartzell Gray 3rd,3
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,G Rick,1
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,Jeanette Cass,3
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,Ashleigh Rogers,1
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,DEM,Randy Miller,2
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,Jordan Herrera,4
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,Wayne Russell,7
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,Hartzell Gray 3rd,5
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,G Rick,0
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,Jeanette Cass,15
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,Ashleigh Rogers,12
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,DEM,Randy Miller,7
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,Jordan Herrera,2
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,Wayne Russell,9
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,Hartzell Gray 3rd,6
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,G Rick,0
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,Jeanette Cass,8
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,Ashleigh Rogers,14
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,DEM,Randy Miller,1
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,Jordan Herrera,9
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,Wayne Russell,11
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,Hartzell Gray 3rd,1
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,G Rick,0
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,Jeanette Cass,10
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,Ashleigh Rogers,22
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,DEM,Randy Miller,5
+Dade,Absentee,U.S. House,4,DEM,Jordan Herrera,6
+Dade,Absentee,U.S. House,4,DEM,Wayne Russell,0
+Dade,Absentee,U.S. House,4,DEM,Hartzell Gray 3rd,2
+Dade,Absentee,U.S. House,4,DEM,G Rick,0
+Dade,Absentee,U.S. House,4,DEM,Jeanette Cass,3
+Dade,Absentee,U.S. House,4,DEM,Ashleigh Rogers,5
+Dade,Absentee,U.S. House,4,DEM,Randy Miller,6
+Dade,ARCOLA LIONS CLUB,State Senate,20,DEM,Sean Falconer,6
+Dade,DADEVILLE COMMUNITY BUILDING,State Senate,20,DEM,Sean Falconer,15
+Dade,EVERETON COMMUNITY BUILDING,State Senate,20,DEM,Sean Falconer,46
+Dade,LOCKWOOD AMERICAN LEGION,State Senate,20,DEM,Sean Falconer,39
+Dade,GREENFIELD ELEMENTARY,State Senate,20,DEM,Sean Falconer,52
+Dade,Absentee,State Senate,20,DEM,Sean Falconer,19
+Dade,ARCOLA LIONS CLUB,State House,127,DEM,Marvin Manring,7
+Dade,DADEVILLE COMMUNITY BUILDING,State House,127,DEM,Marvin Manring,15
+Dade,EVERETON COMMUNITY BUILDING,State House,127,DEM,Marvin Manring,45
+Dade,LOCKWOOD AMERICAN LEGION,State House,127,DEM,Marvin Manring,39
+Dade,GREENFIELD ELEMENTARY,State House,127,DEM,Marvin Manring,53
+Dade,Absentee,State House,127,DEM,Marvin Manring,18
+Dade,ARCOLA LIONS CLUB,State Auditor,,LIB,Dustin Coffell,0
+Dade,DADEVILLE COMMUNITY BUILDING,State Auditor,,LIB,Dustin Coffell,0
+Dade,EVERETON COMMUNITY BUILDING,State Auditor,,LIB,Dustin Coffell,0
+Dade,LOCKWOOD AMERICAN LEGION,State Auditor,,LIB,Dustin Coffell,3
+Dade,GREENFIELD ELEMENTARY,State Auditor,,LIB,Dustin Coffell,8
+Dade,Absentee,State Auditor,,LIB,Dustin Coffell,0
+Dade,ARCOLA LIONS CLUB,U.S. House,4,LIB,Thomas Holbrook,0
+Dade,DADEVILLE COMMUNITY BUILDING,U.S. House,4,LIB,Thomas Holbrook,0
+Dade,EVERETON COMMUNITY BUILDING,U.S. House,4,LIB,Thomas Holbrook,0
+Dade,LOCKWOOD AMERICAN LEGION,U.S. House,4,LIB,Thomas Holbrook,3
+Dade,GREENFIELD ELEMENTARY,U.S. House,4,LIB,Thomas Holbrook,9
+Dade,Absentee,U.S. House,4,LIB,Thomas Holbrook,0
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 1,,,Yes,121
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 1,,,No,47
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 1,,,Yes,223
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 1,,,No,74
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 1,,,Yes,249
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 1,,,No,88
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 1,,,Yes,455
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 1,,,No,169
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 1,,,Yes,495
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 1,,,No,234
+Dade,Absentee,Constitutional Amendment 1,,,Yes,125
+Dade,Absentee,Constitutional Amendment 1,,,No,41
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 2,,,Yes,132
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 2,,,No,34
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 2,,,Yes,236
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 2,,,No,57
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 2,,,Yes,254
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 2,,,No,82
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 2,,,Yes,466
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 2,,,No,142
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 2,,,Yes,530
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 2,,,No,180
+Dade,Absentee,Constitutional Amendment 2,,,Yes,132
+Dade,Absentee,Constitutional Amendment 2,,,No,34
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 4,,,Yes,30
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 4,,,No,140
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 4,,,Yes,100
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 4,,,No,198
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 4,,,Yes,59
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 4,,,No,283
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 4,,,Yes,126
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 4,,,No,499
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 4,,,Yes,156
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 4,,,No,573
+Dade,Absentee,Constitutional Amendment 4,,,Yes,41
+Dade,Absentee,Constitutional Amendment 4,,,No,128
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 5,,,Yes,19
+Dade,ARCOLA LIONS CLUB,Constitutional Amendment 5,,,No,152
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 5,,,Yes,62
+Dade,DADEVILLE COMMUNITY BUILDING,Constitutional Amendment 5,,,No,236
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 5,,,Yes,43
+Dade,EVERETON COMMUNITY BUILDING,Constitutional Amendment 5,,,No,295
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 5,,,Yes,80
+Dade,LOCKWOOD AMERICAN LEGION,Constitutional Amendment 5,,,No,547
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 5,,,Yes,105
+Dade,GREENFIELD ELEMENTARY,Constitutional Amendment 5,,,No,628
+Dade,Absentee,Constitutional Amendment 5,,,Yes,30
+Dade,Absentee,Constitutional Amendment 5,,,No,140
+Dade,ARCOLA LIONS CLUB,Stockton R-I Proposition Students First,,,Yes,6
+Dade,ARCOLA LIONS CLUB,Stockton R-I Proposition Students First,,,No,10
+Dade,DADEVILLE COMMUNITY BUILDING,Stockton R-I Proposition Students First,,,Yes,0
+Dade,DADEVILLE COMMUNITY BUILDING,Stockton R-I Proposition Students First,,,No,1
+Dade,Absentee,Stockton R-I Proposition Students First,,,Yes,0
+Dade,Absentee,Stockton R-I Proposition Students First,,,No,2

@@ -1,0 +1,486 @@
+county,precinct,office,district,party,candidate,votes
+Washington,Absentee,State Auditor,,REP,Scott Fitzpatrick,280
+Washington,Absentee,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,36
+Washington,Absentee,U.S. House,2,REP,Peter A. Pfeifer,33
+Washington,Absentee,U.S. House,2,REP,Brandon Wilkinson,27
+Washington,Absentee,U.S. House,2,REP,Ann Wagner,228
+Washington,Absentee,U.S. House,2,REP,Matthew R. Grant,21
+Washington,Absentee,U.S. House,2,REP,Elizabeth Sparks-Holmes,14
+Washington,Absentee,State House,118,REP,Amy DeClue,127
+Washington,Absentee,State House,144,REP,Chris Dodson Dinkins,108
+Washington,Absentee,State House,144,REP,Tony Harbison,74
+Washington,Absentee,Associate Circuit Judge Division 8,,REP,Tony Dorsett,289
+Washington,Absentee,County Commissioner District 2,,REP,Lynn Portell,137
+Washington,Absentee,Presiding Commissioner,,REP,David Sansegraw,287
+Washington,Absentee,County Clerk,,REP,"Jeanette ""Jenny"" Allen",307
+Washington,Absentee,Circuit Clerk,,REP,Ashley Drummond Gum,292
+Washington,Absentee,Recorder of Deeds,,REP,Jamie Miner,293
+Washington,Absentee,County Treasurer,,REP,John M. Robinson III,296
+Washington,Absentee,Prosecuting Attorney,,REP,"John I Jones, IV",276
+Washington,Absentee,County Collector,,REP,Kris Richards,307
+Washington,Absentee,State Auditor,,DEM,Quentin Wilson,87
+Washington,Absentee,State Auditor,,DEM,Gregory Upchurch,59
+Washington,Absentee,U.S. House,2,DEM,Timothy D. Bilash,29
+Washington,Absentee,U.S. House,2,DEM,Joan VonDras,73
+Washington,Absentee,U.S. House,2,DEM,Fred Wellman,41
+Washington,Absentee,State House,118,DEM,Sarah Rachel Puckett,68
+Washington,Absentee,State House,144,DEM,Andrew J Eye,71
+Washington,Absentee,State Auditor,,LIB,Dustin Coffell,4
+Washington,Absentee,U.S. House,2,LIB,Brandon Coulter Daugherty,5
+Washington,Absentee,Constitutional Amendment 1,,,Yes,397
+Washington,Absentee,Constitutional Amendment 1,,,No,150
+Washington,Absentee,Constitutional Amendment 2,,,Yes,343
+Washington,Absentee,Constitutional Amendment 2,,,No,197
+Washington,Absentee,Constitutional Amendment 4,,,Yes,104
+Washington,Absentee,Constitutional Amendment 4,,,No,447
+Washington,Absentee,Constitutional Amendment 5,,,Yes,85
+Washington,Absentee,Constitutional Amendment 5,,,No,466
+Washington,Central Poll,State Auditor,,REP,Scott Fitzpatrick,3
+Washington,Central Poll,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Washington,Central Poll,U.S. House,2,REP,Peter A. Pfeifer,1
+Washington,Central Poll,U.S. House,2,REP,Brandon Wilkinson,0
+Washington,Central Poll,U.S. House,2,REP,Ann Wagner,1
+Washington,Central Poll,U.S. House,2,REP,Matthew R. Grant,0
+Washington,Central Poll,U.S. House,2,REP,Elizabeth Sparks-Holmes,1
+Washington,Central Poll,State House,118,REP,Amy DeClue,2
+Washington,Central Poll,State House,144,REP,Chris Dodson Dinkins,1
+Washington,Central Poll,State House,144,REP,Tony Harbison,0
+Washington,Central Poll,Associate Circuit Judge Division 8,,REP,Tony Dorsett,3
+Washington,Central Poll,County Commissioner District 2,,REP,Lynn Portell,0
+Washington,Central Poll,Presiding Commissioner,,REP,David Sansegraw,2
+Washington,Central Poll,County Clerk,,REP,"Jeanette ""Jenny"" Allen",2
+Washington,Central Poll,Circuit Clerk,,REP,Ashley Drummond Gum,2
+Washington,Central Poll,Recorder of Deeds,,REP,Jamie Miner,2
+Washington,Central Poll,County Treasurer,,REP,John M. Robinson III,2
+Washington,Central Poll,Prosecuting Attorney,,REP,"John I Jones, IV",2
+Washington,Central Poll,County Collector,,REP,Kris Richards,2
+Washington,Central Poll,State Auditor,,DEM,Quentin Wilson,0
+Washington,Central Poll,State Auditor,,DEM,Gregory Upchurch,0
+Washington,Central Poll,U.S. House,2,DEM,Timothy D. Bilash,0
+Washington,Central Poll,U.S. House,2,DEM,Joan VonDras,0
+Washington,Central Poll,U.S. House,2,DEM,Fred Wellman,0
+Washington,Central Poll,State House,118,DEM,Sarah Rachel Puckett,0
+Washington,Central Poll,State House,144,DEM,Andrew J Eye,0
+Washington,Central Poll,State Auditor,,LIB,Dustin Coffell,0
+Washington,Central Poll,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Washington,Central Poll,Constitutional Amendment 1,,,Yes,3
+Washington,Central Poll,Constitutional Amendment 1,,,No,0
+Washington,Central Poll,Constitutional Amendment 2,,,Yes,3
+Washington,Central Poll,Constitutional Amendment 2,,,No,0
+Washington,Central Poll,Constitutional Amendment 4,,,Yes,1
+Washington,Central Poll,Constitutional Amendment 4,,,No,2
+Washington,Central Poll,Constitutional Amendment 5,,,Yes,4
+Washington,Central Poll,Constitutional Amendment 5,,,No,0
+Washington,Algire,State Auditor,,REP,Scott Fitzpatrick,104
+Washington,Algire,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Washington,Algire,U.S. House,2,REP,Peter A. Pfeifer,14
+Washington,Algire,U.S. House,2,REP,Brandon Wilkinson,12
+Washington,Algire,U.S. House,2,REP,Ann Wagner,84
+Washington,Algire,U.S. House,2,REP,Matthew R. Grant,7
+Washington,Algire,U.S. House,2,REP,Elizabeth Sparks-Holmes,10
+Washington,Algire,State House,144,REP,Chris Dodson Dinkins,109
+Washington,Algire,State House,144,REP,Tony Harbison,23
+Washington,Algire,Associate Circuit Judge Division 8,,REP,Tony Dorsett,108
+Washington,Algire,Presiding Commissioner,,REP,David Sansegraw,112
+Washington,Algire,County Clerk,,REP,"Jeanette ""Jenny"" Allen",115
+Washington,Algire,Circuit Clerk,,REP,Ashley Drummond Gum,112
+Washington,Algire,Recorder of Deeds,,REP,Jamie Miner,111
+Washington,Algire,County Treasurer,,REP,John M. Robinson III,109
+Washington,Algire,Prosecuting Attorney,,REP,"John I Jones, IV",108
+Washington,Algire,County Collector,,REP,Kris Richards,115
+Washington,Algire,State Auditor,,DEM,Quentin Wilson,20
+Washington,Algire,State Auditor,,DEM,Gregory Upchurch,16
+Washington,Algire,U.S. House,2,DEM,Timothy D. Bilash,7
+Washington,Algire,U.S. House,2,DEM,Joan VonDras,18
+Washington,Algire,U.S. House,2,DEM,Fred Wellman,13
+Washington,Algire,State House,144,DEM,Andrew J Eye,37
+Washington,Algire,State Auditor,,LIB,Dustin Coffell,3
+Washington,Algire,U.S. House,2,LIB,Brandon Coulter Daugherty,3
+Washington,Algire,Constitutional Amendment 1,,,Yes,145
+Washington,Algire,Constitutional Amendment 1,,,No,53
+Washington,Algire,Constitutional Amendment 2,,,Yes,155
+Washington,Algire,Constitutional Amendment 2,,,No,40
+Washington,Algire,Constitutional Amendment 4,,,Yes,61
+Washington,Algire,Constitutional Amendment 4,,,No,139
+Washington,Algire,Constitutional Amendment 5,,,Yes,38
+Washington,Algire,Constitutional Amendment 5,,,No,163
+Washington,Belgrade,State Auditor,,REP,Scott Fitzpatrick,158
+Washington,Belgrade,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,31
+Washington,Belgrade,U.S. House,2,REP,Peter A. Pfeifer,19
+Washington,Belgrade,U.S. House,2,REP,Brandon Wilkinson,30
+Washington,Belgrade,U.S. House,2,REP,Ann Wagner,111
+Washington,Belgrade,U.S. House,2,REP,Matthew R. Grant,16
+Washington,Belgrade,U.S. House,2,REP,Elizabeth Sparks-Holmes,9
+Washington,Belgrade,State House,144,REP,Chris Dodson Dinkins,138
+Washington,Belgrade,State House,144,REP,Tony Harbison,73
+Washington,Belgrade,Associate Circuit Judge Division 8,,REP,Tony Dorsett,173
+Washington,Belgrade,County Commissioner District 2,,REP,Lynn Portell,184
+Washington,Belgrade,Presiding Commissioner,,REP,David Sansegraw,182
+Washington,Belgrade,County Clerk,,REP,"Jeanette ""Jenny"" Allen",187
+Washington,Belgrade,Circuit Clerk,,REP,Ashley Drummond Gum,177
+Washington,Belgrade,Recorder of Deeds,,REP,Jamie Miner,178
+Washington,Belgrade,County Treasurer,,REP,John M. Robinson III,186
+Washington,Belgrade,Prosecuting Attorney,,REP,"John I Jones, IV",177
+Washington,Belgrade,County Collector,,REP,Kris Richards,184
+Washington,Belgrade,State Auditor,,DEM,Quentin Wilson,13
+Washington,Belgrade,State Auditor,,DEM,Gregory Upchurch,9
+Washington,Belgrade,U.S. House,2,DEM,Timothy D. Bilash,8
+Washington,Belgrade,U.S. House,2,DEM,Joan VonDras,11
+Washington,Belgrade,U.S. House,2,DEM,Fred Wellman,3
+Washington,Belgrade,State House,144,DEM,Andrew J Eye,20
+Washington,Belgrade,State Auditor,,LIB,Dustin Coffell,5
+Washington,Belgrade,U.S. House,2,LIB,Brandon Coulter Daugherty,5
+Washington,Belgrade,Constitutional Amendment 1,,,Yes,184
+Washington,Belgrade,Constitutional Amendment 1,,,No,67
+Washington,Belgrade,Constitutional Amendment 2,,,Yes,173
+Washington,Belgrade,Constitutional Amendment 2,,,No,67
+Washington,Belgrade,Constitutional Amendment 4,,,Yes,68
+Washington,Belgrade,Constitutional Amendment 4,,,No,182
+Washington,Belgrade,Constitutional Amendment 5,,,Yes,54
+Washington,Belgrade,Constitutional Amendment 5,,,No,199
+Washington,Caledonia,State Auditor,,REP,Scott Fitzpatrick,109
+Washington,Caledonia,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,34
+Washington,Caledonia,U.S. House,2,REP,Peter A. Pfeifer,11
+Washington,Caledonia,U.S. House,2,REP,Brandon Wilkinson,15
+Washington,Caledonia,U.S. House,2,REP,Ann Wagner,87
+Washington,Caledonia,U.S. House,2,REP,Matthew R. Grant,15
+Washington,Caledonia,U.S. House,2,REP,Elizabeth Sparks-Holmes,15
+Washington,Caledonia,State House,144,REP,Chris Dodson Dinkins,95
+Washington,Caledonia,State House,144,REP,Tony Harbison,67
+Washington,Caledonia,Associate Circuit Judge Division 8,,REP,Tony Dorsett,119
+Washington,Caledonia,County Commissioner District 2,,REP,Lynn Portell,134
+Washington,Caledonia,Presiding Commissioner,,REP,David Sansegraw,128
+Washington,Caledonia,County Clerk,,REP,"Jeanette ""Jenny"" Allen",133
+Washington,Caledonia,Circuit Clerk,,REP,Ashley Drummond Gum,129
+Washington,Caledonia,Recorder of Deeds,,REP,Jamie Miner,128
+Washington,Caledonia,County Treasurer,,REP,John M. Robinson III,131
+Washington,Caledonia,Prosecuting Attorney,,REP,"John I Jones, IV",125
+Washington,Caledonia,County Collector,,REP,Kris Richards,136
+Washington,Caledonia,State Auditor,,DEM,Quentin Wilson,12
+Washington,Caledonia,State Auditor,,DEM,Gregory Upchurch,7
+Washington,Caledonia,U.S. House,2,DEM,Timothy D. Bilash,5
+Washington,Caledonia,U.S. House,2,DEM,Joan VonDras,6
+Washington,Caledonia,U.S. House,2,DEM,Fred Wellman,8
+Washington,Caledonia,State House,144,DEM,Andrew J Eye,17
+Washington,Caledonia,State Auditor,,LIB,Dustin Coffell,0
+Washington,Caledonia,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Washington,Caledonia,Constitutional Amendment 1,,,Yes,128
+Washington,Caledonia,Constitutional Amendment 1,,,No,71
+Washington,Caledonia,Constitutional Amendment 2,,,Yes,124
+Washington,Caledonia,Constitutional Amendment 2,,,No,67
+Washington,Caledonia,Constitutional Amendment 4,,,Yes,33
+Washington,Caledonia,Constitutional Amendment 4,,,No,167
+Washington,Caledonia,Constitutional Amendment 5,,,Yes,28
+Washington,Caledonia,Constitutional Amendment 5,,,No,174
+Washington,Cruise,State Auditor,,REP,Scott Fitzpatrick,105
+Washington,Cruise,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,17
+Washington,Cruise,U.S. House,2,REP,Peter A. Pfeifer,13
+Washington,Cruise,U.S. House,2,REP,Brandon Wilkinson,17
+Washington,Cruise,U.S. House,2,REP,Ann Wagner,82
+Washington,Cruise,U.S. House,2,REP,Matthew R. Grant,11
+Washington,Cruise,U.S. House,2,REP,Elizabeth Sparks-Holmes,5
+Washington,Cruise,State House,118,REP,Amy DeClue,123
+Washington,Cruise,Associate Circuit Judge Division 8,,REP,Tony Dorsett,124
+Washington,Cruise,Presiding Commissioner,,REP,David Sansegraw,121
+Washington,Cruise,County Clerk,,REP,"Jeanette ""Jenny"" Allen",124
+Washington,Cruise,Circuit Clerk,,REP,Ashley Drummond Gum,120
+Washington,Cruise,Recorder of Deeds,,REP,Jamie Miner,123
+Washington,Cruise,County Treasurer,,REP,John M. Robinson III,121
+Washington,Cruise,Prosecuting Attorney,,REP,"John I Jones, IV",123
+Washington,Cruise,County Collector,,REP,Kris Richards,121
+Washington,Cruise,State Auditor,,DEM,Quentin Wilson,30
+Washington,Cruise,State Auditor,,DEM,Gregory Upchurch,20
+Washington,Cruise,U.S. House,2,DEM,Timothy D. Bilash,13
+Washington,Cruise,U.S. House,2,DEM,Joan VonDras,23
+Washington,Cruise,U.S. House,2,DEM,Fred Wellman,20
+Washington,Cruise,State House,118,DEM,Sarah Rachel Puckett,50
+Washington,Cruise,State Auditor,,LIB,Dustin Coffell,1
+Washington,Cruise,U.S. House,2,LIB,Brandon Coulter Daugherty,2
+Washington,Cruise,Constitutional Amendment 1,,,Yes,188
+Washington,Cruise,Constitutional Amendment 1,,,No,40
+Washington,Cruise,Constitutional Amendment 2,,,Yes,165
+Washington,Cruise,Constitutional Amendment 2,,,No,61
+Washington,Cruise,Constitutional Amendment 4,,,Yes,52
+Washington,Cruise,Constitutional Amendment 4,,,No,180
+Washington,Cruise,Constitutional Amendment 5,,,Yes,51
+Washington,Cruise,Constitutional Amendment 5,,,No,180
+Washington,Ebo,State Auditor,,REP,Scott Fitzpatrick,78
+Washington,Ebo,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,15
+Washington,Ebo,U.S. House,2,REP,Peter A. Pfeifer,7
+Washington,Ebo,U.S. House,2,REP,Brandon Wilkinson,19
+Washington,Ebo,U.S. House,2,REP,Ann Wagner,52
+Washington,Ebo,U.S. House,2,REP,Matthew R. Grant,7
+Washington,Ebo,U.S. House,2,REP,Elizabeth Sparks-Holmes,5
+Washington,Ebo,State House,118,REP,Amy DeClue,28
+Washington,Ebo,State House,144,REP,Chris Dodson Dinkins,38
+Washington,Ebo,State House,144,REP,Tony Harbison,28
+Washington,Ebo,Associate Circuit Judge Division 8,,REP,Tony Dorsett,81
+Washington,Ebo,Presiding Commissioner,,REP,David Sansegraw,87
+Washington,Ebo,County Clerk,,REP,"Jeanette ""Jenny"" Allen",88
+Washington,Ebo,Circuit Clerk,,REP,Ashley Drummond Gum,84
+Washington,Ebo,Recorder of Deeds,,REP,Jamie Miner,82
+Washington,Ebo,County Treasurer,,REP,John M. Robinson III,84
+Washington,Ebo,Prosecuting Attorney,,REP,"John I Jones, IV",79
+Washington,Ebo,County Collector,,REP,Kris Richards,90
+Washington,Ebo,State Auditor,,DEM,Quentin Wilson,9
+Washington,Ebo,State Auditor,,DEM,Gregory Upchurch,8
+Washington,Ebo,U.S. House,2,DEM,Timothy D. Bilash,5
+Washington,Ebo,U.S. House,2,DEM,Joan VonDras,7
+Washington,Ebo,U.S. House,2,DEM,Fred Wellman,6
+Washington,Ebo,State House,118,DEM,Sarah Rachel Puckett,1
+Washington,Ebo,State House,144,DEM,Andrew J Eye,17
+Washington,Ebo,State Auditor,,LIB,Dustin Coffell,0
+Washington,Ebo,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Washington,Ebo,Constitutional Amendment 1,,,Yes,82
+Washington,Ebo,Constitutional Amendment 1,,,No,47
+Washington,Ebo,Constitutional Amendment 2,,,Yes,92
+Washington,Ebo,Constitutional Amendment 2,,,No,35
+Washington,Ebo,Constitutional Amendment 4,,,Yes,26
+Washington,Ebo,Constitutional Amendment 4,,,No,105
+Washington,Ebo,Constitutional Amendment 5,,,Yes,23
+Washington,Ebo,Constitutional Amendment 5,,,No,108
+Washington,Irondale,State Auditor,,REP,Scott Fitzpatrick,114
+Washington,Irondale,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,22
+Washington,Irondale,U.S. House,2,REP,Peter A. Pfeifer,13
+Washington,Irondale,U.S. House,2,REP,Brandon Wilkinson,24
+Washington,Irondale,U.S. House,2,REP,Ann Wagner,90
+Washington,Irondale,U.S. House,2,REP,Matthew R. Grant,8
+Washington,Irondale,U.S. House,2,REP,Elizabeth Sparks-Holmes,8
+Washington,Irondale,State House,144,REP,Chris Dodson Dinkins,101
+Washington,Irondale,State House,144,REP,Tony Harbison,54
+Washington,Irondale,Associate Circuit Judge Division 8,,REP,Tony Dorsett,129
+Washington,Irondale,County Commissioner District 2,,REP,Lynn Portell,129
+Washington,Irondale,Presiding Commissioner,,REP,David Sansegraw,126
+Washington,Irondale,County Clerk,,REP,"Jeanette ""Jenny"" Allen",134
+Washington,Irondale,Circuit Clerk,,REP,Ashley Drummond Gum,128
+Washington,Irondale,Recorder of Deeds,,REP,Jamie Miner,127
+Washington,Irondale,County Treasurer,,REP,John M. Robinson III,130
+Washington,Irondale,Prosecuting Attorney,,REP,"John I Jones, IV",127
+Washington,Irondale,County Collector,,REP,Kris Richards,131
+Washington,Irondale,State Auditor,,DEM,Quentin Wilson,27
+Washington,Irondale,State Auditor,,DEM,Gregory Upchurch,32
+Washington,Irondale,U.S. House,2,DEM,Timothy D. Bilash,11
+Washington,Irondale,U.S. House,2,DEM,Joan VonDras,25
+Washington,Irondale,U.S. House,2,DEM,Fred Wellman,23
+Washington,Irondale,State House,144,DEM,Andrew J Eye,55
+Washington,Irondale,State Auditor,,LIB,Dustin Coffell,1
+Washington,Irondale,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Washington,Irondale,Constitutional Amendment 1,,,Yes,168
+Washington,Irondale,Constitutional Amendment 1,,,No,70
+Washington,Irondale,Constitutional Amendment 2,,,Yes,165
+Washington,Irondale,Constitutional Amendment 2,,,No,71
+Washington,Irondale,Constitutional Amendment 4,,,Yes,40
+Washington,Irondale,Constitutional Amendment 4,,,No,202
+Washington,Irondale,Constitutional Amendment 5,,,Yes,33
+Washington,Irondale,Constitutional Amendment 5,,,No,206
+Washington,Old Mines,State Auditor,,REP,Scott Fitzpatrick,248
+Washington,Old Mines,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,22
+Washington,Old Mines,U.S. House,2,REP,Peter A. Pfeifer,13
+Washington,Old Mines,U.S. House,2,REP,Brandon Wilkinson,32
+Washington,Old Mines,U.S. House,2,REP,Ann Wagner,198
+Washington,Old Mines,U.S. House,2,REP,Matthew R. Grant,19
+Washington,Old Mines,U.S. House,2,REP,Elizabeth Sparks-Holmes,9
+Washington,Old Mines,State House,118,REP,Amy DeClue,248
+Washington,Old Mines,State House,144,REP,Chris Dodson Dinkins,1
+Washington,Old Mines,State House,144,REP,Tony Harbison,2
+Washington,Old Mines,Associate Circuit Judge Division 8,,REP,Tony Dorsett,247
+Washington,Old Mines,Presiding Commissioner,,REP,David Sansegraw,255
+Washington,Old Mines,County Clerk,,REP,"Jeanette ""Jenny"" Allen",266
+Washington,Old Mines,Circuit Clerk,,REP,Ashley Drummond Gum,257
+Washington,Old Mines,Recorder of Deeds,,REP,Jamie Miner,261
+Washington,Old Mines,County Treasurer,,REP,John M. Robinson III,248
+Washington,Old Mines,Prosecuting Attorney,,REP,"John I Jones, IV",248
+Washington,Old Mines,County Collector,,REP,Kris Richards,262
+Washington,Old Mines,State Auditor,,DEM,Quentin Wilson,47
+Washington,Old Mines,State Auditor,,DEM,Gregory Upchurch,36
+Washington,Old Mines,U.S. House,2,DEM,Timothy D. Bilash,15
+Washington,Old Mines,U.S. House,2,DEM,Joan VonDras,45
+Washington,Old Mines,U.S. House,2,DEM,Fred Wellman,26
+Washington,Old Mines,State House,118,DEM,Sarah Rachel Puckett,78
+Washington,Old Mines,State House,144,DEM,Andrew J Eye,3
+Washington,Old Mines,State Auditor,,LIB,Dustin Coffell,4
+Washington,Old Mines,U.S. House,2,LIB,Brandon Coulter Daugherty,4
+Washington,Old Mines,Constitutional Amendment 1,,,Yes,302
+Washington,Old Mines,Constitutional Amendment 1,,,No,116
+Washington,Old Mines,Constitutional Amendment 2,,,Yes,286
+Washington,Old Mines,Constitutional Amendment 2,,,No,126
+Washington,Old Mines,Constitutional Amendment 4,,,Yes,92
+Washington,Old Mines,Constitutional Amendment 4,,,No,324
+Washington,Old Mines,Constitutional Amendment 5,,,Yes,63
+Washington,Old Mines,Constitutional Amendment 5,,,No,354
+Washington,Potosi North,State Auditor,,REP,Scott Fitzpatrick,196
+Washington,Potosi North,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Washington,Potosi North,U.S. House,2,REP,Peter A. Pfeifer,16
+Washington,Potosi North,U.S. House,2,REP,Brandon Wilkinson,29
+Washington,Potosi North,U.S. House,2,REP,Ann Wagner,152
+Washington,Potosi North,U.S. House,2,REP,Matthew R. Grant,14
+Washington,Potosi North,U.S. House,2,REP,Elizabeth Sparks-Holmes,14
+Washington,Potosi North,State House,118,REP,Amy DeClue,148
+Washington,Potosi North,State House,144,REP,Chris Dodson Dinkins,57
+Washington,Potosi North,State House,144,REP,Tony Harbison,22
+Washington,Potosi North,Associate Circuit Judge Division 8,,REP,Tony Dorsett,209
+Washington,Potosi North,Presiding Commissioner,,REP,David Sansegraw,206
+Washington,Potosi North,County Clerk,,REP,"Jeanette ""Jenny"" Allen",215
+Washington,Potosi North,Circuit Clerk,,REP,Ashley Drummond Gum,212
+Washington,Potosi North,Recorder of Deeds,,REP,Jamie Miner,212
+Washington,Potosi North,County Treasurer,,REP,John M. Robinson III,203
+Washington,Potosi North,Prosecuting Attorney,,REP,"John I Jones, IV",205
+Washington,Potosi North,County Collector,,REP,Kris Richards,216
+Washington,Potosi North,State Auditor,,DEM,Quentin Wilson,32
+Washington,Potosi North,State Auditor,,DEM,Gregory Upchurch,18
+Washington,Potosi North,U.S. House,2,DEM,Timothy D. Bilash,14
+Washington,Potosi North,U.S. House,2,DEM,Joan VonDras,30
+Washington,Potosi North,U.S. House,2,DEM,Fred Wellman,8
+Washington,Potosi North,State House,118,DEM,Sarah Rachel Puckett,39
+Washington,Potosi North,State House,144,DEM,Andrew J Eye,11
+Washington,Potosi North,State Auditor,,LIB,Dustin Coffell,0
+Washington,Potosi North,U.S. House,2,LIB,Brandon Coulter Daugherty,0
+Washington,Potosi North,Constitutional Amendment 1,,,Yes,244
+Washington,Potosi North,Constitutional Amendment 1,,,No,80
+Washington,Potosi North,Constitutional Amendment 2,,,Yes,230
+Washington,Potosi North,Constitutional Amendment 2,,,No,88
+Washington,Potosi North,Constitutional Amendment 5,,,Yes,44
+Washington,Potosi North,Constitutional Amendment 5,,,No,280
+Washington,Potosi North,Constitutional Amendment 4,,,Yes,77
+Washington,Potosi North,Constitutional Amendment 4,,,No,245
+Washington,Potosi South,State Auditor,,REP,Scott Fitzpatrick,257
+Washington,Potosi South,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,33
+Washington,Potosi South,U.S. House,2,REP,Peter A. Pfeifer,24
+Washington,Potosi South,U.S. House,2,REP,Brandon Wilkinson,40
+Washington,Potosi South,U.S. House,2,REP,Ann Wagner,198
+Washington,Potosi South,U.S. House,2,REP,Matthew R. Grant,21
+Washington,Potosi South,U.S. House,2,REP,Elizabeth Sparks-Holmes,18
+Washington,Potosi South,State House,118,REP,Amy DeClue,85
+Washington,Potosi South,State House,144,REP,Chris Dodson Dinkins,162
+Washington,Potosi South,State House,144,REP,Tony Harbison,62
+Washington,Potosi South,Associate Circuit Judge Division 8,,REP,Tony Dorsett,278
+Washington,Potosi South,County Commissioner District 2,,REP,Lynn Portell,307
+Washington,Potosi South,Presiding Commissioner,,REP,David Sansegraw,286
+Washington,Potosi South,County Clerk,,REP,"Jeanette ""Jenny"" Allen",305
+Washington,Potosi South,Circuit Clerk,,REP,Ashley Drummond Gum,293
+Washington,Potosi South,Recorder of Deeds,,REP,Jamie Miner,289
+Washington,Potosi South,County Treasurer,,REP,John M. Robinson III,282
+Washington,Potosi South,Prosecuting Attorney,,REP,"John I Jones, IV",269
+Washington,Potosi South,County Collector,,REP,Kris Richards,292
+Washington,Potosi South,State Auditor,,DEM,Quentin Wilson,39
+Washington,Potosi South,State Auditor,,DEM,Gregory Upchurch,24
+Washington,Potosi South,U.S. House,2,DEM,Timothy D. Bilash,20
+Washington,Potosi South,U.S. House,2,DEM,Joan VonDras,28
+Washington,Potosi South,U.S. House,2,DEM,Fred Wellman,13
+Washington,Potosi South,State House,118,DEM,Sarah Rachel Puckett,21
+Washington,Potosi South,State House,144,DEM,Andrew J Eye,40
+Washington,Potosi South,State Auditor,,LIB,Dustin Coffell,2
+Washington,Potosi South,U.S. House,2,LIB,Brandon Coulter Daugherty,2
+Washington,Potosi South,Constitutional Amendment 1,,,Yes,324
+Washington,Potosi South,Constitutional Amendment 1,,,No,119
+Washington,Potosi South,Constitutional Amendment 2,,,Yes,308
+Washington,Potosi South,Constitutional Amendment 2,,,No,127
+Washington,Potosi South,Constitutional Amendment 4,,,Yes,102
+Washington,Potosi South,Constitutional Amendment 4,,,No,340
+Washington,Potosi South,Constitutional Amendment 5,,,Yes,72
+Washington,Potosi South,Constitutional Amendment 5,,,No,369
+Washington,Richwoods,State Auditor,,REP,Scott Fitzpatrick,106
+Washington,Richwoods,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,23
+Washington,Richwoods,U.S. House,2,REP,Peter A. Pfeifer,13
+Washington,Richwoods,U.S. House,2,REP,Brandon Wilkinson,9
+Washington,Richwoods,U.S. House,2,REP,Ann Wagner,103
+Washington,Richwoods,U.S. House,2,REP,Matthew R. Grant,6
+Washington,Richwoods,U.S. House,2,REP,Elizabeth Sparks-Holmes,4
+Washington,Richwoods,State House,118,REP,Amy DeClue,117
+Washington,Richwoods,State House,144,REP,Chris Dodson Dinkins,8
+Washington,Richwoods,State House,144,REP,Tony Harbison,6
+Washington,Richwoods,Associate Circuit Judge Division 8,,REP,Tony Dorsett,122
+Washington,Richwoods,Presiding Commissioner,,REP,David Sansegraw,117
+Washington,Richwoods,County Clerk,,REP,"Jeanette ""Jenny"" Allen",124
+Washington,Richwoods,Circuit Clerk,,REP,Ashley Drummond Gum,119
+Washington,Richwoods,Recorder of Deeds,,REP,Jamie Miner,123
+Washington,Richwoods,County Treasurer,,REP,John M. Robinson III,118
+Washington,Richwoods,Prosecuting Attorney,,REP,"John I Jones, IV",115
+Washington,Richwoods,County Collector,,REP,Kris Richards,126
+Washington,Richwoods,State Auditor,,DEM,Quentin Wilson,26
+Washington,Richwoods,State Auditor,,DEM,Gregory Upchurch,21
+Washington,Richwoods,U.S. House,2,DEM,Timothy D. Bilash,9
+Washington,Richwoods,U.S. House,2,DEM,Joan VonDras,26
+Washington,Richwoods,U.S. House,2,DEM,Fred Wellman,15
+Washington,Richwoods,State House,118,DEM,Sarah Rachel Puckett,44
+Washington,Richwoods,State House,144,DEM,Andrew J Eye,6
+Washington,Richwoods,State Auditor,,LIB,Dustin Coffell,1
+Washington,Richwoods,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Washington,Richwoods,Constitutional Amendment 1,,,Yes,170
+Washington,Richwoods,Constitutional Amendment 1,,,No,43
+Washington,Richwoods,Constitutional Amendment 2,,,Yes,165
+Washington,Richwoods,Constitutional Amendment 2,,,No,44
+Washington,Richwoods,Constitutional Amendment 4,,,Yes,43
+Washington,Richwoods,Constitutional Amendment 4,,,No,168
+Washington,Richwoods,Constitutional Amendment 5,,,Yes,49
+Washington,Richwoods,Constitutional Amendment 5,,,No,163
+Washington,Shirley,State Auditor,,REP,Scott Fitzpatrick,67
+Washington,Shirley,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,15
+Washington,Shirley,U.S. House,2,REP,Peter A. Pfeifer,8
+Washington,Shirley,U.S. House,2,REP,Brandon Wilkinson,12
+Washington,Shirley,U.S. House,2,REP,Ann Wagner,52
+Washington,Shirley,U.S. House,2,REP,Matthew R. Grant,9
+Washington,Shirley,U.S. House,2,REP,Elizabeth Sparks-Holmes,4
+Washington,Shirley,State House,144,REP,Chris Dodson Dinkins,60
+Washington,Shirley,State House,144,REP,Tony Harbison,31
+Washington,Shirley,Associate Circuit Judge Division 8,,REP,Tony Dorsett,80
+Washington,Shirley,County Commissioner District 2,,REP,Lynn Portell,84
+Washington,Shirley,Presiding Commissioner,,REP,David Sansegraw,76
+Washington,Shirley,County Clerk,,REP,"Jeanette ""Jenny"" Allen",82
+Washington,Shirley,Circuit Clerk,,REP,Ashley Drummond Gum,80
+Washington,Shirley,Recorder of Deeds,,REP,Jamie Miner,84
+Washington,Shirley,County Treasurer,,REP,John M. Robinson III,79
+Washington,Shirley,Prosecuting Attorney,,REP,"John I Jones, IV",72
+Washington,Shirley,County Collector,,REP,Kris Richards,83
+Washington,Shirley,State Auditor,,DEM,Quentin Wilson,11
+Washington,Shirley,State Auditor,,DEM,Gregory Upchurch,5
+Washington,Shirley,U.S. House,2,DEM,Timothy D. Bilash,5
+Washington,Shirley,U.S. House,2,DEM,Joan VonDras,7
+Washington,Shirley,U.S. House,2,DEM,Fred Wellman,4
+Washington,Shirley,State House,144,DEM,Andrew J Eye,17
+Washington,Shirley,State Auditor,,LIB,Dustin Coffell,1
+Washington,Shirley,U.S. House,2,LIB,Brandon Coulter Daugherty,1
+Washington,Shirley,Constitutional Amendment 1,,,Yes,66
+Washington,Shirley,Constitutional Amendment 1,,,No,52
+Washington,Shirley,Constitutional Amendment 2,,,Yes,72
+Washington,Shirley,Constitutional Amendment 2,,,No,44
+Washington,Shirley,Constitutional Amendment 4,,,Yes,10
+Washington,Shirley,Constitutional Amendment 4,,,No,107
+Washington,Shirley,Constitutional Amendment 5,,,Yes,11
+Washington,Shirley,Constitutional Amendment 5,,,No,108
+Washington,Stoney Point,State Auditor,,REP,Scott Fitzpatrick,185
+Washington,Stoney Point,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,32
+Washington,Stoney Point,U.S. House,2,REP,Peter A. Pfeifer,17
+Washington,Stoney Point,U.S. House,2,REP,Brandon Wilkinson,36
+Washington,Stoney Point,U.S. House,2,REP,Ann Wagner,143
+Washington,Stoney Point,U.S. House,2,REP,Matthew R. Grant,15
+Washington,Stoney Point,U.S. House,2,REP,Elizabeth Sparks-Holmes,13
+Washington,Stoney Point,State House,118,REP,Amy DeClue,34
+Washington,Stoney Point,State House,144,REP,Chris Dodson Dinkins,151
+Washington,Stoney Point,State House,144,REP,Tony Harbison,54
+Washington,Stoney Point,Associate Circuit Judge Division 8,,REP,Tony Dorsett,206
+Washington,Stoney Point,County Commissioner District 2,,REP,Lynn Portell,158
+Washington,Stoney Point,Presiding Commissioner,,REP,David Sansegraw,197
+Washington,Stoney Point,County Clerk,,REP,"Jeanette ""Jenny"" Allen",216
+Washington,Stoney Point,Circuit Clerk,,REP,Ashley Drummond Gum,209
+Washington,Stoney Point,Recorder of Deeds,,REP,Jamie Miner,210
+Washington,Stoney Point,County Treasurer,,REP,John M. Robinson III,198
+Washington,Stoney Point,Prosecuting Attorney,,REP,"John I Jones, IV",195
+Washington,Stoney Point,County Collector,,REP,Kris Richards,211
+Washington,Stoney Point,State Auditor,,DEM,Quentin Wilson,25
+Washington,Stoney Point,State Auditor,,DEM,Gregory Upchurch,31
+Washington,Stoney Point,U.S. House,2,DEM,Timothy D. Bilash,11
+Washington,Stoney Point,U.S. House,2,DEM,Joan VonDras,23
+Washington,Stoney Point,U.S. House,2,DEM,Fred Wellman,22
+Washington,Stoney Point,State House,118,DEM,Sarah Rachel Puckett,7
+Washington,Stoney Point,State House,144,DEM,Andrew J Eye,49
+Washington,Stoney Point,State Auditor,,LIB,Dustin Coffell,3
+Washington,Stoney Point,U.S. House,2,LIB,Brandon Coulter Daugherty,4
+Washington,Stoney Point,Constitutional Amendment 1,,,Yes,218
+Washington,Stoney Point,Constitutional Amendment 1,,,No,107
+Washington,Stoney Point,Constitutional Amendment 2,,,Yes,210
+Washington,Stoney Point,Constitutional Amendment 2,,,No,109
+Washington,Stoney Point,Constitutional Amendment 4,,,Yes,71
+Washington,Stoney Point,Constitutional Amendment 4,,,No,256
+Washington,Stoney Point,Constitutional Amendment 5,,,Yes,46
+Washington,Stoney Point,Constitutional Amendment 5,,,No,281

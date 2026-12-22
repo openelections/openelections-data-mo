@@ -1,0 +1,28 @@
+SECTION	ANDERSON 1-2, PORTAGE 3
+BALLOTS	775	192
+NOTE	Convention: printed Total Votes = sum of candidates; Undervote/Overvote printed in addition (candidate votes + UV + OV = total ballots 192 for amendments)
+BOX	CONSTITUTIONAL AMENDMENT NO. 1
+CANDS	YES	NO
+TOTAL	184
+UV	7
+OV	1
+ROW	ANDERSON 1-2, PORTAGE 3	128	56
+BOX	CONSTITUTIONAL AMENDMENT NO. 2
+CANDS	YES	NO
+TOTAL	180
+UV	12
+OV	0
+ROW	ANDERSON 1-2, PORTAGE 3	125	55
+BOX	CONSTITUTIONAL AMENDMENT NO. 4
+CANDS	YES	NO
+TOTAL	189
+UV	3
+OV	0
+ROW	ANDERSON 1-2, PORTAGE 3	27	162
+BOX	CONSTITUTIONAL AMENDMENT NO. 5
+CANDS	YES	NO
+TOTAL	188
+UV	4
+OV	0
+ROW	ANDERSON 1-2, PORTAGE 3	32	156
+NOTE	p03: all boxes check: sum(cands)+UV+OV = 192; sum(cands) = printed Total; Amendment No. 3 is not printed on this page

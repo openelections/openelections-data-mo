@@ -1,0 +1,29 @@
+State Auditor (REP) (Vote for 1) REP
+KIND	continuation
+CANDS	Unresolved Write-In
+Brosely	0
+Cane Creek/Moark	0
+Fisk	0
+Hendrickson	0
+Hillview	0
+Kinyon	0
+Lake Road	0
+Neelyville	0
+Oak Brier	0
+Oak Grove	0
+Poplar Bluff-Wd.1	0
+Poplar Bluff-Wd.2	0
+Poplar Bluff-Wd.3	0
+Poplar Bluff-Wd.4	0
+Poplar Bluff-Wd.5	0
+Qulin/Oglesville/Fagus	0
+Rombauer	0
+Sale Barn	0
+Twin Springs	0
+Walton Chapel	0
+Wappapello	0
+Absentee	0
+Central Poll	0
+Provisional	0
+Federal	0
+TOTAL	0

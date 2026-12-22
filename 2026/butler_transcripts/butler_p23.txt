@@ -1,0 +1,14 @@
+TITLE	State Representative 150th District (REP) (Vote for  1)
+CANDS	Cameron Bunting Parker (REP)	Total Votes
+Cane Creek/Moark	5	19	3	100.00%	3
+Hillview	341	1,414	284	100.00%	284
+Neelyville	121	589	99	100.00%	99
+Qulin/Oglesville/Fagus	86	359	70	100.00%	70
+Sale Barn	19	58	16	100.00%	16
+Twin Springs	269	1,073	229	100.00%	229
+Absentee	64	0	49	100.00%	49
+Central Poll	2	0	1	100.00%	1
+Provisional	0	0	0		0
+Federal	0	0	0		0
+TOTAL	907	3,512	751	100.00%	751
+NOTE	23: header party line "REP" printed below title; extra stacked-header column pair "Unresolved Write-In" prints 0 values (not transcribed); "Cumulative 0/0, Cumulative - Total 0/0, County - Total 907/3,512 + 751" rows not transcribed

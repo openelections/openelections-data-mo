@@ -1,0 +1,458 @@
+county,precinct,office,district,party,candidate,votes
+Moniteau,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,135
+Moniteau,ABSENTEE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,25
+Moniteau,ABSENTEE,U.S. House,5,REP,Brad Patty,14
+Moniteau,ABSENTEE,U.S. House,5,REP,Brett Hueffmeier,22
+Moniteau,ABSENTEE,U.S. House,5,REP,Taylor Burks,37
+Moniteau,ABSENTEE,U.S. House,5,REP,Rick Brattin,67
+Moniteau,ABSENTEE,U.S. House,5,REP,Berton A. Knox,1
+Moniteau,ABSENTEE,U.S. House,5,REP,Micah Beebe,16
+Moniteau,ABSENTEE,State Senate,6,REP,Jake Vogel,52
+Moniteau,ABSENTEE,State Senate,6,REP,Derrick Spicer,21
+Moniteau,ABSENTEE,State Senate,6,REP,Lisa Thomas,8
+Moniteau,ABSENTEE,State Senate,6,REP,Amber Buckles,3
+Moniteau,ABSENTEE,State Senate,6,REP,Rudy Veit,49
+Moniteau,ABSENTEE,State Senate,6,REP,Ike Skelton,39
+Moniteau,ABSENTEE,State House,58,REP,Willard Haley,150
+Moniteau,ABSENTEE,Circuit Judge,26 Division 3,REP,Aaron Koeppen,140
+Moniteau,ABSENTEE,Associate Circuit Judge,,REP,Aaron J Martin,148
+Moniteau,ABSENTEE,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,64
+Moniteau,ABSENTEE,Presiding Commissioner of the County Commission,,REP,James Bonecutter,111
+Moniteau,ABSENTEE,County Clerk,,REP,Roberta Elliott,166
+Moniteau,ABSENTEE,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,155
+Moniteau,ABSENTEE,County Treasurer,,REP,Sarah B. Jones,158
+Moniteau,ABSENTEE,Prosecuting Attorney,,REP,Derik Kinde,146
+Moniteau,ABSENTEE,Collector of Revenue,,REP,Russell P. Hill,152
+Moniteau,ABSENTEE,State Auditor,,DEM,Quentin Wilson,34
+Moniteau,ABSENTEE,State Auditor,,DEM,Gregory Upchurch,6
+Moniteau,ABSENTEE,U.S. House,5,DEM,"Emanuel Cleaver, II",41
+Moniteau,ABSENTEE,State Senate,6,DEM,J. Don Salcedo,40
+Moniteau,ABSENTEE,State House,58,DEM,Roger Korenberg,42
+Moniteau,ABSENTEE,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,ABSENTEE,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,ABSENTEE,Moreau Township Committeeman,,REP,Ryan Fisher,6
+Moniteau,ABSENTEE,Moreau Township Committeeman,,REP,Greg Robinson,9
+Moniteau,ABSENTEE,Constitutional Amendment 1,,,Yes,191
+Moniteau,ABSENTEE,Constitutional Amendment 1,,,No,43
+Moniteau,ABSENTEE,Constitutional Amendment 2,,,Yes,168
+Moniteau,ABSENTEE,Constitutional Amendment 2,,,No,58
+Moniteau,ABSENTEE,Constitutional Amendment 4,,,Yes,50
+Moniteau,ABSENTEE,Constitutional Amendment 4,,,No,187
+Moniteau,ABSENTEE,Constitutional Amendment 5,,,Yes,28
+Moniteau,ABSENTEE,Constitutional Amendment 5,,,No,208
+Moniteau,ABSENTEE,Question: Mid-Mo Ambulance District,,,Yes,162
+Moniteau,ABSENTEE,Question: Mid-Mo Ambulance District,,,No,71
+Moniteau,CALIFORNIA 1 AND 2,State Auditor,,REP,Scott Fitzpatrick,346
+Moniteau,CALIFORNIA 1 AND 2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,37
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,REP,Brad Patty,26
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,REP,Brett Hueffmeier,35
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,REP,Taylor Burks,110
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,REP,Rick Brattin,158
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,REP,Berton A. Knox,16
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,REP,Micah Beebe,26
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,REP,Jake Vogel,114
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,REP,Derrick Spicer,87
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,REP,Lisa Thomas,28
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,REP,Amber Buckles,13
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,REP,Rudy Veit,85
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,REP,Ike Skelton,79
+Moniteau,CALIFORNIA 1 AND 2,State House,58,REP,Willard Haley,341
+Moniteau,CALIFORNIA 1 AND 2,Circuit Judge,26 Division 3,REP,Aaron Koeppen,337
+Moniteau,CALIFORNIA 1 AND 2,Associate Circuit Judge,,REP,Aaron J Martin,358
+Moniteau,CALIFORNIA 1 AND 2,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,156
+Moniteau,CALIFORNIA 1 AND 2,Presiding Commissioner of the County Commission,,REP,James Bonecutter,258
+Moniteau,CALIFORNIA 1 AND 2,County Clerk,,REP,Roberta Elliott,364
+Moniteau,CALIFORNIA 1 AND 2,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,368
+Moniteau,CALIFORNIA 1 AND 2,County Treasurer,,REP,Sarah B. Jones,364
+Moniteau,CALIFORNIA 1 AND 2,Prosecuting Attorney,,REP,Derik Kinde,358
+Moniteau,CALIFORNIA 1 AND 2,Collector of Revenue,,REP,Russell P. Hill,361
+Moniteau,CALIFORNIA 1 AND 2,State Auditor,,DEM,Quentin Wilson,48
+Moniteau,CALIFORNIA 1 AND 2,State Auditor,,DEM,Gregory Upchurch,19
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,DEM,"Emanuel Cleaver, II",73
+Moniteau,CALIFORNIA 1 AND 2,State Senate,6,DEM,J. Don Salcedo,73
+Moniteau,CALIFORNIA 1 AND 2,State House,58,DEM,Roger Korenberg,75
+Moniteau,CALIFORNIA 1 AND 2,State Auditor,,LIB,Dustin Coffell,1
+Moniteau,CALIFORNIA 1 AND 2,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 1,,,Yes,415
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 1,,,No,96
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 2,,,Yes,381
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 2,,,No,114
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 4,,,Yes,92
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 4,,,No,425
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 5,,,Yes,59
+Moniteau,CALIFORNIA 1 AND 2,Constitutional Amendment 5,,,No,458
+Moniteau,CALIFORNIA 1 AND 2,Question: Mid-Mo Ambulance District,,,Yes,333
+Moniteau,CALIFORNIA 1 AND 2,Question: Mid-Mo Ambulance District,,,No,178
+Moniteau,CALIFORNIA 3,State Auditor,,REP,Scott Fitzpatrick,321
+Moniteau,CALIFORNIA 3,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,46
+Moniteau,CALIFORNIA 3,U.S. House,5,REP,Brad Patty,28
+Moniteau,CALIFORNIA 3,U.S. House,5,REP,Brett Hueffmeier,37
+Moniteau,CALIFORNIA 3,U.S. House,5,REP,Taylor Burks,103
+Moniteau,CALIFORNIA 3,U.S. House,5,REP,Rick Brattin,156
+Moniteau,CALIFORNIA 3,U.S. House,5,REP,Berton A. Knox,10
+Moniteau,CALIFORNIA 3,U.S. House,5,REP,Micah Beebe,31
+Moniteau,CALIFORNIA 3,State Senate,6,REP,Jake Vogel,119
+Moniteau,CALIFORNIA 3,State Senate,6,REP,Derrick Spicer,86
+Moniteau,CALIFORNIA 3,State Senate,6,REP,Lisa Thomas,33
+Moniteau,CALIFORNIA 3,State Senate,6,REP,Amber Buckles,8
+Moniteau,CALIFORNIA 3,State Senate,6,REP,Rudy Veit,69
+Moniteau,CALIFORNIA 3,State Senate,6,REP,Ike Skelton,84
+Moniteau,CALIFORNIA 3,State House,58,REP,Willard Haley,353
+Moniteau,CALIFORNIA 3,Circuit Judge,26 Division 3,REP,Aaron Koeppen,335
+Moniteau,CALIFORNIA 3,Associate Circuit Judge,,REP,Aaron J Martin,362
+Moniteau,CALIFORNIA 3,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,149
+Moniteau,CALIFORNIA 3,Presiding Commissioner of the County Commission,,REP,James Bonecutter,253
+Moniteau,CALIFORNIA 3,County Clerk,,REP,Roberta Elliott,366
+Moniteau,CALIFORNIA 3,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,365
+Moniteau,CALIFORNIA 3,County Treasurer,,REP,Sarah B. Jones,364
+Moniteau,CALIFORNIA 3,Prosecuting Attorney,,REP,Derik Kinde,358
+Moniteau,CALIFORNIA 3,Collector of Revenue,,REP,Russell P. Hill,359
+Moniteau,CALIFORNIA 3,State Auditor,,DEM,Quentin Wilson,37
+Moniteau,CALIFORNIA 3,State Auditor,,DEM,Gregory Upchurch,21
+Moniteau,CALIFORNIA 3,U.S. House,5,DEM,"Emanuel Cleaver, II",58
+Moniteau,CALIFORNIA 3,State Senate,6,DEM,J. Don Salcedo,59
+Moniteau,CALIFORNIA 3,State House,58,DEM,Roger Korenberg,60
+Moniteau,CALIFORNIA 3,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,CALIFORNIA 3,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,CALIFORNIA 3,Constitutional Amendment 1,,,Yes,389
+Moniteau,CALIFORNIA 3,Constitutional Amendment 1,,,No,93
+Moniteau,CALIFORNIA 3,Constitutional Amendment 2,,,Yes,354
+Moniteau,CALIFORNIA 3,Constitutional Amendment 2,,,No,115
+Moniteau,CALIFORNIA 3,Constitutional Amendment 4,,,Yes,96
+Moniteau,CALIFORNIA 3,Constitutional Amendment 4,,,No,394
+Moniteau,CALIFORNIA 3,Constitutional Amendment 5,,,Yes,74
+Moniteau,CALIFORNIA 3,Constitutional Amendment 5,,,No,418
+Moniteau,CALIFORNIA 3,Question: Mid-Mo Ambulance District,,,Yes,318
+Moniteau,CALIFORNIA 3,Question: Mid-Mo Ambulance District,,,No,166
+Moniteau,CLARKSBURG,State Auditor,,REP,Scott Fitzpatrick,91
+Moniteau,CLARKSBURG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,10
+Moniteau,CLARKSBURG,U.S. House,5,REP,Brad Patty,9
+Moniteau,CLARKSBURG,U.S. House,5,REP,Brett Hueffmeier,10
+Moniteau,CLARKSBURG,U.S. House,5,REP,Taylor Burks,19
+Moniteau,CLARKSBURG,U.S. House,5,REP,Rick Brattin,51
+Moniteau,CLARKSBURG,U.S. House,5,REP,Berton A. Knox,0
+Moniteau,CLARKSBURG,U.S. House,5,REP,Micah Beebe,9
+Moniteau,CLARKSBURG,State Senate,6,REP,Jake Vogel,24
+Moniteau,CLARKSBURG,State Senate,6,REP,Derrick Spicer,15
+Moniteau,CLARKSBURG,State Senate,6,REP,Lisa Thomas,11
+Moniteau,CLARKSBURG,State Senate,6,REP,Amber Buckles,2
+Moniteau,CLARKSBURG,State Senate,6,REP,Rudy Veit,28
+Moniteau,CLARKSBURG,State Senate,6,REP,Ike Skelton,28
+Moniteau,CLARKSBURG,State House,58,REP,Willard Haley,88
+Moniteau,CLARKSBURG,Circuit Judge,26 Division 3,REP,Aaron Koeppen,84
+Moniteau,CLARKSBURG,Associate Circuit Judge,,REP,Aaron J Martin,92
+Moniteau,CLARKSBURG,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,43
+Moniteau,CLARKSBURG,Presiding Commissioner of the County Commission,,REP,James Bonecutter,67
+Moniteau,CLARKSBURG,County Clerk,,REP,Roberta Elliott,91
+Moniteau,CLARKSBURG,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,89
+Moniteau,CLARKSBURG,County Treasurer,,REP,Sarah B. Jones,92
+Moniteau,CLARKSBURG,Prosecuting Attorney,,REP,Derik Kinde,90
+Moniteau,CLARKSBURG,Collector of Revenue,,REP,Russell P. Hill,89
+Moniteau,CLARKSBURG,State Auditor,,DEM,Quentin Wilson,5
+Moniteau,CLARKSBURG,State Auditor,,DEM,Gregory Upchurch,3
+Moniteau,CLARKSBURG,U.S. House,5,DEM,"Emanuel Cleaver, II",6
+Moniteau,CLARKSBURG,State Senate,6,DEM,J. Don Salcedo,7
+Moniteau,CLARKSBURG,State House,58,DEM,Roger Korenberg,7
+Moniteau,CLARKSBURG,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,CLARKSBURG,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,CLARKSBURG,Moreau Township Committeeman,,REP,Ryan Fisher,36
+Moniteau,CLARKSBURG,Moreau Township Committeeman,,REP,Greg Robinson,61
+Moniteau,CLARKSBURG,Constitutional Amendment 1,,,Yes,83
+Moniteau,CLARKSBURG,Constitutional Amendment 1,,,No,41
+Moniteau,CLARKSBURG,Constitutional Amendment 2,,,Yes,78
+Moniteau,CLARKSBURG,Constitutional Amendment 2,,,No,42
+Moniteau,CLARKSBURG,Constitutional Amendment 4,,,Yes,24
+Moniteau,CLARKSBURG,Constitutional Amendment 4,,,No,102
+Moniteau,CLARKSBURG,Constitutional Amendment 5,,,Yes,18
+Moniteau,CLARKSBURG,Constitutional Amendment 5,,,No,109
+Moniteau,CLARKSBURG,Question: Mid-Mo Ambulance District,,,Yes,67
+Moniteau,CLARKSBURG,Question: Mid-Mo Ambulance District,,,No,58
+Moniteau,HARMONY,State Auditor,,REP,Scott Fitzpatrick,183
+Moniteau,HARMONY,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,21
+Moniteau,HARMONY,U.S. House,5,REP,Brad Patty,15
+Moniteau,HARMONY,U.S. House,5,REP,Brett Hueffmeier,18
+Moniteau,HARMONY,U.S. House,5,REP,Taylor Burks,40
+Moniteau,HARMONY,U.S. House,5,REP,Rick Brattin,111
+Moniteau,HARMONY,U.S. House,5,REP,Berton A. Knox,3
+Moniteau,HARMONY,U.S. House,5,REP,Micah Beebe,10
+Moniteau,HARMONY,State Senate,6,REP,Jake Vogel,64
+Moniteau,HARMONY,State Senate,6,REP,Derrick Spicer,34
+Moniteau,HARMONY,State Senate,6,REP,Lisa Thomas,9
+Moniteau,HARMONY,State Senate,6,REP,Amber Buckles,4
+Moniteau,HARMONY,State Senate,6,REP,Rudy Veit,66
+Moniteau,HARMONY,State Senate,6,REP,Ike Skelton,40
+Moniteau,HARMONY,State House,58,REP,Willard Haley,191
+Moniteau,HARMONY,Circuit Judge,26 Division 3,REP,Aaron Koeppen,185
+Moniteau,HARMONY,Associate Circuit Judge,,REP,Aaron J Martin,193
+Moniteau,HARMONY,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,102
+Moniteau,HARMONY,Presiding Commissioner of the County Commission,,REP,James Bonecutter,109
+Moniteau,HARMONY,County Clerk,,REP,Roberta Elliott,199
+Moniteau,HARMONY,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,200
+Moniteau,HARMONY,County Treasurer,,REP,Sarah B. Jones,199
+Moniteau,HARMONY,Prosecuting Attorney,,REP,Derik Kinde,194
+Moniteau,HARMONY,Collector of Revenue,,REP,Russell P. Hill,192
+Moniteau,HARMONY,State Auditor,,DEM,Quentin Wilson,14
+Moniteau,HARMONY,State Auditor,,DEM,Gregory Upchurch,3
+Moniteau,HARMONY,U.S. House,5,DEM,"Emanuel Cleaver, II",16
+Moniteau,HARMONY,State Senate,6,DEM,J. Don Salcedo,16
+Moniteau,HARMONY,State House,58,DEM,Roger Korenberg,15
+Moniteau,HARMONY,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,HARMONY,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,HARMONY,Constitutional Amendment 1,,,Yes,176
+Moniteau,HARMONY,Constitutional Amendment 1,,,No,74
+Moniteau,HARMONY,Constitutional Amendment 2,,,Yes,189
+Moniteau,HARMONY,Constitutional Amendment 2,,,No,51
+Moniteau,HARMONY,Constitutional Amendment 4,,,Yes,61
+Moniteau,HARMONY,Constitutional Amendment 4,,,No,189
+Moniteau,HARMONY,Constitutional Amendment 5,,,Yes,35
+Moniteau,HARMONY,Constitutional Amendment 5,,,No,217
+Moniteau,HARMONY,Question: Mid-Mo Ambulance District,,,Yes,174
+Moniteau,HARMONY,Question: Mid-Mo Ambulance District,,,No,71
+Moniteau,HIGH POINT,State Auditor,,REP,Scott Fitzpatrick,154
+Moniteau,HIGH POINT,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Moniteau,HIGH POINT,U.S. House,5,REP,Brad Patty,24
+Moniteau,HIGH POINT,U.S. House,5,REP,Brett Hueffmeier,10
+Moniteau,HIGH POINT,U.S. House,5,REP,Taylor Burks,44
+Moniteau,HIGH POINT,U.S. House,5,REP,Rick Brattin,83
+Moniteau,HIGH POINT,U.S. House,5,REP,Berton A. Knox,5
+Moniteau,HIGH POINT,U.S. House,5,REP,Micah Beebe,2
+Moniteau,HIGH POINT,State Senate,6,REP,Jake Vogel,57
+Moniteau,HIGH POINT,State Senate,6,REP,Derrick Spicer,41
+Moniteau,HIGH POINT,State Senate,6,REP,Lisa Thomas,14
+Moniteau,HIGH POINT,State Senate,6,REP,Amber Buckles,3
+Moniteau,HIGH POINT,State Senate,6,REP,Rudy Veit,43
+Moniteau,HIGH POINT,State Senate,6,REP,Ike Skelton,30
+Moniteau,HIGH POINT,State House,58,REP,Willard Haley,173
+Moniteau,HIGH POINT,Circuit Judge,26 Division 3,REP,Aaron Koeppen,158
+Moniteau,HIGH POINT,Associate Circuit Judge,,REP,Aaron J Martin,162
+Moniteau,HIGH POINT,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,97
+Moniteau,HIGH POINT,Presiding Commissioner of the County Commission,,REP,James Bonecutter,77
+Moniteau,HIGH POINT,County Clerk,,REP,Roberta Elliott,166
+Moniteau,HIGH POINT,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,169
+Moniteau,HIGH POINT,County Treasurer,,REP,Sarah B. Jones,164
+Moniteau,HIGH POINT,Prosecuting Attorney,,REP,Derik Kinde,163
+Moniteau,HIGH POINT,Collector of Revenue,,REP,Russell P. Hill,161
+Moniteau,HIGH POINT,State Auditor,,DEM,Quentin Wilson,6
+Moniteau,HIGH POINT,State Auditor,,DEM,Gregory Upchurch,2
+Moniteau,HIGH POINT,U.S. House,5,DEM,"Emanuel Cleaver, II",9
+Moniteau,HIGH POINT,State Senate,6,DEM,J. Don Salcedo,9
+Moniteau,HIGH POINT,State House,58,DEM,Roger Korenberg,9
+Moniteau,HIGH POINT,State Auditor,,LIB,Dustin Coffell,1
+Moniteau,HIGH POINT,U.S. House,5,LIB,Randall (Randy) Langkraehr,2
+Moniteau,HIGH POINT,Constitutional Amendment 1,,,Yes,158
+Moniteau,HIGH POINT,Constitutional Amendment 1,,,No,51
+Moniteau,HIGH POINT,Constitutional Amendment 2,,,Yes,154
+Moniteau,HIGH POINT,Constitutional Amendment 2,,,No,45
+Moniteau,HIGH POINT,Constitutional Amendment 4,,,Yes,56
+Moniteau,HIGH POINT,Constitutional Amendment 4,,,No,152
+Moniteau,HIGH POINT,Constitutional Amendment 5,,,Yes,38
+Moniteau,HIGH POINT,Constitutional Amendment 5,,,No,170
+Moniteau,HIGH POINT,Question: Mid-Mo Ambulance District,,,Yes,122
+Moniteau,HIGH POINT,Question: Mid-Mo Ambulance District,,,No,77
+Moniteau,JAMESTOWN/LUPUS,State Auditor,,REP,Scott Fitzpatrick,282
+Moniteau,JAMESTOWN/LUPUS,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,45
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,REP,Brad Patty,25
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,REP,Brett Hueffmeier,39
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,REP,Taylor Burks,96
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,REP,Rick Brattin,142
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,REP,Berton A. Knox,9
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,REP,Micah Beebe,22
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,REP,Jake Vogel,71
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,REP,Derrick Spicer,73
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,REP,Lisa Thomas,35
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,REP,Amber Buckles,10
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,REP,Rudy Veit,104
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,REP,Ike Skelton,75
+Moniteau,JAMESTOWN/LUPUS,State House,58,REP,Willard Haley,321
+Moniteau,JAMESTOWN/LUPUS,Circuit Judge,26 Division 3,REP,Aaron Koeppen,303
+Moniteau,JAMESTOWN/LUPUS,Associate Circuit Judge,,REP,Aaron J Martin,314
+Moniteau,JAMESTOWN/LUPUS,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,119
+Moniteau,JAMESTOWN/LUPUS,Presiding Commissioner of the County Commission,,REP,James Bonecutter,243
+Moniteau,JAMESTOWN/LUPUS,County Clerk,,REP,Roberta Elliott,325
+Moniteau,JAMESTOWN/LUPUS,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,321
+Moniteau,JAMESTOWN/LUPUS,County Treasurer,,REP,Sarah B. Jones,322
+Moniteau,JAMESTOWN/LUPUS,Prosecuting Attorney,,REP,Derik Kinde,311
+Moniteau,JAMESTOWN/LUPUS,Collector of Revenue,,REP,Russell P. Hill,311
+Moniteau,JAMESTOWN/LUPUS,State Auditor,,DEM,Quentin Wilson,48
+Moniteau,JAMESTOWN/LUPUS,State Auditor,,DEM,Gregory Upchurch,21
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,DEM,"Emanuel Cleaver, II",69
+Moniteau,JAMESTOWN/LUPUS,State Senate,6,DEM,J. Don Salcedo,67
+Moniteau,JAMESTOWN/LUPUS,State House,58,DEM,Roger Korenberg,64
+Moniteau,JAMESTOWN/LUPUS,State Auditor,,LIB,Dustin Coffell,1
+Moniteau,JAMESTOWN/LUPUS,U.S. House,5,LIB,Randall (Randy) Langkraehr,1
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 1,,,Yes,345
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 1,,,No,131
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 2,,,Yes,351
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 2,,,No,107
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 4,,,Yes,87
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 4,,,No,393
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 5,,,Yes,62
+Moniteau,JAMESTOWN/LUPUS,Constitutional Amendment 5,,,No,418
+Moniteau,JAMESTOWN/LUPUS,Question: Mid-Mo Ambulance District,,,Yes,298
+Moniteau,JAMESTOWN/LUPUS,Question: Mid-Mo Ambulance District,,,No,175
+Moniteau,LATHAM,State Auditor,,REP,Scott Fitzpatrick,71
+Moniteau,LATHAM,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Moniteau,LATHAM,U.S. House,5,REP,Brad Patty,11
+Moniteau,LATHAM,U.S. House,5,REP,Brett Hueffmeier,13
+Moniteau,LATHAM,U.S. House,5,REP,Taylor Burks,30
+Moniteau,LATHAM,U.S. House,5,REP,Rick Brattin,27
+Moniteau,LATHAM,U.S. House,5,REP,Berton A. Knox,2
+Moniteau,LATHAM,U.S. House,5,REP,Micah Beebe,6
+Moniteau,LATHAM,State Senate,6,REP,Jake Vogel,32
+Moniteau,LATHAM,State Senate,6,REP,Derrick Spicer,19
+Moniteau,LATHAM,State Senate,6,REP,Lisa Thomas,6
+Moniteau,LATHAM,State Senate,6,REP,Amber Buckles,4
+Moniteau,LATHAM,State Senate,6,REP,Rudy Veit,12
+Moniteau,LATHAM,State Senate,6,REP,Ike Skelton,20
+Moniteau,LATHAM,State House,58,REP,Willard Haley,83
+Moniteau,LATHAM,Circuit Judge,26 Division 3,REP,Aaron Koeppen,78
+Moniteau,LATHAM,Associate Circuit Judge,,REP,Aaron J Martin,84
+Moniteau,LATHAM,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,46
+Moniteau,LATHAM,Presiding Commissioner of the County Commission,,REP,James Bonecutter,55
+Moniteau,LATHAM,County Clerk,,REP,Roberta Elliott,87
+Moniteau,LATHAM,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,88
+Moniteau,LATHAM,County Treasurer,,REP,Sarah B. Jones,83
+Moniteau,LATHAM,Prosecuting Attorney,,REP,Derik Kinde,82
+Moniteau,LATHAM,Collector of Revenue,,REP,Russell P. Hill,83
+Moniteau,LATHAM,State Auditor,,DEM,Quentin Wilson,7
+Moniteau,LATHAM,State Auditor,,DEM,Gregory Upchurch,2
+Moniteau,LATHAM,U.S. House,5,DEM,"Emanuel Cleaver, II",7
+Moniteau,LATHAM,State Senate,6,DEM,J. Don Salcedo,9
+Moniteau,LATHAM,State House,58,DEM,Roger Korenberg,8
+Moniteau,LATHAM,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,LATHAM,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,LATHAM,Moreau Township Committeeman,,REP,Ryan Fisher,7
+Moniteau,LATHAM,Moreau Township Committeeman,,REP,Greg Robinson,18
+Moniteau,LATHAM,Constitutional Amendment 1,,,Yes,80
+Moniteau,LATHAM,Constitutional Amendment 1,,,No,34
+Moniteau,LATHAM,Constitutional Amendment 2,,,Yes,66
+Moniteau,LATHAM,Constitutional Amendment 2,,,No,47
+Moniteau,LATHAM,Constitutional Amendment 4,,,Yes,27
+Moniteau,LATHAM,Constitutional Amendment 4,,,No,92
+Moniteau,LATHAM,Constitutional Amendment 5,,,Yes,22
+Moniteau,LATHAM,Constitutional Amendment 5,,,No,97
+Moniteau,LATHAM,Question: Mid-Mo Ambulance District,,,Yes,67
+Moniteau,LATHAM,Question: Mid-Mo Ambulance District,,,No,47
+Moniteau,MCGIRK,State Auditor,,REP,Scott Fitzpatrick,279
+Moniteau,MCGIRK,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,46
+Moniteau,MCGIRK,U.S. House,5,REP,Brad Patty,22
+Moniteau,MCGIRK,U.S. House,5,REP,Brett Hueffmeier,35
+Moniteau,MCGIRK,U.S. House,5,REP,Taylor Burks,84
+Moniteau,MCGIRK,U.S. House,5,REP,Rick Brattin,148
+Moniteau,MCGIRK,U.S. House,5,REP,Berton A. Knox,6
+Moniteau,MCGIRK,U.S. House,5,REP,Micah Beebe,24
+Moniteau,MCGIRK,State Senate,6,REP,Jake Vogel,103
+Moniteau,MCGIRK,State Senate,6,REP,Derrick Spicer,83
+Moniteau,MCGIRK,State Senate,6,REP,Lisa Thomas,33
+Moniteau,MCGIRK,State Senate,6,REP,Amber Buckles,7
+Moniteau,MCGIRK,State Senate,6,REP,Rudy Veit,75
+Moniteau,MCGIRK,State Senate,6,REP,Ike Skelton,61
+Moniteau,MCGIRK,State House,58,REP,Willard Haley,307
+Moniteau,MCGIRK,Circuit Judge,26 Division 3,REP,Aaron Koeppen,297
+Moniteau,MCGIRK,Associate Circuit Judge,,REP,Aaron J Martin,309
+Moniteau,MCGIRK,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,108
+Moniteau,MCGIRK,Presiding Commissioner of the County Commission,,REP,James Bonecutter,251
+Moniteau,MCGIRK,County Clerk,,REP,Roberta Elliott,313
+Moniteau,MCGIRK,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,315
+Moniteau,MCGIRK,County Treasurer,,REP,Sarah B. Jones,313
+Moniteau,MCGIRK,Prosecuting Attorney,,REP,Derik Kinde,310
+Moniteau,MCGIRK,Collector of Revenue,,REP,Russell P. Hill,312
+Moniteau,MCGIRK,State Auditor,,DEM,Quentin Wilson,39
+Moniteau,MCGIRK,State Auditor,,DEM,Gregory Upchurch,10
+Moniteau,MCGIRK,U.S. House,5,DEM,"Emanuel Cleaver, II",44
+Moniteau,MCGIRK,State Senate,6,DEM,J. Don Salcedo,44
+Moniteau,MCGIRK,State House,58,DEM,Roger Korenberg,48
+Moniteau,MCGIRK,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,MCGIRK,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,MCGIRK,Constitutional Amendment 1,,,Yes,316
+Moniteau,MCGIRK,Constitutional Amendment 1,,,No,110
+Moniteau,MCGIRK,Constitutional Amendment 2,,,Yes,311
+Moniteau,MCGIRK,Constitutional Amendment 2,,,No,102
+Moniteau,MCGIRK,Constitutional Amendment 4,,,Yes,96
+Moniteau,MCGIRK,Constitutional Amendment 4,,,No,341
+Moniteau,MCGIRK,Constitutional Amendment 5,,,Yes,65
+Moniteau,MCGIRK,Constitutional Amendment 5,,,No,372
+Moniteau,MCGIRK,Question: Mid-Mo Ambulance District,,,Yes,287
+Moniteau,MCGIRK,Question: Mid-Mo Ambulance District,,,No,140
+Moniteau,TIPTON/FORTUNA,State Auditor,,REP,Scott Fitzpatrick,361
+Moniteau,TIPTON/FORTUNA,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,53
+Moniteau,TIPTON/FORTUNA,U.S. House,5,REP,Brad Patty,35
+Moniteau,TIPTON/FORTUNA,U.S. House,5,REP,Brett Hueffmeier,38
+Moniteau,TIPTON/FORTUNA,U.S. House,5,REP,Taylor Burks,133
+Moniteau,TIPTON/FORTUNA,U.S. House,5,REP,Rick Brattin,194
+Moniteau,TIPTON/FORTUNA,U.S. House,5,REP,Berton A. Knox,9
+Moniteau,TIPTON/FORTUNA,U.S. House,5,REP,Micah Beebe,24
+Moniteau,TIPTON/FORTUNA,State Senate,6,REP,Jake Vogel,147
+Moniteau,TIPTON/FORTUNA,State Senate,6,REP,Derrick Spicer,78
+Moniteau,TIPTON/FORTUNA,State Senate,6,REP,Lisa Thomas,53
+Moniteau,TIPTON/FORTUNA,State Senate,6,REP,Amber Buckles,13
+Moniteau,TIPTON/FORTUNA,State Senate,6,REP,Rudy Veit,73
+Moniteau,TIPTON/FORTUNA,State Senate,6,REP,Ike Skelton,94
+Moniteau,TIPTON/FORTUNA,State House,58,REP,Willard Haley,427
+Moniteau,TIPTON/FORTUNA,Circuit Judge,26 Division 3,REP,Aaron Koeppen,398
+Moniteau,TIPTON/FORTUNA,Associate Circuit Judge,,REP,Aaron J Martin,429
+Moniteau,TIPTON/FORTUNA,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,265
+Moniteau,TIPTON/FORTUNA,Presiding Commissioner of the County Commission,,REP,James Bonecutter,215
+Moniteau,TIPTON/FORTUNA,County Clerk,,REP,Roberta Elliott,417
+Moniteau,TIPTON/FORTUNA,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,428
+Moniteau,TIPTON/FORTUNA,County Treasurer,,REP,Sarah B. Jones,422
+Moniteau,TIPTON/FORTUNA,Prosecuting Attorney,,REP,Derik Kinde,415
+Moniteau,TIPTON/FORTUNA,Collector of Revenue,,REP,Russell P. Hill,411
+Moniteau,TIPTON/FORTUNA,State Auditor,,DEM,Quentin Wilson,59
+Moniteau,TIPTON/FORTUNA,State Auditor,,DEM,Gregory Upchurch,20
+Moniteau,TIPTON/FORTUNA,U.S. House,5,DEM,"Emanuel Cleaver, II",77
+Moniteau,TIPTON/FORTUNA,State Senate,6,DEM,J. Don Salcedo,76
+Moniteau,TIPTON/FORTUNA,State House,58,DEM,Roger Korenberg,75
+Moniteau,TIPTON/FORTUNA,State Auditor,,LIB,Dustin Coffell,3
+Moniteau,TIPTON/FORTUNA,U.S. House,5,LIB,Randall (Randy) Langkraehr,3
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 1,,,Yes,401
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 1,,,No,174
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 2,,,Yes,396
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 2,,,No,167
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 4,,,Yes,135
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 4,,,No,446
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 5,,,Yes,108
+Moniteau,TIPTON/FORTUNA,Constitutional Amendment 5,,,No,475
+Moniteau,TIPTON/FORTUNA,Question: Mid-Mo Ambulance District,,,Yes,362
+Moniteau,TIPTON/FORTUNA,Question: Mid-Mo Ambulance District,,,No,213
+Moniteau,WALKER WEST,State Auditor,,REP,Scott Fitzpatrick,323
+Moniteau,WALKER WEST,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,40
+Moniteau,WALKER WEST,U.S. House,5,REP,Brad Patty,39
+Moniteau,WALKER WEST,U.S. House,5,REP,Brett Hueffmeier,36
+Moniteau,WALKER WEST,U.S. House,5,REP,Taylor Burks,94
+Moniteau,WALKER WEST,U.S. House,5,REP,Rick Brattin,151
+Moniteau,WALKER WEST,U.S. House,5,REP,Berton A. Knox,8
+Moniteau,WALKER WEST,U.S. House,5,REP,Micah Beebe,30
+Moniteau,WALKER WEST,State Senate,6,REP,Jake Vogel,123
+Moniteau,WALKER WEST,State Senate,6,REP,Derrick Spicer,63
+Moniteau,WALKER WEST,State Senate,6,REP,Lisa Thomas,26
+Moniteau,WALKER WEST,State Senate,6,REP,Amber Buckles,8
+Moniteau,WALKER WEST,State Senate,6,REP,Rudy Veit,111
+Moniteau,WALKER WEST,State Senate,6,REP,Ike Skelton,74
+Moniteau,WALKER WEST,State House,58,REP,Willard Haley,337
+Moniteau,WALKER WEST,Circuit Judge,26 Division 3,REP,Aaron Koeppen,307
+Moniteau,WALKER WEST,Associate Circuit Judge,,REP,Aaron J Martin,350
+Moniteau,WALKER WEST,Presiding Commissioner of the County Commission,,REP,Joe W Lutz,149
+Moniteau,WALKER WEST,Presiding Commissioner of the County Commission,,REP,James Bonecutter,266
+Moniteau,WALKER WEST,County Clerk,,REP,Roberta Elliott,350
+Moniteau,WALKER WEST,Clerk of the Circuit Court & EX Officio Recorder of Deeds,,REP,Mandy Burger,356
+Moniteau,WALKER WEST,County Treasurer,,REP,Sarah B. Jones,347
+Moniteau,WALKER WEST,Prosecuting Attorney,,REP,Derik Kinde,335
+Moniteau,WALKER WEST,Collector of Revenue,,REP,Russell P. Hill,346
+Moniteau,WALKER WEST,State Auditor,,DEM,Quentin Wilson,26
+Moniteau,WALKER WEST,State Auditor,,DEM,Gregory Upchurch,11
+Moniteau,WALKER WEST,U.S. House,5,DEM,"Emanuel Cleaver, II",37
+Moniteau,WALKER WEST,State Senate,6,DEM,J. Don Salcedo,36
+Moniteau,WALKER WEST,State House,58,DEM,Roger Korenberg,37
+Moniteau,WALKER WEST,State Auditor,,LIB,Dustin Coffell,0
+Moniteau,WALKER WEST,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Moniteau,WALKER WEST,Constitutional Amendment 1,,,Yes,364
+Moniteau,WALKER WEST,Constitutional Amendment 1,,,No,105
+Moniteau,WALKER WEST,Constitutional Amendment 2,,,Yes,311
+Moniteau,WALKER WEST,Constitutional Amendment 2,,,No,134
+Moniteau,WALKER WEST,Constitutional Amendment 4,,,Yes,131
+Moniteau,WALKER WEST,Constitutional Amendment 4,,,No,347
+Moniteau,WALKER WEST,Constitutional Amendment 5,,,Yes,76
+Moniteau,WALKER WEST,Constitutional Amendment 5,,,No,403
+Moniteau,WALKER WEST,Question: Mid-Mo Ambulance District,,,Yes,272
+Moniteau,WALKER WEST,Question: Mid-Mo Ambulance District,,,No,195

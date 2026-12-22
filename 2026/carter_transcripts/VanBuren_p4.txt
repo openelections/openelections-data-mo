@@ -1,0 +1,14 @@
+RACE	Presiding Commissioner of the County Commission (REP)	380
+CAND	Ron Keeney	380
+WRITEIN	0
+RACE	Clerk of the Circuit Court (REP)	360
+CAND	Mary Godsy	360
+WRITEIN	0
+RACE	Clerk of the County Commission (REP)	428
+CAND	Debi Reynolds	209
+CAND	Martha Gibbs	219
+WRITEIN	0
+RACE	Recorder of Deeds (REP)	431
+CAND	Madison Greenwall-Ricker	165
+CAND	Karen Winchester Black	266
+WRITEIN	0

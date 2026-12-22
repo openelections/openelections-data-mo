@@ -1,0 +1,14 @@
+RACE	State Auditor (LIB)	1
+CAND	Dustin Coffell	1
+WRITEIN	0
+RACE	United States Representative in Congress 8th District (REP)	417
+CAND	Jason T. Smith	363
+CAND	Gordon Heslop	54
+WRITEIN	0
+RACE	United States Representative in Congress 8th District (DEM)	50
+CAND	Chris Reichard	30
+CAND	Frank A. Barnitz	20
+WRITEIN	0
+RACE	United States Representative in Congress 8th District (LIB)	1
+CAND	Rebecca Sharpe Lombard	1
+WRITEIN	0

@@ -1,0 +1,501 @@
+county,precinct,office,district,party,candidate,votes
+Pettis,WARD 1,State Auditor,,REP,Scott Fitzpatrick,345
+Pettis,WARD 2/CEDAR,State Auditor,,REP,Scott Fitzpatrick,271
+Pettis,WARD 3/SED EAST,State Auditor,,REP,Scott Fitzpatrick,570
+Pettis,WARD 4/SED W/FLAT CREEK,State Auditor,,REP,Scott Fitzpatrick,832
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Auditor,,REP,Scott Fitzpatrick,321
+Pettis,BOWLING GREEN,State Auditor,,REP,Scott Fitzpatrick,182
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Auditor,,REP,Scott Fitzpatrick,395
+Pettis,LONGWOOD/HEATH CREEK,State Auditor,,REP,Scott Fitzpatrick,119
+Pettis,HUGH/HOUS,State Auditor,,REP,Scott Fitzpatrick,136
+Pettis,SMITHTON/LAKE CREEK/BP,State Auditor,,REP,Scott Fitzpatrick,368
+Pettis,PRAIRIE,State Auditor,,REP,Scott Fitzpatrick,522
+Pettis,ALL POLLS,State Auditor,,REP,Scott Fitzpatrick,1209
+Pettis,WARD 1,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,67
+Pettis,WARD 2/CEDAR,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,40
+Pettis,WARD 3/SED EAST,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,87
+Pettis,WARD 4/SED W/FLAT CREEK,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,115
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,40
+Pettis,BOWLING GREEN,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,23
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,44
+Pettis,LONGWOOD/HEATH CREEK,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,28
+Pettis,HUGH/HOUS,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,15
+Pettis,SMITHTON/LAKE CREEK/BP,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,73
+Pettis,PRAIRIE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,39
+Pettis,ALL POLLS,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,206
+Pettis,WARD 1,U.S. House,5,REP,Brad Patty,48
+Pettis,WARD 2/CEDAR,U.S. House,5,REP,Brad Patty,37
+Pettis,WARD 3/SED EAST,U.S. House,5,REP,Brad Patty,97
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,REP,Brad Patty,105
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,REP,Brad Patty,34
+Pettis,BOWLING GREEN,U.S. House,5,REP,Brad Patty,21
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,REP,Brad Patty,61
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,REP,Brad Patty,17
+Pettis,HUGH/HOUS,U.S. House,5,REP,Brad Patty,24
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,REP,Brad Patty,48
+Pettis,PRAIRIE,U.S. House,5,REP,Brad Patty,72
+Pettis,ALL POLLS,U.S. House,5,REP,Brad Patty,212
+Pettis,WARD 1,U.S. House,5,REP,Brett Hueffmeier,28
+Pettis,WARD 2/CEDAR,U.S. House,5,REP,Brett Hueffmeier,30
+Pettis,WARD 3/SED EAST,U.S. House,5,REP,Brett Hueffmeier,52
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,REP,Brett Hueffmeier,76
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,REP,Brett Hueffmeier,33
+Pettis,BOWLING GREEN,U.S. House,5,REP,Brett Hueffmeier,17
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,REP,Brett Hueffmeier,42
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,REP,Brett Hueffmeier,19
+Pettis,HUGH/HOUS,U.S. House,5,REP,Brett Hueffmeier,11
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,REP,Brett Hueffmeier,46
+Pettis,PRAIRIE,U.S. House,5,REP,Brett Hueffmeier,32
+Pettis,ALL POLLS,U.S. House,5,REP,Brett Hueffmeier,107
+Pettis,WARD 1,U.S. House,5,REP,Taylor Burks,110
+Pettis,WARD 2/CEDAR,U.S. House,5,REP,Taylor Burks,85
+Pettis,WARD 3/SED EAST,U.S. House,5,REP,Taylor Burks,153
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,REP,Taylor Burks,264
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,REP,Taylor Burks,114
+Pettis,BOWLING GREEN,U.S. House,5,REP,Taylor Burks,50
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,REP,Taylor Burks,134
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,REP,Taylor Burks,45
+Pettis,HUGH/HOUS,U.S. House,5,REP,Taylor Burks,47
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,REP,Taylor Burks,135
+Pettis,PRAIRIE,U.S. House,5,REP,Taylor Burks,188
+Pettis,ALL POLLS,U.S. House,5,REP,Taylor Burks,408
+Pettis,WARD 1,U.S. House,5,REP,Rick Brattin,174
+Pettis,WARD 2/CEDAR,U.S. House,5,REP,Rick Brattin,121
+Pettis,WARD 3/SED EAST,U.S. House,5,REP,Rick Brattin,284
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,REP,Rick Brattin,386
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,REP,Rick Brattin,163
+Pettis,BOWLING GREEN,U.S. House,5,REP,Rick Brattin,92
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,REP,Rick Brattin,173
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,REP,Rick Brattin,56
+Pettis,HUGH/HOUS,U.S. House,5,REP,Rick Brattin,52
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,REP,Rick Brattin,155
+Pettis,PRAIRIE,U.S. House,5,REP,Rick Brattin,239
+Pettis,ALL POLLS,U.S. House,5,REP,Rick Brattin,498
+Pettis,WARD 1,U.S. House,5,REP,Berton A. Knox,11
+Pettis,WARD 2/CEDAR,U.S. House,5,REP,Berton A. Knox,8
+Pettis,WARD 3/SED EAST,U.S. House,5,REP,Berton A. Knox,19
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,REP,Berton A. Knox,21
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,REP,Berton A. Knox,8
+Pettis,BOWLING GREEN,U.S. House,5,REP,Berton A. Knox,6
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,REP,Berton A. Knox,15
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,REP,Berton A. Knox,7
+Pettis,HUGH/HOUS,U.S. House,5,REP,Berton A. Knox,4
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,REP,Berton A. Knox,13
+Pettis,PRAIRIE,U.S. House,5,REP,Berton A. Knox,9
+Pettis,ALL POLLS,U.S. House,5,REP,Berton A. Knox,43
+Pettis,WARD 1,U.S. House,5,REP,Micah Beebe,35
+Pettis,WARD 2/CEDAR,U.S. House,5,REP,Micah Beebe,37
+Pettis,WARD 3/SED EAST,U.S. House,5,REP,Micah Beebe,62
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,REP,Micah Beebe,84
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,REP,Micah Beebe,12
+Pettis,BOWLING GREEN,U.S. House,5,REP,Micah Beebe,13
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,REP,Micah Beebe,24
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,REP,Micah Beebe,5
+Pettis,HUGH/HOUS,U.S. House,5,REP,Micah Beebe,12
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,REP,Micah Beebe,47
+Pettis,PRAIRIE,U.S. House,5,REP,Micah Beebe,38
+Pettis,ALL POLLS,U.S. House,5,REP,Micah Beebe,129
+Pettis,WARD 1,State Senate,28,REP,Sam Alexander,212
+Pettis,WARD 2/CEDAR,State Senate,28,REP,Sam Alexander,167
+Pettis,WARD 3/SED EAST,State Senate,28,REP,Sam Alexander,377
+Pettis,WARD 4/SED W/FLAT CREEK,State Senate,28,REP,Sam Alexander,504
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Senate,28,REP,Sam Alexander,234
+Pettis,BOWLING GREEN,State Senate,28,REP,Sam Alexander,101
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Senate,28,REP,Sam Alexander,279
+Pettis,LONGWOOD/HEATH CREEK,State Senate,28,REP,Sam Alexander,90
+Pettis,HUGH/HOUS,State Senate,28,REP,Sam Alexander,102
+Pettis,SMITHTON/LAKE CREEK/BP,State Senate,28,REP,Sam Alexander,222
+Pettis,PRAIRIE,State Senate,28,REP,Sam Alexander,292
+Pettis,ALL POLLS,State Senate,28,REP,Sam Alexander,733
+Pettis,WARD 1,State Senate,28,REP,Brad Pollitt,181
+Pettis,WARD 2/CEDAR,State Senate,28,REP,Brad Pollitt,158
+Pettis,WARD 3/SED EAST,State Senate,28,REP,Brad Pollitt,318
+Pettis,WARD 4/SED W/FLAT CREEK,State Senate,28,REP,Brad Pollitt,468
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Senate,28,REP,Brad Pollitt,143
+Pettis,BOWLING GREEN,State Senate,28,REP,Brad Pollitt,108
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Senate,28,REP,Brad Pollitt,160
+Pettis,LONGWOOD/HEATH CREEK,State Senate,28,REP,Brad Pollitt,56
+Pettis,HUGH/HOUS,State Senate,28,REP,Brad Pollitt,48
+Pettis,SMITHTON/LAKE CREEK/BP,State Senate,28,REP,Brad Pollitt,232
+Pettis,PRAIRIE,State Senate,28,REP,Brad Pollitt,313
+Pettis,ALL POLLS,State Senate,28,REP,Brad Pollitt,714
+Pettis,WARD 1,State Senate,28,REP,Chuck Lentz,49
+Pettis,WARD 2/CEDAR,State Senate,28,REP,Chuck Lentz,28
+Pettis,WARD 3/SED EAST,State Senate,28,REP,Chuck Lentz,33
+Pettis,WARD 4/SED W/FLAT CREEK,State Senate,28,REP,Chuck Lentz,85
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Senate,28,REP,Chuck Lentz,26
+Pettis,BOWLING GREEN,State Senate,28,REP,Chuck Lentz,14
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Senate,28,REP,Chuck Lentz,42
+Pettis,LONGWOOD/HEATH CREEK,State Senate,28,REP,Chuck Lentz,13
+Pettis,HUGH/HOUS,State Senate,28,REP,Chuck Lentz,7
+Pettis,SMITHTON/LAKE CREEK/BP,State Senate,28,REP,Chuck Lentz,31
+Pettis,PRAIRIE,State Senate,28,REP,Chuck Lentz,25
+Pettis,ALL POLLS,State Senate,28,REP,Chuck Lentz,117
+Pettis,WARD 1,State House,52,REP,Israel Baeza,303
+Pettis,WARD 2/CEDAR,State House,52,REP,Israel Baeza,233
+Pettis,WARD 3/SED EAST,State House,52,REP,Israel Baeza,510
+Pettis,WARD 4/SED W/FLAT CREEK,State House,52,REP,Israel Baeza,635
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State House,52,REP,Israel Baeza,264
+Pettis,BOWLING GREEN,State House,52,REP,Israel Baeza,154
+Pettis,LONGWOOD/HEATH CREEK,State House,52,REP,Israel Baeza,93
+Pettis,HUGH/HOUS,State House,52,REP,Israel Baeza,104
+Pettis,SMITHTON/LAKE CREEK/BP,State House,52,REP,Israel Baeza,338
+Pettis,ALL POLLS,State House,52,REP,Israel Baeza,892
+Pettis,WARD 1,State House,52,REP,Philip J. Sherman,134
+Pettis,WARD 2/CEDAR,State House,52,REP,Philip J. Sherman,116
+Pettis,WARD 3/SED EAST,State House,52,REP,Philip J. Sherman,218
+Pettis,WARD 4/SED W/FLAT CREEK,State House,52,REP,Philip J. Sherman,279
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State House,52,REP,Philip J. Sherman,134
+Pettis,BOWLING GREEN,State House,52,REP,Philip J. Sherman,71
+Pettis,LONGWOOD/HEATH CREEK,State House,52,REP,Philip J. Sherman,68
+Pettis,HUGH/HOUS,State House,52,REP,Philip J. Sherman,52
+Pettis,SMITHTON/LAKE CREEK/BP,State House,52,REP,Philip J. Sherman,149
+Pettis,ALL POLLS,State House,52,REP,Philip J. Sherman,364
+Pettis,WARD 4/SED W/FLAT CREEK,State House,57,REP,Matt Sergent,113
+Pettis,GREEN RIDGE/ELK FORK/WASH,State House,57,REP,Matt Sergent,424
+Pettis,PRAIRIE,State House,57,REP,Matt Sergent,531
+Pettis,ALL POLLS,State House,57,REP,Matt Sergent,252
+Pettis,WARD 1,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,386
+Pettis,WARD 2/CEDAR,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,295
+Pettis,WARD 3/SED EAST,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,628
+Pettis,WARD 4/SED W/FLAT CREEK,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,900
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,353
+Pettis,BOWLING GREEN,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,185
+Pettis,GREEN RIDGE/ELK FORK/WASH,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,437
+Pettis,LONGWOOD/HEATH CREEK,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,137
+Pettis,HUGH/HOUS,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,141
+Pettis,SMITHTON/LAKE CREEK/BP,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,423
+Pettis,PRAIRIE,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,556
+Pettis,ALL POLLS,Associate Circuit Judge - Circuit 18 Division 5,,REP,Sean Pillard,1325
+Pettis,WARD 1,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,377
+Pettis,WARD 2/CEDAR,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,290
+Pettis,WARD 3/SED EAST,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,621
+Pettis,WARD 4/SED W/FLAT CREEK,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,878
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,344
+Pettis,BOWLING GREEN,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,185
+Pettis,GREEN RIDGE/ELK FORK/WASH,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,429
+Pettis,LONGWOOD/HEATH CREEK,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,135
+Pettis,HUGH/HOUS,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,140
+Pettis,SMITHTON/LAKE CREEK/BP,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,418
+Pettis,PRAIRIE,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,540
+Pettis,ALL POLLS,Associate Circuit Judge - Circuit 18 Division 6,,REP,Phillip T. Sawyer,1294
+Pettis,WARD 1,Presiding Commissioner,,REP,Bill Taylor,375
+Pettis,WARD 2/CEDAR,Presiding Commissioner,,REP,Bill Taylor,285
+Pettis,WARD 3/SED EAST,Presiding Commissioner,,REP,Bill Taylor,631
+Pettis,WARD 4/SED W/FLAT CREEK,Presiding Commissioner,,REP,Bill Taylor,887
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Presiding Commissioner,,REP,Bill Taylor,370
+Pettis,BOWLING GREEN,Presiding Commissioner,,REP,Bill Taylor,183
+Pettis,GREEN RIDGE/ELK FORK/WASH,Presiding Commissioner,,REP,Bill Taylor,434
+Pettis,LONGWOOD/HEATH CREEK,Presiding Commissioner,,REP,Bill Taylor,137
+Pettis,HUGH/HOUS,Presiding Commissioner,,REP,Bill Taylor,142
+Pettis,SMITHTON/LAKE CREEK/BP,Presiding Commissioner,,REP,Bill Taylor,422
+Pettis,PRAIRIE,Presiding Commissioner,,REP,Bill Taylor,536
+Pettis,ALL POLLS,Presiding Commissioner,,REP,Bill Taylor,1304
+Pettis,WARD 1,County Auditor,,REP,Beverly Dillon,377
+Pettis,WARD 2/CEDAR,County Auditor,,REP,Beverly Dillon,288
+Pettis,WARD 3/SED EAST,County Auditor,,REP,Beverly Dillon,625
+Pettis,WARD 4/SED W/FLAT CREEK,County Auditor,,REP,Beverly Dillon,886
+Pettis,BLACKWATER/LA MONTE/DRESDEN,County Auditor,,REP,Beverly Dillon,360
+Pettis,BOWLING GREEN,County Auditor,,REP,Beverly Dillon,183
+Pettis,GREEN RIDGE/ELK FORK/WASH,County Auditor,,REP,Beverly Dillon,441
+Pettis,LONGWOOD/HEATH CREEK,County Auditor,,REP,Beverly Dillon,139
+Pettis,HUGH/HOUS,County Auditor,,REP,Beverly Dillon,139
+Pettis,SMITHTON/LAKE CREEK/BP,County Auditor,,REP,Beverly Dillon,424
+Pettis,PRAIRIE,County Auditor,,REP,Beverly Dillon,539
+Pettis,ALL POLLS,County Auditor,,REP,Beverly Dillon,1301
+Pettis,WARD 1,Circuit Clerk,,REP,Deva Klein Perkins,312
+Pettis,WARD 2/CEDAR,Circuit Clerk,,REP,Deva Klein Perkins,234
+Pettis,WARD 3/SED EAST,Circuit Clerk,,REP,Deva Klein Perkins,482
+Pettis,WARD 4/SED W/FLAT CREEK,Circuit Clerk,,REP,Deva Klein Perkins,720
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Circuit Clerk,,REP,Deva Klein Perkins,255
+Pettis,BOWLING GREEN,Circuit Clerk,,REP,Deva Klein Perkins,172
+Pettis,GREEN RIDGE/ELK FORK/WASH,Circuit Clerk,,REP,Deva Klein Perkins,295
+Pettis,LONGWOOD/HEATH CREEK,Circuit Clerk,,REP,Deva Klein Perkins,107
+Pettis,HUGH/HOUS,Circuit Clerk,,REP,Deva Klein Perkins,116
+Pettis,SMITHTON/LAKE CREEK/BP,Circuit Clerk,,REP,Deva Klein Perkins,338
+Pettis,PRAIRIE,Circuit Clerk,,REP,Deva Klein Perkins,435
+Pettis,ALL POLLS,Circuit Clerk,,REP,Deva Klein Perkins,1124
+Pettis,WARD 1,Circuit Clerk,,REP,Lexi Winfrey Torres,122
+Pettis,WARD 2/CEDAR,Circuit Clerk,,REP,Lexi Winfrey Torres,104
+Pettis,WARD 3/SED EAST,Circuit Clerk,,REP,Lexi Winfrey Torres,226
+Pettis,WARD 4/SED W/FLAT CREEK,Circuit Clerk,,REP,Lexi Winfrey Torres,292
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Circuit Clerk,,REP,Lexi Winfrey Torres,125
+Pettis,BOWLING GREEN,Circuit Clerk,,REP,Lexi Winfrey Torres,40
+Pettis,GREEN RIDGE/ELK FORK/WASH,Circuit Clerk,,REP,Lexi Winfrey Torres,172
+Pettis,LONGWOOD/HEATH CREEK,Circuit Clerk,,REP,Lexi Winfrey Torres,44
+Pettis,HUGH/HOUS,Circuit Clerk,,REP,Lexi Winfrey Torres,38
+Pettis,SMITHTON/LAKE CREEK/BP,Circuit Clerk,,REP,Lexi Winfrey Torres,129
+Pettis,PRAIRIE,Circuit Clerk,,REP,Lexi Winfrey Torres,156
+Pettis,ALL POLLS,Circuit Clerk,,REP,Lexi Winfrey Torres,383
+Pettis,WARD 1,County Clerk,,REP,Sherry Jo Painter,218
+Pettis,WARD 2/CEDAR,County Clerk,,REP,Sherry Jo Painter,165
+Pettis,WARD 3/SED EAST,County Clerk,,REP,Sherry Jo Painter,387
+Pettis,WARD 4/SED W/FLAT CREEK,County Clerk,,REP,Sherry Jo Painter,523
+Pettis,BLACKWATER/LA MONTE/DRESDEN,County Clerk,,REP,Sherry Jo Painter,218
+Pettis,BOWLING GREEN,County Clerk,,REP,Sherry Jo Painter,113
+Pettis,GREEN RIDGE/ELK FORK/WASH,County Clerk,,REP,Sherry Jo Painter,254
+Pettis,LONGWOOD/HEATH CREEK,County Clerk,,REP,Sherry Jo Painter,82
+Pettis,HUGH/HOUS,County Clerk,,REP,Sherry Jo Painter,81
+Pettis,SMITHTON/LAKE CREEK/BP,County Clerk,,REP,Sherry Jo Painter,246
+Pettis,PRAIRIE,County Clerk,,REP,Sherry Jo Painter,278
+Pettis,ALL POLLS,County Clerk,,REP,Sherry Jo Painter,719
+Pettis,WARD 1,County Collector,,REP,Jessi Capkovic,204
+Pettis,WARD 2/CEDAR,County Collector,,REP,Jessi Capkovic,154
+Pettis,WARD 3/SED EAST,County Collector,,REP,Jessi Capkovic,305
+Pettis,WARD 4/SED W/FLAT CREEK,County Collector,,REP,Jessi Capkovic,465
+Pettis,BLACKWATER/LA MONTE/DRESDEN,County Collector,,REP,Jessi Capkovic,153
+Pettis,BOWLING GREEN,County Collector,,REP,Jessi Capkovic,87
+Pettis,GREEN RIDGE/ELK FORK/WASH,County Collector,,REP,Jessi Capkovic,181
+Pettis,LONGWOOD/HEATH CREEK,County Collector,,REP,Jessi Capkovic,60
+Pettis,HUGH/HOUS,County Collector,,REP,Jessi Capkovic,71
+Pettis,SMITHTON/LAKE CREEK/BP,County Collector,,REP,Jessi Capkovic,205
+Pettis,PRAIRIE,County Collector,,REP,Jessi Capkovic,307
+Pettis,ALL POLLS,County Collector,,REP,Jessi Capkovic,723
+Pettis,WARD 1,Prosecuting Attorney,,REP,Penny Taylor,371
+Pettis,WARD 2/CEDAR,Prosecuting Attorney,,REP,Penny Taylor,285
+Pettis,WARD 3/SED EAST,Prosecuting Attorney,,REP,Penny Taylor,625
+Pettis,WARD 4/SED W/FLAT CREEK,Prosecuting Attorney,,REP,Penny Taylor,868
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Prosecuting Attorney,,REP,Penny Taylor,360
+Pettis,BOWLING GREEN,Prosecuting Attorney,,REP,Penny Taylor,181
+Pettis,GREEN RIDGE/ELK FORK/WASH,Prosecuting Attorney,,REP,Penny Taylor,422
+Pettis,LONGWOOD/HEATH CREEK,Prosecuting Attorney,,REP,Penny Taylor,134
+Pettis,HUGH/HOUS,Prosecuting Attorney,,REP,Penny Taylor,139
+Pettis,SMITHTON/LAKE CREEK/BP,Prosecuting Attorney,,REP,Penny Taylor,415
+Pettis,PRAIRIE,Prosecuting Attorney,,REP,Penny Taylor,522
+Pettis,ALL POLLS,Prosecuting Attorney,,REP,Penny Taylor,1270
+Pettis,WARD 1,Recorder of Deeds,,REP,Scott Fox,364
+Pettis,WARD 2/CEDAR,Recorder of Deeds,,REP,Scott Fox,283
+Pettis,WARD 3/SED EAST,Recorder of Deeds,,REP,Scott Fox,609
+Pettis,WARD 4/SED W/FLAT CREEK,Recorder of Deeds,,REP,Scott Fox,860
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Recorder of Deeds,,REP,Scott Fox,346
+Pettis,BOWLING GREEN,Recorder of Deeds,,REP,Scott Fox,179
+Pettis,GREEN RIDGE/ELK FORK/WASH,Recorder of Deeds,,REP,Scott Fox,419
+Pettis,LONGWOOD/HEATH CREEK,Recorder of Deeds,,REP,Scott Fox,134
+Pettis,HUGH/HOUS,Recorder of Deeds,,REP,Scott Fox,137
+Pettis,SMITHTON/LAKE CREEK/BP,Recorder of Deeds,,REP,Scott Fox,416
+Pettis,PRAIRIE,Recorder of Deeds,,REP,Scott Fox,513
+Pettis,ALL POLLS,Recorder of Deeds,,REP,Scott Fox,1264
+Pettis,WARD 1,Recorder of Deeds,,REP,Diana Schroeder,369
+Pettis,WARD 2/CEDAR,Recorder of Deeds,,REP,Diana Schroeder,289
+Pettis,WARD 3/SED EAST,Recorder of Deeds,,REP,Diana Schroeder,623
+Pettis,WARD 4/SED W/FLAT CREEK,Recorder of Deeds,,REP,Diana Schroeder,867
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Recorder of Deeds,,REP,Diana Schroeder,356
+Pettis,BOWLING GREEN,Recorder of Deeds,,REP,Diana Schroeder,182
+Pettis,GREEN RIDGE/ELK FORK/WASH,Recorder of Deeds,,REP,Diana Schroeder,421
+Pettis,LONGWOOD/HEATH CREEK,Recorder of Deeds,,REP,Diana Schroeder,136
+Pettis,HUGH/HOUS,Recorder of Deeds,,REP,Diana Schroeder,141
+Pettis,SMITHTON/LAKE CREEK/BP,Recorder of Deeds,,REP,Diana Schroeder,420
+Pettis,PRAIRIE,Recorder of Deeds,,REP,Diana Schroeder,523
+Pettis,ALL POLLS,Recorder of Deeds,,REP,Diana Schroeder,1270
+Pettis,WARD 1,Committeeman 1st Ward 3rd Precinct,,REP,Patrick Hawkins,97
+Pettis,ALL POLLS,Committeeman 1st Ward 3rd Precinct,,REP,Patrick Hawkins,68
+Pettis,WARD 1,Committeeman 1st Ward 3rd Precinct,,REP,Robert Smith,78
+Pettis,ALL POLLS,Committeeman 1st Ward 3rd Precinct,,REP,Robert Smith,42
+Pettis,WARD 3/SED EAST,Committeewoman 3rd Ward 3rd Precinct,,REP,Christine McKinney,130
+Pettis,ALL POLLS,Committeewoman 3rd Ward 3rd Precinct,,REP,Christine McKinney,36
+Pettis,WARD 3/SED EAST,Committeewoman 3rd Ward 3rd Precinct,,REP,Debbie Sprick-Covington,71
+Pettis,ALL POLLS,Committeewoman 3rd Ward 3rd Precinct,,REP,Debbie Sprick-Covington,14
+Pettis,SMITHTON/LAKE CREEK/BP,Committeeman Smithton West Brooking Park,,REP,Tony Monsees,68
+Pettis,ALL POLLS,Committeeman Smithton West Brooking Park,,REP,Tony Monsees,20
+Pettis,SMITHTON/LAKE CREEK/BP,Committeeman Smithton West Brooking Park,,REP,Philip J. Sherman,75
+Pettis,ALL POLLS,Committeeman Smithton West Brooking Park,,REP,Philip J. Sherman,27
+Pettis,WARD 1,State Auditor,,DEM,Quentin Wilson,119
+Pettis,WARD 2/CEDAR,State Auditor,,DEM,Quentin Wilson,107
+Pettis,WARD 3/SED EAST,State Auditor,,DEM,Quentin Wilson,115
+Pettis,WARD 4/SED W/FLAT CREEK,State Auditor,,DEM,Quentin Wilson,169
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Auditor,,DEM,Quentin Wilson,47
+Pettis,BOWLING GREEN,State Auditor,,DEM,Quentin Wilson,27
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Auditor,,DEM,Quentin Wilson,32
+Pettis,LONGWOOD/HEATH CREEK,State Auditor,,DEM,Quentin Wilson,11
+Pettis,HUGH/HOUS,State Auditor,,DEM,Quentin Wilson,18
+Pettis,SMITHTON/LAKE CREEK/BP,State Auditor,,DEM,Quentin Wilson,42
+Pettis,PRAIRIE,State Auditor,,DEM,Quentin Wilson,45
+Pettis,ALL POLLS,State Auditor,,DEM,Quentin Wilson,334
+Pettis,WARD 1,State Auditor,,DEM,Gregory Upchurch,60
+Pettis,WARD 2/CEDAR,State Auditor,,DEM,Gregory Upchurch,37
+Pettis,WARD 3/SED EAST,State Auditor,,DEM,Gregory Upchurch,70
+Pettis,WARD 4/SED W/FLAT CREEK,State Auditor,,DEM,Gregory Upchurch,77
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Auditor,,DEM,Gregory Upchurch,21
+Pettis,BOWLING GREEN,State Auditor,,DEM,Gregory Upchurch,10
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Auditor,,DEM,Gregory Upchurch,21
+Pettis,LONGWOOD/HEATH CREEK,State Auditor,,DEM,Gregory Upchurch,5
+Pettis,HUGH/HOUS,State Auditor,,DEM,Gregory Upchurch,8
+Pettis,SMITHTON/LAKE CREEK/BP,State Auditor,,DEM,Gregory Upchurch,28
+Pettis,PRAIRIE,State Auditor,,DEM,Gregory Upchurch,21
+Pettis,ALL POLLS,State Auditor,,DEM,Gregory Upchurch,154
+Pettis,WARD 1,U.S. House,5,DEM,"Emanuel Cleaver, II",188
+Pettis,WARD 2/CEDAR,U.S. House,5,DEM,"Emanuel Cleaver, II",146
+Pettis,WARD 3/SED EAST,U.S. House,5,DEM,"Emanuel Cleaver, II",194
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,DEM,"Emanuel Cleaver, II",254
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,DEM,"Emanuel Cleaver, II",70
+Pettis,BOWLING GREEN,U.S. House,5,DEM,"Emanuel Cleaver, II",36
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,DEM,"Emanuel Cleaver, II",54
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,DEM,"Emanuel Cleaver, II",15
+Pettis,HUGH/HOUS,U.S. House,5,DEM,"Emanuel Cleaver, II",27
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,DEM,"Emanuel Cleaver, II",75
+Pettis,PRAIRIE,U.S. House,5,DEM,"Emanuel Cleaver, II",72
+Pettis,ALL POLLS,U.S. House,5,DEM,"Emanuel Cleaver, II",506
+Pettis,WARD 1,State Senate,28,DEM,Mike McCaffree,185
+Pettis,WARD 2/CEDAR,State Senate,28,DEM,Mike McCaffree,142
+Pettis,WARD 3/SED EAST,State Senate,28,DEM,Mike McCaffree,189
+Pettis,WARD 4/SED W/FLAT CREEK,State Senate,28,DEM,Mike McCaffree,248
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Senate,28,DEM,Mike McCaffree,70
+Pettis,BOWLING GREEN,State Senate,28,DEM,Mike McCaffree,36
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Senate,28,DEM,Mike McCaffree,53
+Pettis,LONGWOOD/HEATH CREEK,State Senate,28,DEM,Mike McCaffree,15
+Pettis,HUGH/HOUS,State Senate,28,DEM,Mike McCaffree,27
+Pettis,SMITHTON/LAKE CREEK/BP,State Senate,28,DEM,Mike McCaffree,71
+Pettis,PRAIRIE,State Senate,28,DEM,Mike McCaffree,72
+Pettis,ALL POLLS,State Senate,28,DEM,Mike McCaffree,497
+Pettis,WARD 1,State House,52,DEM,Rene Vance,188
+Pettis,WARD 2/CEDAR,State House,52,DEM,Rene Vance,146
+Pettis,WARD 3/SED EAST,State House,52,DEM,Rene Vance,193
+Pettis,WARD 4/SED W/FLAT CREEK,State House,52,DEM,Rene Vance,232
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State House,52,DEM,Rene Vance,69
+Pettis,BOWLING GREEN,State House,52,DEM,Rene Vance,37
+Pettis,LONGWOOD/HEATH CREEK,State House,52,DEM,Rene Vance,15
+Pettis,HUGH/HOUS,State House,52,DEM,Rene Vance,27
+Pettis,SMITHTON/LAKE CREEK/BP,State House,52,DEM,Rene Vance,74
+Pettis,ALL POLLS,State House,52,DEM,Rene Vance,450
+Pettis,WARD 4/SED W/FLAT CREEK,State House,57,DEM,Michael D. Walbom,19
+Pettis,GREEN RIDGE/ELK FORK/WASH,State House,57,DEM,Michael D. Walbom,53
+Pettis,PRAIRIE,State House,57,DEM,Michael D. Walbom,72
+Pettis,ALL POLLS,State House,57,DEM,Michael D. Walbom,51
+Pettis,WARD 1,State Auditor,,LIB,Dustin Coffell,5
+Pettis,WARD 2/CEDAR,State Auditor,,LIB,Dustin Coffell,9
+Pettis,WARD 3/SED EAST,State Auditor,,LIB,Dustin Coffell,10
+Pettis,WARD 4/SED W/FLAT CREEK,State Auditor,,LIB,Dustin Coffell,16
+Pettis,BLACKWATER/LA MONTE/DRESDEN,State Auditor,,LIB,Dustin Coffell,3
+Pettis,BOWLING GREEN,State Auditor,,LIB,Dustin Coffell,3
+Pettis,GREEN RIDGE/ELK FORK/WASH,State Auditor,,LIB,Dustin Coffell,6
+Pettis,LONGWOOD/HEATH CREEK,State Auditor,,LIB,Dustin Coffell,1
+Pettis,HUGH/HOUS,State Auditor,,LIB,Dustin Coffell,0
+Pettis,SMITHTON/LAKE CREEK/BP,State Auditor,,LIB,Dustin Coffell,7
+Pettis,PRAIRIE,State Auditor,,LIB,Dustin Coffell,3
+Pettis,ALL POLLS,State Auditor,,LIB,Dustin Coffell,9
+Pettis,WARD 1,U.S. House,5,LIB,Randall (Randy) Langkraehr,4
+Pettis,WARD 2/CEDAR,U.S. House,5,LIB,Randall (Randy) Langkraehr,9
+Pettis,WARD 3/SED EAST,U.S. House,5,LIB,Randall (Randy) Langkraehr,9
+Pettis,WARD 4/SED W/FLAT CREEK,U.S. House,5,LIB,Randall (Randy) Langkraehr,15
+Pettis,BLACKWATER/LA MONTE/DRESDEN,U.S. House,5,LIB,Randall (Randy) Langkraehr,3
+Pettis,BOWLING GREEN,U.S. House,5,LIB,Randall (Randy) Langkraehr,3
+Pettis,GREEN RIDGE/ELK FORK/WASH,U.S. House,5,LIB,Randall (Randy) Langkraehr,6
+Pettis,LONGWOOD/HEATH CREEK,U.S. House,5,LIB,Randall (Randy) Langkraehr,1
+Pettis,HUGH/HOUS,U.S. House,5,LIB,Randall (Randy) Langkraehr,0
+Pettis,SMITHTON/LAKE CREEK/BP,U.S. House,5,LIB,Randall (Randy) Langkraehr,7
+Pettis,PRAIRIE,U.S. House,5,LIB,Randall (Randy) Langkraehr,3
+Pettis,ALL POLLS,U.S. House,5,LIB,Randall (Randy) Langkraehr,9
+Pettis,WARD 1,Constitutional Amendment 1,,,Yes,572
+Pettis,WARD 2/CEDAR,Constitutional Amendment 1,,,Yes,421
+Pettis,WARD 3/SED EAST,Constitutional Amendment 1,,,Yes,732
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 1,,,Yes,1158
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 1,,,Yes,392
+Pettis,BOWLING GREEN,Constitutional Amendment 1,,,Yes,216
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 1,,,Yes,439
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 1,,,Yes,144
+Pettis,HUGH/HOUS,Constitutional Amendment 1,,,Yes,161
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 1,,,Yes,454
+Pettis,PRAIRIE,Constitutional Amendment 1,,,Yes,618
+Pettis,ALL POLLS,Constitutional Amendment 1,,,Yes,1726
+Pettis,WARD 1,Constitutional Amendment 1,,,No,126
+Pettis,WARD 2/CEDAR,Constitutional Amendment 1,,,No,137
+Pettis,WARD 3/SED EAST,Constitutional Amendment 1,,,No,290
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 1,,,No,279
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 1,,,No,112
+Pettis,BOWLING GREEN,Constitutional Amendment 1,,,No,64
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 1,,,No,138
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 1,,,No,49
+Pettis,HUGH/HOUS,Constitutional Amendment 1,,,No,30
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 1,,,No,135
+Pettis,PRAIRIE,Constitutional Amendment 1,,,No,128
+Pettis,ALL POLLS,Constitutional Amendment 1,,,No,455
+Pettis,WARD 1,Constitutional Amendment 2,,,Yes,543
+Pettis,WARD 2/CEDAR,Constitutional Amendment 2,,,Yes,391
+Pettis,WARD 3/SED EAST,Constitutional Amendment 2,,,Yes,748
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 2,,,Yes,1114
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 2,,,Yes,374
+Pettis,BOWLING GREEN,Constitutional Amendment 2,,,Yes,207
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 2,,,Yes,448
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 2,,,Yes,141
+Pettis,HUGH/HOUS,Constitutional Amendment 2,,,Yes,156
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 2,,,Yes,458
+Pettis,PRAIRIE,Constitutional Amendment 2,,,Yes,596
+Pettis,ALL POLLS,Constitutional Amendment 2,,,Yes,1612
+Pettis,WARD 1,Constitutional Amendment 2,,,No,150
+Pettis,WARD 2/CEDAR,Constitutional Amendment 2,,,No,155
+Pettis,WARD 3/SED EAST,Constitutional Amendment 2,,,No,253
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 2,,,No,291
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 2,,,No,125
+Pettis,BOWLING GREEN,Constitutional Amendment 2,,,No,73
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 2,,,No,124
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 2,,,No,46
+Pettis,HUGH/HOUS,Constitutional Amendment 2,,,No,34
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 2,,,No,117
+Pettis,PRAIRIE,Constitutional Amendment 2,,,No,139
+Pettis,ALL POLLS,Constitutional Amendment 2,,,No,546
+Pettis,WARD 1,Constitutional Amendment 4,,,Yes,125
+Pettis,WARD 2/CEDAR,Constitutional Amendment 4,,,Yes,117
+Pettis,WARD 3/SED EAST,Constitutional Amendment 4,,,Yes,191
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 4,,,Yes,293
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 4,,,Yes,114
+Pettis,BOWLING GREEN,Constitutional Amendment 4,,,Yes,69
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 4,,,Yes,121
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 4,,,Yes,50
+Pettis,HUGH/HOUS,Constitutional Amendment 4,,,Yes,51
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 4,,,Yes,146
+Pettis,PRAIRIE,Constitutional Amendment 4,,,Yes,198
+Pettis,ALL POLLS,Constitutional Amendment 4,,,Yes,494
+Pettis,WARD 1,Constitutional Amendment 4,,,No,575
+Pettis,WARD 2/CEDAR,Constitutional Amendment 4,,,No,439
+Pettis,WARD 3/SED EAST,Constitutional Amendment 4,,,No,837
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 4,,,No,1154
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 4,,,No,392
+Pettis,BOWLING GREEN,Constitutional Amendment 4,,,No,215
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 4,,,No,463
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 4,,,No,144
+Pettis,HUGH/HOUS,Constitutional Amendment 4,,,No,140
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 4,,,No,445
+Pettis,PRAIRIE,Constitutional Amendment 4,,,No,549
+Pettis,ALL POLLS,Constitutional Amendment 4,,,No,1705
+Pettis,WARD 1,Constitutional Amendment 5,,,Yes,98
+Pettis,WARD 2/CEDAR,Constitutional Amendment 5,,,Yes,93
+Pettis,WARD 3/SED EAST,Constitutional Amendment 5,,,Yes,159
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 5,,,Yes,196
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 5,,,Yes,63
+Pettis,BOWLING GREEN,Constitutional Amendment 5,,,Yes,39
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 5,,,Yes,77
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 5,,,Yes,25
+Pettis,HUGH/HOUS,Constitutional Amendment 5,,,Yes,30
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 5,,,Yes,90
+Pettis,PRAIRIE,Constitutional Amendment 5,,,Yes,148
+Pettis,ALL POLLS,Constitutional Amendment 5,,,Yes,332
+Pettis,WARD 1,Constitutional Amendment 5,,,No,604
+Pettis,WARD 2/CEDAR,Constitutional Amendment 5,,,No,464
+Pettis,WARD 3/SED EAST,Constitutional Amendment 5,,,No,869
+Pettis,WARD 4/SED W/FLAT CREEK,Constitutional Amendment 5,,,No,1252
+Pettis,BLACKWATER/LA MONTE/DRESDEN,Constitutional Amendment 5,,,No,443
+Pettis,BOWLING GREEN,Constitutional Amendment 5,,,No,248
+Pettis,GREEN RIDGE/ELK FORK/WASH,Constitutional Amendment 5,,,No,507
+Pettis,LONGWOOD/HEATH CREEK,Constitutional Amendment 5,,,No,169
+Pettis,HUGH/HOUS,Constitutional Amendment 5,,,No,161
+Pettis,SMITHTON/LAKE CREEK/BP,Constitutional Amendment 5,,,No,499
+Pettis,PRAIRIE,Constitutional Amendment 5,,,No,599
+Pettis,ALL POLLS,Constitutional Amendment 5,,,No,1866
+Pettis,BOWLING GREEN,Proposition T.I.G. E.R.,,,Yes,143
+Pettis,LONGWOOD/HEATH CREEK,Proposition T.I.G. E.R.,,,Yes,8
+Pettis,SMITHTON/LAKE CREEK/BP,Proposition T.I.G. E.R.,,,Yes,267
+Pettis,ALL POLLS,Proposition T.I.G. E.R.,,,Yes,95
+Pettis,BOWLING GREEN,Proposition T.I.G. E.R.,,,No,141
+Pettis,LONGWOOD/HEATH CREEK,Proposition T.I.G. E.R.,,,No,20
+Pettis,SMITHTON/LAKE CREEK/BP,Proposition T.I.G. E.R.,,,No,217
+Pettis,ALL POLLS,Proposition T.I.G. E.R.,,,No,121
+Pettis,WARD 1,Proposition A,,,Yes,488
+Pettis,WARD 2/CEDAR,Proposition A,,,Yes,271
+Pettis,WARD 3/SED EAST,Proposition A,,,Yes,438
+Pettis,WARD 4/SED W/FLAT CREEK,Proposition A,,,Yes,611
+Pettis,ALL POLLS,Proposition A,,,Yes,730
+Pettis,WARD 1,Proposition A,,,No,200
+Pettis,WARD 2/CEDAR,Proposition A,,,No,116
+Pettis,WARD 3/SED EAST,Proposition A,,,No,199
+Pettis,WARD 4/SED W/FLAT CREEK,Proposition A,,,No,269
+Pettis,ALL POLLS,Proposition A,,,No,311

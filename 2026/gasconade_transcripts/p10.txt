@@ -1,0 +1,13 @@
+# continuation of City of Bland Question from p09
+Provisional	0	0
+Federal	0	0
+TOTAL	34	31
+TITLE	Osage County R-II School District Proposition T	1
+CANDS	Yes		No
+Morrison/Rural Morrison	3	0
+Third Creek	0	2
+Absentee	0	0
+Central Poll	0	0
+Provisional	0	0
+Federal	0	0
+TOTAL	3	2

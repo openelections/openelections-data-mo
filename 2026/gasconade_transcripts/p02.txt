@@ -1,0 +1,56 @@
+TITLE	State Auditor (LIB)	1
+CANDS	Dustin Coffell	LIB
+Bland/Canaan	1
+Boulware	1
+Drake	0
+Gasconade/Stolpe	0
+Hermann 1	1
+Hermann 2	2
+Little Berger	3
+Morrison/Rural Morrison	0
+Owensville 1	2
+Owensville 2	3
+Redbird	0
+Rosebud	0
+Rural Canaan	2
+Swiss	0
+Tayloe	0
+Third Creek	2
+Absentee	0
+Central Poll	0
+Provisional	0
+Federal	0
+TOTAL	17
+TITLE	U.S. House 2 (REP)	1
+CANDS	Peter A. Pfeifer	REP	Brandon Wilkinson	REP	Ann Wagner	REP	Matthew R. Grant	REP	Elizabeth Sparks-Holmes	REP
+Bland/Canaan	32	32	122	26	18
+Boulware	14	10	96	13	7
+Drake	10	16	79	13	7
+Gasconade/Stolpe	11	10	51	8	4
+Hermann 1	16	26	146	16	15
+Hermann 2	8	16	106	13	17
+Little Berger	39	24	244	25	18
+Morrison/Rural Morrison	5	11	44	8	6
+Owensville 1	25	19	123	11	11
+Owensville 2	14	22	86	9	18
+Redbird	12	19	48	9	3
+Rosebud	9	7	41	3	1
+Rural Canaan	57	36	244	27	22
+Swiss	20	9	105	10	10
+Tayloe	17	14	79	7	9
+Third Creek	17	25	77	13	9
+Absentee	16	15	77	5	12
+Central Poll	0	0	0	0	0
+Provisional	0	0	0	0	0
+Federal	0	0	0	0	0
+TOTAL	322	311	1768	216	187
+TITLE	U.S. House 2 (DEM)	1
+CANDS	Timothy D. Bilash	DEM	Joan VonDras	DEM	Fred Wellman	DEM
+Bland/Canaan	5	25	19
+Boulware	4	11	8
+Drake	2	7	7
+Gasconade/Stolpe	4	6	2
+Hermann 1	10	22	15
+Hermann 2	8	14	10
+Little Berger	4	23	10
+Morrison/Rural Morrison	1	4	9

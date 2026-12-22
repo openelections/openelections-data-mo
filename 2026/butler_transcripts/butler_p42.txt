@@ -1,0 +1,3 @@
+TITLE	Recorder of Deeds (REP) (Vote for 1)
+KIND	summary-only
+NOTE	p42: contest title not printed on page; carried from main table page 39. Only table on page is Unresolved / Write-in columns; all summary rows (Cumulative, Cumulative - Total, County - Total) show Unresolved 0, Write-in 0.

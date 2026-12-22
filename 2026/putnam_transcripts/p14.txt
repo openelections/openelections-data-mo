@@ -1,0 +1,27 @@
+TITLE	US REPRESENTATIVE
+DISTRICT 6
+(LIBERTARIAN PARTY)
+CANDS	ANDY MAIDMENT
+Jurisdiction Wide
+UNION NE	Normal	1198,0,0,-
+UNION NE	Absentee	1198,0,0,-
+UNION SW	Normal	1014,0,0,-
+UNION SW	Absentee	1014,0,0,-
+LINCOLN	Normal	215,0,0,-
+LINCOLN	Absentee	215,0,0,-
+LIBERTY	Normal	160,0,0,-
+LIBERTY	Absentee	160,0,0,-
+GRANT	Normal	161,0,0,-
+GRANT	Absentee	161,0,0,-
+ELM	Normal	364,0,0,-
+ELM	Absentee	364,0,0,-
+MEDICINE	Normal	112,1,1,100.00%
+MEDICINE	Absentee	112,0,0,-
+YORK	Normal	156,0,0,-
+YORK	Absentee	156,0,0,-
+ABSENTEE	Normal	0,0,0,-
+ABSENTEE	Absentee	0,0,0,-
+Total	Normal	3380,1,1,100.00%
+Total	Absentee	3380,0,0,-
+Total	Total	3380,1,1,100.00%
+NOTE	page 14: printed banner on this page reads "Page 15/19"

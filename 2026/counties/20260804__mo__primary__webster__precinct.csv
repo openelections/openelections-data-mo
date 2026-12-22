@@ -1,0 +1,507 @@
+county,precinct,office,district,party,candidate,votes
+Webster,ABSENTEE + Central Poll,State Auditor,,REP,Scott Fitzpatrick,493
+Webster,BENTON,State Auditor,,REP,Scott Fitzpatrick,656
+Webster,DIGGINS,State Auditor,,REP,Scott Fitzpatrick,195
+Webster,FINLEY + HAZELWOOD,State Auditor,,REP,Scott Fitzpatrick,591
+Webster,FORDLAND,State Auditor,,REP,Scott Fitzpatrick,465
+Webster,HIGH PRAIRIE,State Auditor,,REP,Scott Fitzpatrick,187
+Webster,HUBBLE,State Auditor,,REP,Scott Fitzpatrick,349
+Webster,JACKSON,State Auditor,,REP,Scott Fitzpatrick,216
+Webster,MARSHFIELD EAST + OSAGE,State Auditor,,REP,Scott Fitzpatrick,758
+Webster,MARSHFIELD WEST + NORTHVIEW,State Auditor,,REP,Scott Fitzpatrick,487
+Webster,NIANGUA + UNION,State Auditor,,REP,Scott Fitzpatrick,303
+Webster,WASHINGTON & GRANT,State Auditor,,REP,Scott Fitzpatrick,648
+Webster,ABSENTEE + Central Poll,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,76
+Webster,BENTON,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,122
+Webster,DIGGINS,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,41
+Webster,FINLEY + HAZELWOOD,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,108
+Webster,FORDLAND,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,75
+Webster,HIGH PRAIRIE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,38
+Webster,HUBBLE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,72
+Webster,JACKSON,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,48
+Webster,MARSHFIELD EAST + OSAGE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,131
+Webster,MARSHFIELD WEST + NORTHVIEW,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,111
+Webster,NIANGUA + UNION,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,67
+Webster,WASHINGTON & GRANT,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,101
+Webster,ABSENTEE + Central Poll,U.S. House,4,REP,Mark Alford,335
+Webster,HIGH PRAIRIE,U.S. House,4,REP,Mark Alford,167
+Webster,HUBBLE,U.S. House,4,REP,Mark Alford,323
+Webster,JACKSON,U.S. House,4,REP,Mark Alford,209
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,REP,Mark Alford,690
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,REP,Mark Alford,383
+Webster,NIANGUA + UNION,U.S. House,4,REP,Mark Alford,264
+Webster,WASHINGTON & GRANT,U.S. House,4,REP,Mark Alford,574
+Webster,ABSENTEE + Central Poll,U.S. House,4,REP,Heather Shelton,85
+Webster,HIGH PRAIRIE,U.S. House,4,REP,Heather Shelton,46
+Webster,HUBBLE,U.S. House,4,REP,Heather Shelton,78
+Webster,JACKSON,U.S. House,4,REP,Heather Shelton,50
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,REP,Heather Shelton,165
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,REP,Heather Shelton,112
+Webster,NIANGUA + UNION,U.S. House,4,REP,Heather Shelton,88
+Webster,WASHINGTON & GRANT,U.S. House,4,REP,Heather Shelton,141
+Webster,ABSENTEE + Central Poll,U.S. House,4,REP,Scott Vincent Vera,26
+Webster,HIGH PRAIRIE,U.S. House,4,REP,Scott Vincent Vera,18
+Webster,HUBBLE,U.S. House,4,REP,Scott Vincent Vera,27
+Webster,JACKSON,U.S. House,4,REP,Scott Vincent Vera,14
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,REP,Scott Vincent Vera,50
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,REP,Scott Vincent Vera,35
+Webster,NIANGUA + UNION,U.S. House,4,REP,Scott Vincent Vera,23
+Webster,WASHINGTON & GRANT,U.S. House,4,REP,Scott Vincent Vera,45
+Webster,ABSENTEE + Central Poll,U.S. House,7,REP,John Casey,18
+Webster,BENTON,U.S. House,7,REP,John Casey,108
+Webster,DIGGINS,U.S. House,7,REP,John Casey,36
+Webster,FINLEY + HAZELWOOD,U.S. House,7,REP,John Casey,87
+Webster,FORDLAND,U.S. House,7,REP,John Casey,61
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,7,REP,John Casey,8
+Webster,ABSENTEE + Central Poll,U.S. House,7,REP,Grayson Hunt,14
+Webster,BENTON,U.S. House,7,REP,Grayson Hunt,118
+Webster,DIGGINS,U.S. House,7,REP,Grayson Hunt,37
+Webster,FINLEY + HAZELWOOD,U.S. House,7,REP,Grayson Hunt,84
+Webster,FORDLAND,U.S. House,7,REP,Grayson Hunt,81
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,7,REP,Grayson Hunt,13
+Webster,ABSENTEE + Central Poll,U.S. House,7,REP,Eric W. Burlison,96
+Webster,BENTON,U.S. House,7,REP,Eric W. Burlison,597
+Webster,DIGGINS,U.S. House,7,REP,Eric W. Burlison,173
+Webster,FINLEY + HAZELWOOD,U.S. House,7,REP,Eric W. Burlison,559
+Webster,FORDLAND,U.S. House,7,REP,Eric W. Burlison,412
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,7,REP,Eric W. Burlison,64
+Webster,ABSENTEE + Central Poll,State Senate,20,REP,Lori Rook,293
+Webster,BENTON,State Senate,20,REP,Lori Rook,437
+Webster,DIGGINS,State Senate,20,REP,Lori Rook,126
+Webster,FINLEY + HAZELWOOD,State Senate,20,REP,Lori Rook,343
+Webster,FORDLAND,State Senate,20,REP,Lori Rook,298
+Webster,HIGH PRAIRIE,State Senate,20,REP,Lori Rook,123
+Webster,HUBBLE,State Senate,20,REP,Lori Rook,234
+Webster,JACKSON,State Senate,20,REP,Lori Rook,167
+Webster,MARSHFIELD EAST + OSAGE,State Senate,20,REP,Lori Rook,523
+Webster,MARSHFIELD WEST + NORTHVIEW,State Senate,20,REP,Lori Rook,370
+Webster,NIANGUA + UNION,State Senate,20,REP,Lori Rook,213
+Webster,WASHINGTON & GRANT,State Senate,20,REP,Lori Rook,448
+Webster,ABSENTEE + Central Poll,State Senate,20,REP,Curtis Trent,331
+Webster,BENTON,State Senate,20,REP,Curtis Trent,414
+Webster,DIGGINS,State Senate,20,REP,Curtis Trent,126
+Webster,FINLEY + HAZELWOOD,State Senate,20,REP,Curtis Trent,421
+Webster,FORDLAND,State Senate,20,REP,Curtis Trent,273
+Webster,HIGH PRAIRIE,State Senate,20,REP,Curtis Trent,118
+Webster,HUBBLE,State Senate,20,REP,Curtis Trent,220
+Webster,JACKSON,State Senate,20,REP,Curtis Trent,114
+Webster,MARSHFIELD EAST + OSAGE,State Senate,20,REP,Curtis Trent,442
+Webster,MARSHFIELD WEST + NORTHVIEW,State Senate,20,REP,Curtis Trent,279
+Webster,NIANGUA + UNION,State Senate,20,REP,Curtis Trent,171
+Webster,WASHINGTON & GRANT,State Senate,20,REP,Curtis Trent,383
+Webster,ABSENTEE + Central Poll,State House,129,REP,Levi Lansdown,115
+Webster,BENTON,State House,129,REP,Levi Lansdown,108
+Webster,DIGGINS,State House,129,REP,Levi Lansdown,65
+Webster,FINLEY + HAZELWOOD,State House,129,REP,Levi Lansdown,256
+Webster,FORDLAND,State House,129,REP,Levi Lansdown,97
+Webster,HIGH PRAIRIE,State House,129,REP,Levi Lansdown,88
+Webster,HUBBLE,State House,129,REP,Levi Lansdown,81
+Webster,JACKSON,State House,129,REP,Levi Lansdown,67
+Webster,MARSHFIELD EAST + OSAGE,State House,129,REP,Levi Lansdown,190
+Webster,MARSHFIELD WEST + NORTHVIEW,State House,129,REP,Levi Lansdown,146
+Webster,NIANGUA + UNION,State House,129,REP,Levi Lansdown,78
+Webster,WASHINGTON & GRANT,State House,129,REP,Levi Lansdown,132
+Webster,ABSENTEE + Central Poll,State House,129,REP,Stan Coday,251
+Webster,BENTON,State House,129,REP,Stan Coday,153
+Webster,DIGGINS,State House,129,REP,Stan Coday,79
+Webster,FINLEY + HAZELWOOD,State House,129,REP,Stan Coday,328
+Webster,FORDLAND,State House,129,REP,Stan Coday,140
+Webster,HIGH PRAIRIE,State House,129,REP,Stan Coday,77
+Webster,HUBBLE,State House,129,REP,Stan Coday,182
+Webster,JACKSON,State House,129,REP,Stan Coday,83
+Webster,MARSHFIELD EAST + OSAGE,State House,129,REP,Stan Coday,335
+Webster,MARSHFIELD WEST + NORTHVIEW,State House,129,REP,Stan Coday,189
+Webster,NIANGUA + UNION,State House,129,REP,Stan Coday,122
+Webster,WASHINGTON & GRANT,State House,129,REP,Stan Coday,289
+Webster,ABSENTEE + Central Poll,State House,129,REP,Will Worsham,241
+Webster,BENTON,State House,129,REP,Will Worsham,580
+Webster,DIGGINS,State House,129,REP,Will Worsham,105
+Webster,FINLEY + HAZELWOOD,State House,129,REP,Will Worsham,182
+Webster,FORDLAND,State House,129,REP,Will Worsham,316
+Webster,HIGH PRAIRIE,State House,129,REP,Will Worsham,72
+Webster,HUBBLE,State House,129,REP,Will Worsham,185
+Webster,JACKSON,State House,129,REP,Will Worsham,127
+Webster,MARSHFIELD EAST + OSAGE,State House,129,REP,Will Worsham,414
+Webster,MARSHFIELD WEST + NORTHVIEW,State House,129,REP,Will Worsham,308
+Webster,NIANGUA + UNION,State House,129,REP,Will Worsham,144
+Webster,WASHINGTON & GRANT,State House,129,REP,Will Worsham,366
+Webster,ABSENTEE + Central Poll,State House,141,REP,Melissa Schmidt,2
+Webster,MARSHFIELD WEST + NORTHVIEW,State House,141,REP,Melissa Schmidt,31
+Webster,ABSENTEE + Central Poll,Associate Circuit Judge Division 2,,REP,Justin M. Evans,508
+Webster,BENTON,Associate Circuit Judge Division 2,,REP,Justin M. Evans,713
+Webster,DIGGINS,Associate Circuit Judge Division 2,,REP,Justin M. Evans,216
+Webster,FINLEY + HAZELWOOD,Associate Circuit Judge Division 2,,REP,Justin M. Evans,656
+Webster,FORDLAND,Associate Circuit Judge Division 2,,REP,Justin M. Evans,492
+Webster,HIGH PRAIRIE,Associate Circuit Judge Division 2,,REP,Justin M. Evans,209
+Webster,HUBBLE,Associate Circuit Judge Division 2,,REP,Justin M. Evans,385
+Webster,JACKSON,Associate Circuit Judge Division 2,,REP,Justin M. Evans,245
+Webster,MARSHFIELD EAST + OSAGE,Associate Circuit Judge Division 2,,REP,Justin M. Evans,835
+Webster,MARSHFIELD WEST + NORTHVIEW,Associate Circuit Judge Division 2,,REP,Justin M. Evans,552
+Webster,NIANGUA + UNION,Associate Circuit Judge Division 2,,REP,Justin M. Evans,346
+Webster,WASHINGTON & GRANT,Associate Circuit Judge Division 2,,REP,Justin M. Evans,691
+Webster,ABSENTEE + Central Poll,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,502
+Webster,BENTON,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,700
+Webster,DIGGINS,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,206
+Webster,FINLEY + HAZELWOOD,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,648
+Webster,FORDLAND,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,475
+Webster,HIGH PRAIRIE,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,202
+Webster,HUBBLE,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,373
+Webster,JACKSON,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,234
+Webster,MARSHFIELD EAST + OSAGE,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,813
+Webster,MARSHFIELD WEST + NORTHVIEW,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,559
+Webster,NIANGUA + UNION,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,333
+Webster,WASHINGTON & GRANT,Associate Circuit Judge Division 3,,REP,Cynthia R. Black,665
+Webster,ABSENTEE + Central Poll,Presiding Commissioner,,REP,Alan Rost,326
+Webster,BENTON,Presiding Commissioner,,REP,Alan Rost,345
+Webster,DIGGINS,Presiding Commissioner,,REP,Alan Rost,146
+Webster,FINLEY + HAZELWOOD,Presiding Commissioner,,REP,Alan Rost,401
+Webster,FORDLAND,Presiding Commissioner,,REP,Alan Rost,308
+Webster,HIGH PRAIRIE,Presiding Commissioner,,REP,Alan Rost,118
+Webster,HUBBLE,Presiding Commissioner,,REP,Alan Rost,256
+Webster,JACKSON,Presiding Commissioner,,REP,Alan Rost,142
+Webster,MARSHFIELD EAST + OSAGE,Presiding Commissioner,,REP,Alan Rost,540
+Webster,MARSHFIELD WEST + NORTHVIEW,Presiding Commissioner,,REP,Alan Rost,318
+Webster,NIANGUA + UNION,Presiding Commissioner,,REP,Alan Rost,178
+Webster,WASHINGTON & GRANT,Presiding Commissioner,,REP,Alan Rost,486
+Webster,ABSENTEE + Central Poll,Presiding Commissioner,,REP,Mark Clifton,131
+Webster,BENTON,Presiding Commissioner,,REP,Mark Clifton,190
+Webster,DIGGINS,Presiding Commissioner,,REP,Mark Clifton,58
+Webster,FINLEY + HAZELWOOD,Presiding Commissioner,,REP,Mark Clifton,151
+Webster,FORDLAND,Presiding Commissioner,,REP,Mark Clifton,111
+Webster,HIGH PRAIRIE,Presiding Commissioner,,REP,Mark Clifton,78
+Webster,HUBBLE,Presiding Commissioner,,REP,Mark Clifton,106
+Webster,JACKSON,Presiding Commissioner,,REP,Mark Clifton,73
+Webster,MARSHFIELD EAST + OSAGE,Presiding Commissioner,,REP,Mark Clifton,218
+Webster,MARSHFIELD WEST + NORTHVIEW,Presiding Commissioner,,REP,Mark Clifton,157
+Webster,NIANGUA + UNION,Presiding Commissioner,,REP,Mark Clifton,85
+Webster,WASHINGTON & GRANT,Presiding Commissioner,,REP,Mark Clifton,163
+Webster,ABSENTEE + Central Poll,Presiding Commissioner,,REP,Susan Vestal Johnson,152
+Webster,BENTON,Presiding Commissioner,,REP,Susan Vestal Johnson,208
+Webster,DIGGINS,Presiding Commissioner,,REP,Susan Vestal Johnson,40
+Webster,FINLEY + HAZELWOOD,Presiding Commissioner,,REP,Susan Vestal Johnson,159
+Webster,FORDLAND,Presiding Commissioner,,REP,Susan Vestal Johnson,113
+Webster,HIGH PRAIRIE,Presiding Commissioner,,REP,Susan Vestal Johnson,40
+Webster,HUBBLE,Presiding Commissioner,,REP,Susan Vestal Johnson,85
+Webster,JACKSON,Presiding Commissioner,,REP,Susan Vestal Johnson,57
+Webster,MARSHFIELD EAST + OSAGE,Presiding Commissioner,,REP,Susan Vestal Johnson,195
+Webster,MARSHFIELD WEST + NORTHVIEW,Presiding Commissioner,,REP,Susan Vestal Johnson,165
+Webster,NIANGUA + UNION,Presiding Commissioner,,REP,Susan Vestal Johnson,119
+Webster,WASHINGTON & GRANT,Presiding Commissioner,,REP,Susan Vestal Johnson,152
+Webster,ABSENTEE + Central Poll,County Clerk,,REP,Stanley D. Whitehurst,547
+Webster,BENTON,County Clerk,,REP,Stanley D. Whitehurst,716
+Webster,DIGGINS,County Clerk,,REP,Stanley D. Whitehurst,220
+Webster,FINLEY + HAZELWOOD,County Clerk,,REP,Stanley D. Whitehurst,664
+Webster,FORDLAND,County Clerk,,REP,Stanley D. Whitehurst,487
+Webster,HIGH PRAIRIE,County Clerk,,REP,Stanley D. Whitehurst,213
+Webster,HUBBLE,County Clerk,,REP,Stanley D. Whitehurst,410
+Webster,JACKSON,County Clerk,,REP,Stanley D. Whitehurst,258
+Webster,MARSHFIELD EAST + OSAGE,County Clerk,,REP,Stanley D. Whitehurst,860
+Webster,MARSHFIELD WEST + NORTHVIEW,County Clerk,,REP,Stanley D. Whitehurst,573
+Webster,NIANGUA + UNION,County Clerk,,REP,Stanley D. Whitehurst,352
+Webster,WASHINGTON & GRANT,County Clerk,,REP,Stanley D. Whitehurst,725
+Webster,ABSENTEE + Central Poll,Circuit Clerk,,REP,Stephanie D. Vestal,419
+Webster,BENTON,Circuit Clerk,,REP,Stephanie D. Vestal,460
+Webster,DIGGINS,Circuit Clerk,,REP,Stephanie D. Vestal,136
+Webster,FINLEY + HAZELWOOD,Circuit Clerk,,REP,Stephanie D. Vestal,331
+Webster,FORDLAND,Circuit Clerk,,REP,Stephanie D. Vestal,314
+Webster,HIGH PRAIRIE,Circuit Clerk,,REP,Stephanie D. Vestal,144
+Webster,HUBBLE,Circuit Clerk,,REP,Stephanie D. Vestal,335
+Webster,JACKSON,Circuit Clerk,,REP,Stephanie D. Vestal,202
+Webster,MARSHFIELD EAST + OSAGE,Circuit Clerk,,REP,Stephanie D. Vestal,699
+Webster,MARSHFIELD WEST + NORTHVIEW,Circuit Clerk,,REP,Stephanie D. Vestal,491
+Webster,NIANGUA + UNION,Circuit Clerk,,REP,Stephanie D. Vestal,313
+Webster,WASHINGTON & GRANT,Circuit Clerk,,REP,Stephanie D. Vestal,597
+Webster,ABSENTEE + Central Poll,Circuit Clerk,,REP,Teri Myers,179
+Webster,BENTON,Circuit Clerk,,REP,Teri Myers,273
+Webster,DIGGINS,Circuit Clerk,,REP,Teri Myers,108
+Webster,FINLEY + HAZELWOOD,Circuit Clerk,,REP,Teri Myers,406
+Webster,FORDLAND,Circuit Clerk,,REP,Teri Myers,206
+Webster,HIGH PRAIRIE,Circuit Clerk,,REP,Teri Myers,85
+Webster,HUBBLE,Circuit Clerk,,REP,Teri Myers,102
+Webster,JACKSON,Circuit Clerk,,REP,Teri Myers,67
+Webster,MARSHFIELD EAST + OSAGE,Circuit Clerk,,REP,Teri Myers,242
+Webster,MARSHFIELD WEST + NORTHVIEW,Circuit Clerk,,REP,Teri Myers,137
+Webster,NIANGUA + UNION,Circuit Clerk,,REP,Teri Myers,66
+Webster,WASHINGTON & GRANT,Circuit Clerk,,REP,Teri Myers,187
+Webster,ABSENTEE + Central Poll,Recorder of Deeds,,REP,Stacy Atkison,527
+Webster,BENTON,Recorder of Deeds,,REP,Stacy Atkison,724
+Webster,DIGGINS,Recorder of Deeds,,REP,Stacy Atkison,222
+Webster,FINLEY + HAZELWOOD,Recorder of Deeds,,REP,Stacy Atkison,667
+Webster,FORDLAND,Recorder of Deeds,,REP,Stacy Atkison,492
+Webster,HIGH PRAIRIE,Recorder of Deeds,,REP,Stacy Atkison,215
+Webster,HUBBLE,Recorder of Deeds,,REP,Stacy Atkison,412
+Webster,JACKSON,Recorder of Deeds,,REP,Stacy Atkison,256
+Webster,MARSHFIELD EAST + OSAGE,Recorder of Deeds,,REP,Stacy Atkison,861
+Webster,MARSHFIELD WEST + NORTHVIEW,Recorder of Deeds,,REP,Stacy Atkison,581
+Webster,NIANGUA + UNION,Recorder of Deeds,,REP,Stacy Atkison,360
+Webster,WASHINGTON & GRANT,Recorder of Deeds,,REP,Stacy Atkison,727
+Webster,ABSENTEE + Central Poll,County Treasurer,,REP,Todd Hungerford,540
+Webster,BENTON,County Treasurer,,REP,Todd Hungerford,723
+Webster,DIGGINS,County Treasurer,,REP,Todd Hungerford,225
+Webster,FINLEY + HAZELWOOD,County Treasurer,,REP,Todd Hungerford,660
+Webster,FORDLAND,County Treasurer,,REP,Todd Hungerford,486
+Webster,HIGH PRAIRIE,County Treasurer,,REP,Todd Hungerford,209
+Webster,HUBBLE,County Treasurer,,REP,Todd Hungerford,397
+Webster,JACKSON,County Treasurer,,REP,Todd Hungerford,253
+Webster,MARSHFIELD EAST + OSAGE,County Treasurer,,REP,Todd Hungerford,854
+Webster,MARSHFIELD WEST + NORTHVIEW,County Treasurer,,REP,Todd Hungerford,564
+Webster,NIANGUA + UNION,County Treasurer,,REP,Todd Hungerford,347
+Webster,WASHINGTON & GRANT,County Treasurer,,REP,Todd Hungerford,716
+Webster,ABSENTEE + Central Poll,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,493
+Webster,BENTON,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,696
+Webster,DIGGINS,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,215
+Webster,FINLEY + HAZELWOOD,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,642
+Webster,FORDLAND,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,479
+Webster,HIGH PRAIRIE,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,194
+Webster,HUBBLE,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,372
+Webster,JACKSON,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,239
+Webster,MARSHFIELD EAST + OSAGE,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,767
+Webster,MARSHFIELD WEST + NORTHVIEW,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,539
+Webster,NIANGUA + UNION,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,323
+Webster,WASHINGTON & GRANT,Prosecuting Attorney,,REP,Benjamin J. Berkstresser,678
+Webster,ABSENTEE + Central Poll,Collector of Revenue,,REP,Kevin Farr,520
+Webster,BENTON,Collector of Revenue,,REP,Kevin Farr,724
+Webster,DIGGINS,Collector of Revenue,,REP,Kevin Farr,227
+Webster,FINLEY + HAZELWOOD,Collector of Revenue,,REP,Kevin Farr,671
+Webster,FORDLAND,Collector of Revenue,,REP,Kevin Farr,495
+Webster,HIGH PRAIRIE,Collector of Revenue,,REP,Kevin Farr,218
+Webster,HUBBLE,Collector of Revenue,,REP,Kevin Farr,410
+Webster,JACKSON,Collector of Revenue,,REP,Kevin Farr,257
+Webster,MARSHFIELD EAST + OSAGE,Collector of Revenue,,REP,Kevin Farr,848
+Webster,MARSHFIELD WEST + NORTHVIEW,Collector of Revenue,,REP,Kevin Farr,584
+Webster,NIANGUA + UNION,Collector of Revenue,,REP,Kevin Farr,359
+Webster,WASHINGTON & GRANT,Collector of Revenue,,REP,Kevin Farr,720
+Webster,ABSENTEE + Central Poll,State Auditor,,DEM,Quentin Wilson,67
+Webster,BENTON,State Auditor,,DEM,Quentin Wilson,98
+Webster,DIGGINS,State Auditor,,DEM,Quentin Wilson,14
+Webster,FINLEY + HAZELWOOD,State Auditor,,DEM,Quentin Wilson,68
+Webster,FORDLAND,State Auditor,,DEM,Quentin Wilson,38
+Webster,HIGH PRAIRIE,State Auditor,,DEM,Quentin Wilson,13
+Webster,HUBBLE,State Auditor,,DEM,Quentin Wilson,51
+Webster,JACKSON,State Auditor,,DEM,Quentin Wilson,30
+Webster,MARSHFIELD EAST + OSAGE,State Auditor,,DEM,Quentin Wilson,99
+Webster,MARSHFIELD WEST + NORTHVIEW,State Auditor,,DEM,Quentin Wilson,89
+Webster,NIANGUA + UNION,State Auditor,,DEM,Quentin Wilson,38
+Webster,WASHINGTON & GRANT,State Auditor,,DEM,Quentin Wilson,85
+Webster,ABSENTEE + Central Poll,State Auditor,,DEM,Gregory Upchurch,37
+Webster,BENTON,State Auditor,,DEM,Gregory Upchurch,78
+Webster,DIGGINS,State Auditor,,DEM,Gregory Upchurch,4
+Webster,FINLEY + HAZELWOOD,State Auditor,,DEM,Gregory Upchurch,29
+Webster,FORDLAND,State Auditor,,DEM,Gregory Upchurch,40
+Webster,HIGH PRAIRIE,State Auditor,,DEM,Gregory Upchurch,12
+Webster,HUBBLE,State Auditor,,DEM,Gregory Upchurch,13
+Webster,JACKSON,State Auditor,,DEM,Gregory Upchurch,17
+Webster,MARSHFIELD EAST + OSAGE,State Auditor,,DEM,Gregory Upchurch,60
+Webster,MARSHFIELD WEST + NORTHVIEW,State Auditor,,DEM,Gregory Upchurch,55
+Webster,NIANGUA + UNION,State Auditor,,DEM,Gregory Upchurch,23
+Webster,WASHINGTON & GRANT,State Auditor,,DEM,Gregory Upchurch,45
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,Jordan Herrera,18
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,Jordan Herrera,2
+Webster,HUBBLE,U.S. House,4,DEM,Jordan Herrera,13
+Webster,JACKSON,U.S. House,4,DEM,Jordan Herrera,9
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,Jordan Herrera,31
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,Jordan Herrera,32
+Webster,NIANGUA + UNION,U.S. House,4,DEM,Jordan Herrera,7
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,Jordan Herrera,38
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,Wayne Russell,13
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,Wayne Russell,5
+Webster,HUBBLE,U.S. House,4,DEM,Wayne Russell,4
+Webster,JACKSON,U.S. House,4,DEM,Wayne Russell,6
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,Wayne Russell,9
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,Wayne Russell,12
+Webster,NIANGUA + UNION,U.S. House,4,DEM,Wayne Russell,7
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,Wayne Russell,13
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,Hartzell Gray 3rd,8
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,Hartzell Gray 3rd,2
+Webster,HUBBLE,U.S. House,4,DEM,Hartzell Gray 3rd,13
+Webster,JACKSON,U.S. House,4,DEM,Hartzell Gray 3rd,5
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,Hartzell Gray 3rd,24
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,Hartzell Gray 3rd,20
+Webster,NIANGUA + UNION,U.S. House,4,DEM,Hartzell Gray 3rd,5
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,Hartzell Gray 3rd,19
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,G Rick,3
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,G Rick,0
+Webster,HUBBLE,U.S. House,4,DEM,G Rick,0
+Webster,JACKSON,U.S. House,4,DEM,G Rick,1
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,G Rick,0
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,G Rick,3
+Webster,NIANGUA + UNION,U.S. House,4,DEM,G Rick,2
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,G Rick,3
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,Jeanette Cass,39
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,Jeanette Cass,8
+Webster,HUBBLE,U.S. House,4,DEM,Jeanette Cass,16
+Webster,JACKSON,U.S. House,4,DEM,Jeanette Cass,22
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,Jeanette Cass,59
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,Jeanette Cass,42
+Webster,NIANGUA + UNION,U.S. House,4,DEM,Jeanette Cass,26
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,Jeanette Cass,39
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,Ashleigh Rogers,11
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,Ashleigh Rogers,6
+Webster,HUBBLE,U.S. House,4,DEM,Ashleigh Rogers,16
+Webster,JACKSON,U.S. House,4,DEM,Ashleigh Rogers,3
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,Ashleigh Rogers,34
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,Ashleigh Rogers,17
+Webster,NIANGUA + UNION,U.S. House,4,DEM,Ashleigh Rogers,7
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,Ashleigh Rogers,19
+Webster,ABSENTEE + Central Poll,U.S. House,4,DEM,Randy Miller,2
+Webster,HIGH PRAIRIE,U.S. House,4,DEM,Randy Miller,2
+Webster,HUBBLE,U.S. House,4,DEM,Randy Miller,5
+Webster,JACKSON,U.S. House,4,DEM,Randy Miller,5
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,DEM,Randy Miller,11
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,DEM,Randy Miller,5
+Webster,NIANGUA + UNION,U.S. House,4,DEM,Randy Miller,9
+Webster,WASHINGTON & GRANT,U.S. House,4,DEM,Randy Miller,8
+Webster,ABSENTEE + Central Poll,U.S. House,7,DEM,Missi Hesketh,27
+Webster,BENTON,U.S. House,7,DEM,Missi Hesketh,184
+Webster,DIGGINS,U.S. House,7,DEM,Missi Hesketh,18
+Webster,FINLEY + HAZELWOOD,U.S. House,7,DEM,Missi Hesketh,95
+Webster,FORDLAND,U.S. House,7,DEM,Missi Hesketh,74
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,7,DEM,Missi Hesketh,14
+Webster,ABSENTEE + Central Poll,State Senate,20,DEM,Sean Falconer,108
+Webster,BENTON,State Senate,20,DEM,Sean Falconer,176
+Webster,DIGGINS,State Senate,20,DEM,Sean Falconer,16
+Webster,FINLEY + HAZELWOOD,State Senate,20,DEM,Sean Falconer,98
+Webster,FORDLAND,State Senate,20,DEM,Sean Falconer,71
+Webster,HIGH PRAIRIE,State Senate,20,DEM,Sean Falconer,27
+Webster,HUBBLE,State Senate,20,DEM,Sean Falconer,66
+Webster,JACKSON,State Senate,20,DEM,Sean Falconer,47
+Webster,MARSHFIELD EAST + OSAGE,State Senate,20,DEM,Sean Falconer,158
+Webster,MARSHFIELD WEST + NORTHVIEW,State Senate,20,DEM,Sean Falconer,134
+Webster,NIANGUA + UNION,State Senate,20,DEM,Sean Falconer,55
+Webster,WASHINGTON & GRANT,State Senate,20,DEM,Sean Falconer,129
+Webster,ABSENTEE + Central Poll,State House,129,DEM,John Gray,116
+Webster,BENTON,State House,129,DEM,John Gray,179
+Webster,DIGGINS,State House,129,DEM,John Gray,17
+Webster,FINLEY + HAZELWOOD,State House,129,DEM,John Gray,97
+Webster,FORDLAND,State House,129,DEM,John Gray,76
+Webster,HIGH PRAIRIE,State House,129,DEM,John Gray,27
+Webster,HUBBLE,State House,129,DEM,John Gray,70
+Webster,JACKSON,State House,129,DEM,John Gray,47
+Webster,MARSHFIELD EAST + OSAGE,State House,129,DEM,John Gray,170
+Webster,MARSHFIELD WEST + NORTHVIEW,State House,129,DEM,John Gray,150
+Webster,NIANGUA + UNION,State House,129,DEM,John Gray,59
+Webster,WASHINGTON & GRANT,State House,129,DEM,John Gray,135
+Webster,ABSENTEE + Central Poll,State House,141,DEM,Darrel (Mike) Swofford,3
+Webster,MARSHFIELD WEST + NORTHVIEW,State House,141,DEM,Darrel (Mike) Swofford,1
+Webster,ABSENTEE + Central Poll,State Auditor,,LIB,Dustin Coffell,2
+Webster,BENTON,State Auditor,,LIB,Dustin Coffell,10
+Webster,DIGGINS,State Auditor,,LIB,Dustin Coffell,2
+Webster,FINLEY + HAZELWOOD,State Auditor,,LIB,Dustin Coffell,8
+Webster,FORDLAND,State Auditor,,LIB,Dustin Coffell,6
+Webster,HIGH PRAIRIE,State Auditor,,LIB,Dustin Coffell,0
+Webster,HUBBLE,State Auditor,,LIB,Dustin Coffell,4
+Webster,JACKSON,State Auditor,,LIB,Dustin Coffell,1
+Webster,MARSHFIELD EAST + OSAGE,State Auditor,,LIB,Dustin Coffell,9
+Webster,MARSHFIELD WEST + NORTHVIEW,State Auditor,,LIB,Dustin Coffell,5
+Webster,NIANGUA + UNION,State Auditor,,LIB,Dustin Coffell,3
+Webster,WASHINGTON & GRANT,State Auditor,,LIB,Dustin Coffell,8
+Webster,ABSENTEE + Central Poll,U.S. House,4,LIB,Thomas Holbrook,1
+Webster,HIGH PRAIRIE,U.S. House,4,LIB,Thomas Holbrook,0
+Webster,HUBBLE,U.S. House,4,LIB,Thomas Holbrook,4
+Webster,JACKSON,U.S. House,4,LIB,Thomas Holbrook,1
+Webster,MARSHFIELD EAST + OSAGE,U.S. House,4,LIB,Thomas Holbrook,8
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,4,LIB,Thomas Holbrook,5
+Webster,NIANGUA + UNION,U.S. House,4,LIB,Thomas Holbrook,4
+Webster,WASHINGTON & GRANT,U.S. House,4,LIB,Thomas Holbrook,8
+Webster,ABSENTEE + Central Poll,U.S. House,7,LIB,Kevin Craig,1
+Webster,BENTON,U.S. House,7,LIB,Kevin Craig,9
+Webster,DIGGINS,U.S. House,7,LIB,Kevin Craig,1
+Webster,FINLEY + HAZELWOOD,U.S. House,7,LIB,Kevin Craig,9
+Webster,FORDLAND,U.S. House,7,LIB,Kevin Craig,6
+Webster,MARSHFIELD WEST + NORTHVIEW,U.S. House,7,LIB,Kevin Craig,0
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 1,,,Yes,625
+Webster,BENTON,Constitutional Amendment 1,,,Yes,895
+Webster,DIGGINS,Constitutional Amendment 1,,,Yes,218
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 1,,,Yes,666
+Webster,FORDLAND,Constitutional Amendment 1,,,Yes,548
+Webster,HIGH PRAIRIE,Constitutional Amendment 1,,,Yes,205
+Webster,HUBBLE,Constitutional Amendment 1,,,Yes,467
+Webster,JACKSON,Constitutional Amendment 1,,,Yes,264
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 1,,,Yes,1015
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 1,,,Yes,750
+Webster,NIANGUA + UNION,Constitutional Amendment 1,,,Yes,385
+Webster,WASHINGTON & GRANT,Constitutional Amendment 1,,,Yes,824
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 1,,,No,179
+Webster,BENTON,Constitutional Amendment 1,,,No,245
+Webster,DIGGINS,Constitutional Amendment 1,,,No,77
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 1,,,No,269
+Webster,FORDLAND,Constitutional Amendment 1,,,No,154
+Webster,HIGH PRAIRIE,Constitutional Amendment 1,,,No,84
+Webster,HUBBLE,Constitutional Amendment 1,,,No,112
+Webster,JACKSON,Constitutional Amendment 1,,,No,90
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 1,,,No,220
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 1,,,No,157
+Webster,NIANGUA + UNION,Constitutional Amendment 1,,,No,115
+Webster,WASHINGTON & GRANT,Constitutional Amendment 1,,,No,239
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 2,,,Yes,599
+Webster,BENTON,Constitutional Amendment 2,,,Yes,913
+Webster,DIGGINS,Constitutional Amendment 2,,,Yes,222
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 2,,,Yes,648
+Webster,FORDLAND,Constitutional Amendment 2,,,Yes,549
+Webster,HIGH PRAIRIE,Constitutional Amendment 2,,,Yes,202
+Webster,HUBBLE,Constitutional Amendment 2,,,Yes,438
+Webster,JACKSON,Constitutional Amendment 2,,,Yes,256
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 2,,,Yes,942
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 2,,,Yes,691
+Webster,NIANGUA + UNION,Constitutional Amendment 2,,,Yes,351
+Webster,WASHINGTON & GRANT,Constitutional Amendment 2,,,Yes,772
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 2,,,No,185
+Webster,BENTON,Constitutional Amendment 2,,,No,212
+Webster,DIGGINS,Constitutional Amendment 2,,,No,67
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 2,,,No,264
+Webster,FORDLAND,Constitutional Amendment 2,,,No,151
+Webster,HIGH PRAIRIE,Constitutional Amendment 2,,,No,85
+Webster,HUBBLE,Constitutional Amendment 2,,,No,134
+Webster,JACKSON,Constitutional Amendment 2,,,No,91
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 2,,,No,266
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 2,,,No,201
+Webster,NIANGUA + UNION,Constitutional Amendment 2,,,No,136
+Webster,WASHINGTON & GRANT,Constitutional Amendment 2,,,No,266
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 4,,,Yes,231
+Webster,BENTON,Constitutional Amendment 4,,,Yes,313
+Webster,DIGGINS,Constitutional Amendment 4,,,Yes,73
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 4,,,Yes,215
+Webster,FORDLAND,Constitutional Amendment 4,,,Yes,195
+Webster,HIGH PRAIRIE,Constitutional Amendment 4,,,Yes,95
+Webster,HUBBLE,Constitutional Amendment 4,,,Yes,181
+Webster,JACKSON,Constitutional Amendment 4,,,Yes,87
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 4,,,Yes,338
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 4,,,Yes,211
+Webster,NIANGUA + UNION,Constitutional Amendment 4,,,Yes,111
+Webster,WASHINGTON & GRANT,Constitutional Amendment 4,,,Yes,242
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 4,,,No,577
+Webster,BENTON,Constitutional Amendment 4,,,No,839
+Webster,DIGGINS,Constitutional Amendment 4,,,No,224
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 4,,,No,733
+Webster,FORDLAND,Constitutional Amendment 4,,,No,517
+Webster,HIGH PRAIRIE,Constitutional Amendment 4,,,No,193
+Webster,HUBBLE,Constitutional Amendment 4,,,No,401
+Webster,JACKSON,Constitutional Amendment 4,,,No,272
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 4,,,No,901
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 4,,,No,703
+Webster,NIANGUA + UNION,Constitutional Amendment 4,,,No,389
+Webster,WASHINGTON & GRANT,Constitutional Amendment 4,,,No,832
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 5,,,Yes,174
+Webster,BENTON,Constitutional Amendment 5,,,Yes,267
+Webster,DIGGINS,Constitutional Amendment 5,,,Yes,45
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 5,,,Yes,144
+Webster,FORDLAND,Constitutional Amendment 5,,,Yes,132
+Webster,HIGH PRAIRIE,Constitutional Amendment 5,,,Yes,56
+Webster,HUBBLE,Constitutional Amendment 5,,,Yes,127
+Webster,JACKSON,Constitutional Amendment 5,,,Yes,66
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 5,,,Yes,204
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 5,,,Yes,144
+Webster,NIANGUA + UNION,Constitutional Amendment 5,,,Yes,94
+Webster,WASHINGTON & GRANT,Constitutional Amendment 5,,,Yes,175
+Webster,ABSENTEE + Central Poll,Constitutional Amendment 5,,,No,635
+Webster,BENTON,Constitutional Amendment 5,,,No,887
+Webster,DIGGINS,Constitutional Amendment 5,,,No,252
+Webster,FINLEY + HAZELWOOD,Constitutional Amendment 5,,,No,802
+Webster,FORDLAND,Constitutional Amendment 5,,,No,581
+Webster,HIGH PRAIRIE,Constitutional Amendment 5,,,No,233
+Webster,HUBBLE,Constitutional Amendment 5,,,No,456
+Webster,JACKSON,Constitutional Amendment 5,,,No,293
+Webster,MARSHFIELD EAST + OSAGE,Constitutional Amendment 5,,,No,1032
+Webster,MARSHFIELD WEST + NORTHVIEW,Constitutional Amendment 5,,,No,770
+Webster,NIANGUA + UNION,Constitutional Amendment 5,,,No,410
+Webster,WASHINGTON & GRANT,Constitutional Amendment 5,,,No,903

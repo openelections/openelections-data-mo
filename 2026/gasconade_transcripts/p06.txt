@@ -1,0 +1,61 @@
+# continuation of Clerk of the Circuit Court (REP) title from p05 footer
+TITLE	Clerk of the Circuit Court (REP)	1
+CANDS	Jenny Schneider	REP
+Bland/Canaan	211
+Boulware	133
+Drake	114
+Gasconade/Stolpe	80
+Hermann 1	206
+Hermann 2	155
+Little Berger	342
+Morrison/Rural Morrison	70
+Owensville 1	175
+Owensville 2	124
+Redbird	82
+Rosebud	51
+Rural Canaan	326
+Swiss	141
+Tayloe	113
+Third Creek	128
+Absentee	114
+Central Poll	0
+Provisional	0
+Federal	0
+TOTAL	2565
+TITLE	Clerk of the County Commission (REP)	1
+CANDS	Danielle I Norsic	REP
+Bland/Canaan	210
+Boulware	130
+Drake	111
+Gasconade/Stolpe	77
+Hermann 1	200
+Hermann 2	145
+Little Berger	322
+Morrison/Rural Morrison	66
+Owensville 1	170
+Owensville 2	123
+Redbird	80
+Rosebud	53
+Rural Canaan	324
+Swiss	136
+Tayloe	112
+Third Creek	125
+Absentee	110
+Central Poll	0
+Provisional	0
+Federal	0
+TOTAL	2494
+TITLE	Recorder of Deeds (REP)	1
+CANDS	Jessica Diebal	REP
+Bland/Canaan	213
+Boulware	135
+Drake	114
+Gasconade/Stolpe	78
+Hermann 1	203
+Hermann 2	150
+Little Berger	341
+Morrison/Rural Morrison	70
+Owensville 1	173
+Owensville 2	123
+Redbird	83
+Rosebud	53

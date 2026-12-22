@@ -1,0 +1,10 @@
+East Carter County R-II School District Proposition Keeping Redbirds Strong (Vote for 1)
+CANDS	YES	NO	Total Votes
+Cane Creek/Moark	83	242	43	52.44%	39	47.56%	82
+Walton Chapel	122	265	76	62.81%	45	37.19%	121
+Absentee	13	0	5	45.45%	6	54.55%	11
+Central Poll	1	0	0	0.00%	1	100.00%	1
+Provisional	0	0	0		0		0
+Federal	0	0	0		0		0
+TOTAL	219	507	124	57.67%	91	42.33%	215
+NOTE	65: shared/cross-county district contest - only 6 of Butler County's 25 precinct lines are printed (Cane Creek/Moark, Walton Chapel, Absentee, Central Poll, Provisional, Federal); no Brosely, Fisk, Poplar Bluff etc. rows. Page also prints (not transcribed per rules): Cumulative 0/0/0, Cumulative - Total 0/0/0, and "County - Total" 219/507/124 57.67% 91 42.33% 215 (identical to Butler County - Total as printed).

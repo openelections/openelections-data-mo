@@ -1,0 +1,12 @@
+RACE	State Representative 153rd District (REP)	330
+CAND	Keith Wayne Elliott	330
+WRITEIN	0
+RACE	State Representative 153rd District (DEM)	48
+CAND	Les Majors	48
+WRITEIN	0
+RACE	Circuit Judge Circuit 36 (REP)	307
+CAND	Kacey L. Proctor	307
+WRITEIN	0
+RACE	Associate Circuit Judge Division (REP)	335
+CAND	Steven F. Lynxwiler	335
+WRITEIN	0

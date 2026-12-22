@@ -1,0 +1,2 @@
+TITLE	Clerk of the Circuit Court (REP) (Vote for 1)
+KIND	summary-only

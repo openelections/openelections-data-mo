@@ -1,0 +1,15 @@
+PAGENO	6	8
+TITLE	Prosecuting Attorney (REP) (Vote for 1)
+ROW	Andrew Scott Perkins	REP	3
+TV	3
+UW	0
+TITLE	Constitutional Amendment 1 (Vote for 1)
+ROW	YES	-	4
+ROW	NO	-	1
+TV	5
+UW	0
+TITLE	Constitutional Amendment 2 (Vote for 1)
+ROW	YES	-	5
+ROW	NO	-	0
+TV	5
+UW	0

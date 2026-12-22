@@ -1,0 +1,12 @@
+RACE	Constitutional Amendment 1	504
+CAND	YES	309
+CAND	NO	195
+WRITEIN	0
+RACE	Constitutional Amendment 2	497
+CAND	YES	323
+CAND	NO	174
+WRITEIN	0
+RACE	Constitutional Amendment 4	504
+CAND	YES	104
+CAND	NO	400
+WRITEIN	0

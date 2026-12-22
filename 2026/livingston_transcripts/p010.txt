@@ -1,0 +1,19 @@
+PAGENO	2	8
+TITLE	State Auditor (LIB) (Vote for 1)
+ROW	Dustin Coffell	LIB	4
+TV	4
+UW	0
+TITLE	United States Representative in Congress 6th District (REP) (Vote for 1)
+ROW	Jim Ingram	REP	51
+ROW	Chris Stigall	REP	134
+ROW	Nathan Hall Willett	REP	206
+ROW	Cody J. Oshel	REP	14
+ROW	Nathanael Schultz	REP	24
+TV	429
+UW	0
+TITLE	United States Representative in Congress 6th District (DEM) (Vote for 1)
+ROW	Josh Smead	DEM	73
+ROW	Scot Pondelick	DEM	7
+ROW	Matt Levine	DEM	17
+TV	97
+UW	0

@@ -1,0 +1,833 @@
+county,precinct,office,district,party,candidate,votes
+Warren,Absentee,State Auditor,,REP,Scott Fitzpatrick,284
+Warren,Absentee,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,62
+Warren,Absentee,State Auditor,,DEM,Quentin Wilson,117
+Warren,Absentee,State Auditor,,DEM,Gregory Upchurch,107
+Warren,Absentee,State Auditor,,LIB,Dustin Coffell,0
+Warren,Absentee,U.S. House,3,REP,John G Fraser,123
+Warren,Absentee,U.S. House,3,REP,Bob Onder,233
+Warren,Absentee,U.S. House,3,DEM,Bethany E Mann,150
+Warren,Absentee,U.S. House,3,DEM,Paul T. Wilson,28
+Warren,Absentee,U.S. House,3,DEM,Tommy Holstein,51
+Warren,Absentee,U.S. House,3,LIB,Jim Higgins,0
+Warren,Absentee,State Senate,26,REP,Ben Brown,306
+Warren,Absentee,State Senate,26,DEM,Vicky Wors,214
+Warren,Absentee,State House,42,REP,Jeff Myers,312
+Warren,Absentee,State House,42,DEM,Amy Pritchard,215
+Warren,Absentee,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,306
+Warren,Absentee,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,320
+Warren,Absentee,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,310
+Warren,Absentee,Clerk of the Circuit Court,,REP,Rhonda J. Peery,313
+Warren,Absentee,Clerk of the County Commission,,REP,Anna Taylor,318
+Warren,Absentee,Recorder of Deeds,,REP,Christy Bonstell,318
+Warren,Absentee,Prosecuting Attorney,,REP,Rodney W. McKinney,311
+Warren,Absentee,Collector of Revenue,,REP,Julie Schaumberg,318
+Warren,Absentee,Treasurer,,REP,Jeff Hoelscher,318
+Warren,Absentee,Constitutional Amendment 1,,,Yes,546
+Warren,Absentee,Constitutional Amendment 1,,,No,137
+Warren,Absentee,Constitutional Amendment 2,,,Yes,454
+Warren,Absentee,Constitutional Amendment 2,,,No,212
+Warren,Absentee,Constitutional Amendment 4,,,Yes,131
+Warren,Absentee,Constitutional Amendment 4,,,No,550
+Warren,Absentee,Constitutional Amendment 5,,,Yes,110
+Warren,Absentee,Constitutional Amendment 5,,,No,567
+Warren,Central Poll,State Auditor,,REP,Scott Fitzpatrick,4
+Warren,Central Poll,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,2
+Warren,Central Poll,State Auditor,,DEM,Quentin Wilson,1
+Warren,Central Poll,State Auditor,,DEM,Gregory Upchurch,1
+Warren,Central Poll,State Auditor,,LIB,Dustin Coffell,0
+Warren,Central Poll,U.S. House,3,REP,John G Fraser,2
+Warren,Central Poll,U.S. House,3,REP,Bob Onder,4
+Warren,Central Poll,U.S. House,3,DEM,Bethany E Mann,1
+Warren,Central Poll,U.S. House,3,DEM,Paul T. Wilson,1
+Warren,Central Poll,U.S. House,3,DEM,Tommy Holstein,0
+Warren,Central Poll,U.S. House,3,LIB,Jim Higgins,1
+Warren,Central Poll,State Senate,26,REP,Ben Brown,6
+Warren,Central Poll,State Senate,26,DEM,Vicky Wors,1
+Warren,Central Poll,State House,42,REP,Jeff Myers,6
+Warren,Central Poll,State House,42,DEM,Amy Pritchard,1
+Warren,Central Poll,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,6
+Warren,Central Poll,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,6
+Warren,Central Poll,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,6
+Warren,Central Poll,Clerk of the Circuit Court,,REP,Rhonda J. Peery,6
+Warren,Central Poll,Clerk of the County Commission,,REP,Anna Taylor,6
+Warren,Central Poll,Recorder of Deeds,,REP,Christy Bonstell,6
+Warren,Central Poll,Prosecuting Attorney,,REP,Rodney W. McKinney,6
+Warren,Central Poll,Collector of Revenue,,REP,Julie Schaumberg,6
+Warren,Central Poll,Treasurer,,REP,Jeff Hoelscher,6
+Warren,Central Poll,Constitutional Amendment 1,,,Yes,9
+Warren,Central Poll,Constitutional Amendment 1,,,No,3
+Warren,Central Poll,Constitutional Amendment 2,,,Yes,6
+Warren,Central Poll,Constitutional Amendment 2,,,No,6
+Warren,Central Poll,Constitutional Amendment 4,,,Yes,2
+Warren,Central Poll,Constitutional Amendment 4,,,No,10
+Warren,Central Poll,Constitutional Amendment 5,,,Yes,2
+Warren,Central Poll,Constitutional Amendment 5,,,No,10
+Warren,Concord Hill,State Auditor,,REP,Scott Fitzpatrick,96
+Warren,Concord Hill,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,16
+Warren,Concord Hill,State Auditor,,DEM,Quentin Wilson,8
+Warren,Concord Hill,State Auditor,,DEM,Gregory Upchurch,10
+Warren,Concord Hill,State Auditor,,LIB,Dustin Coffell,0
+Warren,Concord Hill,U.S. House,3,REP,John G Fraser,27
+Warren,Concord Hill,U.S. House,3,REP,Bob Onder,88
+Warren,Concord Hill,U.S. House,3,DEM,Bethany E Mann,10
+Warren,Concord Hill,U.S. House,3,DEM,Paul T. Wilson,2
+Warren,Concord Hill,U.S. House,3,DEM,Tommy Holstein,6
+Warren,Concord Hill,U.S. House,3,LIB,Jim Higgins,0
+Warren,Concord Hill,State Senate,26,REP,Ben Brown,102
+Warren,Concord Hill,State Senate,26,DEM,Vicky Wors,17
+Warren,Concord Hill,State House,42,REP,Jeff Myers,104
+Warren,Concord Hill,State House,42,DEM,Amy Pritchard,17
+Warren,Concord Hill,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,98
+Warren,Concord Hill,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,100
+Warren,Concord Hill,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,117
+Warren,Concord Hill,Clerk of the Circuit Court,,REP,Rhonda J. Peery,99
+Warren,Concord Hill,Clerk of the County Commission,,REP,Anna Taylor,107
+Warren,Concord Hill,Recorder of Deeds,,REP,Christy Bonstell,108
+Warren,Concord Hill,Prosecuting Attorney,,REP,Rodney W. McKinney,102
+Warren,Concord Hill,Collector of Revenue,,REP,Julie Schaumberg,108
+Warren,Concord Hill,Treasurer,,REP,Jeff Hoelscher,111
+Warren,Concord Hill,Constitutional Amendment 1,,,Yes,108
+Warren,Concord Hill,Constitutional Amendment 1,,,No,49
+Warren,Concord Hill,Constitutional Amendment 2,,,Yes,98
+Warren,Concord Hill,Constitutional Amendment 2,,,No,55
+Warren,Concord Hill,Constitutional Amendment 4,,,Yes,47
+Warren,Concord Hill,Constitutional Amendment 4,,,No,110
+Warren,Concord Hill,Constitutional Amendment 5,,,Yes,30
+Warren,Concord Hill,Constitutional Amendment 5,,,No,127
+Warren,Dutzow,State Auditor,,REP,Scott Fitzpatrick,230
+Warren,Dutzow,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,40
+Warren,Dutzow,State Auditor,,DEM,Quentin Wilson,53
+Warren,Dutzow,State Auditor,,DEM,Gregory Upchurch,51
+Warren,Dutzow,State Auditor,,LIB,Dustin Coffell,6
+Warren,Dutzow,U.S. House,3,REP,John G Fraser,96
+Warren,Dutzow,U.S. House,3,REP,Bob Onder,193
+Warren,Dutzow,U.S. House,3,DEM,Bethany E Mann,56
+Warren,Dutzow,U.S. House,3,DEM,Paul T. Wilson,15
+Warren,Dutzow,U.S. House,3,DEM,Tommy Holstein,29
+Warren,Dutzow,U.S. House,3,LIB,Jim Higgins,5
+Warren,Dutzow,State Senate,26,REP,Ben Brown,251
+Warren,Dutzow,State Senate,26,DEM,Vicky Wors,89
+Warren,Dutzow,State House,42,REP,Jeff Myers,253
+Warren,Dutzow,State House,42,DEM,Amy Pritchard,90
+Warren,Dutzow,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,243
+Warren,Dutzow,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,245
+Warren,Dutzow,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,273
+Warren,Dutzow,Clerk of the Circuit Court,,REP,Rhonda J. Peery,241
+Warren,Dutzow,Clerk of the County Commission,,REP,Anna Taylor,245
+Warren,Dutzow,Recorder of Deeds,,REP,Christy Bonstell,249
+Warren,Dutzow,Prosecuting Attorney,,REP,Rodney W. McKinney,242
+Warren,Dutzow,Collector of Revenue,,REP,Julie Schaumberg,252
+Warren,Dutzow,Treasurer,,REP,Jeff Hoelscher,246
+Warren,Dutzow,Constitutional Amendment 1,,,Yes,372
+Warren,Dutzow,Constitutional Amendment 1,,,No,81
+Warren,Dutzow,Constitutional Amendment 2,,,Yes,327
+Warren,Dutzow,Constitutional Amendment 2,,,No,115
+Warren,Dutzow,Constitutional Amendment 4,,,Yes,138
+Warren,Dutzow,Constitutional Amendment 4,,,No,324
+Warren,Dutzow,Constitutional Amendment 5,,,Yes,89
+Warren,Dutzow,Constitutional Amendment 5,,,No,374
+Warren,Federal,State Auditor,,REP,Scott Fitzpatrick,0
+Warren,Federal,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Warren,Federal,State Auditor,,DEM,Quentin Wilson,0
+Warren,Federal,State Auditor,,DEM,Gregory Upchurch,0
+Warren,Federal,State Auditor,,LIB,Dustin Coffell,0
+Warren,Federal,U.S. House,3,REP,John G Fraser,0
+Warren,Federal,U.S. House,3,REP,Bob Onder,0
+Warren,Federal,U.S. House,3,DEM,Bethany E Mann,0
+Warren,Federal,U.S. House,3,DEM,Paul T. Wilson,0
+Warren,Federal,U.S. House,3,DEM,Tommy Holstein,0
+Warren,Federal,U.S. House,3,LIB,Jim Higgins,0
+Warren,Federal,State Senate,26,REP,Ben Brown,0
+Warren,Federal,State Senate,26,DEM,Vicky Wors,0
+Warren,Federal,State House,42,REP,Jeff Myers,0
+Warren,Federal,State House,42,DEM,Amy Pritchard,0
+Warren,Federal,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,0
+Warren,Federal,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,0
+Warren,Federal,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,0
+Warren,Federal,Clerk of the Circuit Court,,REP,Rhonda J. Peery,0
+Warren,Federal,Clerk of the County Commission,,REP,Anna Taylor,0
+Warren,Federal,Recorder of Deeds,,REP,Christy Bonstell,0
+Warren,Federal,Prosecuting Attorney,,REP,Rodney W. McKinney,0
+Warren,Federal,Collector of Revenue,,REP,Julie Schaumberg,0
+Warren,Federal,Treasurer,,REP,Jeff Hoelscher,0
+Warren,Federal,Constitutional Amendment 1,,,Yes,0
+Warren,Federal,Constitutional Amendment 1,,,No,0
+Warren,Federal,Constitutional Amendment 2,,,Yes,0
+Warren,Federal,Constitutional Amendment 2,,,No,0
+Warren,Federal,Constitutional Amendment 4,,,Yes,0
+Warren,Federal,Constitutional Amendment 4,,,No,0
+Warren,Federal,Constitutional Amendment 5,,,Yes,0
+Warren,Federal,Constitutional Amendment 5,,,No,0
+Warren,Gore-Case,State Auditor,,REP,Scott Fitzpatrick,43
+Warren,Gore-Case,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,2
+Warren,Gore-Case,State Auditor,,DEM,Quentin Wilson,8
+Warren,Gore-Case,State Auditor,,DEM,Gregory Upchurch,5
+Warren,Gore-Case,State Auditor,,LIB,Dustin Coffell,0
+Warren,Gore-Case,U.S. House,3,REP,John G Fraser,16
+Warren,Gore-Case,U.S. House,3,REP,Bob Onder,29
+Warren,Gore-Case,U.S. House,3,DEM,Bethany E Mann,9
+Warren,Gore-Case,U.S. House,3,DEM,Paul T. Wilson,3
+Warren,Gore-Case,U.S. House,3,DEM,Tommy Holstein,3
+Warren,Gore-Case,U.S. House,3,LIB,Jim Higgins,0
+Warren,Gore-Case,State Senate,26,REP,Ben Brown,40
+Warren,Gore-Case,State Senate,26,DEM,Vicky Wors,14
+Warren,Gore-Case,State House,42,REP,Jeff Myers,39
+Warren,Gore-Case,State House,42,DEM,Amy Pritchard,13
+Warren,Gore-Case,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,39
+Warren,Gore-Case,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,37
+Warren,Gore-Case,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,41
+Warren,Gore-Case,Clerk of the Circuit Court,,REP,Rhonda J. Peery,38
+Warren,Gore-Case,Clerk of the County Commission,,REP,Anna Taylor,40
+Warren,Gore-Case,Recorder of Deeds,,REP,Christy Bonstell,40
+Warren,Gore-Case,Prosecuting Attorney,,REP,Rodney W. McKinney,40
+Warren,Gore-Case,Collector of Revenue,,REP,Julie Schaumberg,40
+Warren,Gore-Case,Treasurer,,REP,Jeff Hoelscher,42
+Warren,Gore-Case,Constitutional Amendment 1,,,Yes,52
+Warren,Gore-Case,Constitutional Amendment 1,,,No,16
+Warren,Gore-Case,Constitutional Amendment 2,,,Yes,53
+Warren,Gore-Case,Constitutional Amendment 2,,,No,13
+Warren,Gore-Case,Constitutional Amendment 4,,,Yes,22
+Warren,Gore-Case,Constitutional Amendment 4,,,No,45
+Warren,Gore-Case,Constitutional Amendment 5,,,Yes,14
+Warren,Gore-Case,Constitutional Amendment 5,,,No,52
+Warren,Hickory Grove North,State Auditor,,REP,Scott Fitzpatrick,458
+Warren,Hickory Grove North,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,92
+Warren,Hickory Grove North,State Auditor,,DEM,Quentin Wilson,108
+Warren,Hickory Grove North,State Auditor,,DEM,Gregory Upchurch,104
+Warren,Hickory Grove North,State Auditor,,LIB,Dustin Coffell,6
+Warren,Hickory Grove North,U.S. House,3,REP,John G Fraser,165
+Warren,Hickory Grove North,U.S. House,3,REP,Bob Onder,412
+Warren,Hickory Grove North,U.S. House,3,DEM,Bethany E Mann,134
+Warren,Hickory Grove North,U.S. House,3,DEM,Paul T. Wilson,36
+Warren,Hickory Grove North,U.S. House,3,DEM,Tommy Holstein,55
+Warren,Hickory Grove North,U.S. House,3,LIB,Jim Higgins,6
+Warren,Hickory Grove North,State Senate,26,REP,Ben Brown,484
+Warren,Hickory Grove North,State Senate,26,DEM,Vicky Wors,218
+Warren,Hickory Grove North,State House,42,REP,Jeff Myers,488
+Warren,Hickory Grove North,State House,42,DEM,Amy Pritchard,221
+Warren,Hickory Grove North,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,466
+Warren,Hickory Grove North,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,479
+Warren,Hickory Grove North,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,481
+Warren,Hickory Grove North,Clerk of the Circuit Court,,REP,Rhonda J. Peery,475
+Warren,Hickory Grove North,Clerk of the County Commission,,REP,Anna Taylor,474
+Warren,Hickory Grove North,Recorder of Deeds,,REP,Christy Bonstell,475
+Warren,Hickory Grove North,Prosecuting Attorney,,REP,Rodney W. McKinney,468
+Warren,Hickory Grove North,Collector of Revenue,,REP,Julie Schaumberg,478
+Warren,Hickory Grove North,Treasurer,,REP,Jeff Hoelscher,480
+Warren,Hickory Grove North,Constitutional Amendment 1,,,Yes,714
+Warren,Hickory Grove North,Constitutional Amendment 1,,,No,206
+Warren,Hickory Grove North,Constitutional Amendment 2,,,Yes,696
+Warren,Hickory Grove North,Constitutional Amendment 2,,,No,204
+Warren,Hickory Grove North,Constitutional Amendment 4,,,Yes,269
+Warren,Hickory Grove North,Constitutional Amendment 4,,,No,657
+Warren,Hickory Grove North,Constitutional Amendment 5,,,Yes,222
+Warren,Hickory Grove North,Constitutional Amendment 5,,,No,704
+Warren,Hickory Grove South,State Auditor,,REP,Scott Fitzpatrick,196
+Warren,Hickory Grove South,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,50
+Warren,Hickory Grove South,State Auditor,,DEM,Quentin Wilson,37
+Warren,Hickory Grove South,State Auditor,,DEM,Gregory Upchurch,35
+Warren,Hickory Grove South,State Auditor,,LIB,Dustin Coffell,3
+Warren,Hickory Grove South,U.S. House,3,REP,John G Fraser,68
+Warren,Hickory Grove South,U.S. House,3,REP,Bob Onder,191
+Warren,Hickory Grove South,U.S. House,3,DEM,Bethany E Mann,38
+Warren,Hickory Grove South,U.S. House,3,DEM,Paul T. Wilson,17
+Warren,Hickory Grove South,U.S. House,3,DEM,Tommy Holstein,23
+Warren,Hickory Grove South,U.S. House,3,LIB,Jim Higgins,3
+Warren,Hickory Grove South,State Senate,26,REP,Ben Brown,234
+Warren,Hickory Grove South,State Senate,26,DEM,Vicky Wors,71
+Warren,Hickory Grove South,State House,42,REP,Jeff Myers,237
+Warren,Hickory Grove South,State House,42,DEM,Amy Pritchard,73
+Warren,Hickory Grove South,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,229
+Warren,Hickory Grove South,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,234
+Warren,Hickory Grove South,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,235
+Warren,Hickory Grove South,Clerk of the Circuit Court,,REP,Rhonda J. Peery,227
+Warren,Hickory Grove South,Clerk of the County Commission,,REP,Anna Taylor,227
+Warren,Hickory Grove South,Recorder of Deeds,,REP,Christy Bonstell,231
+Warren,Hickory Grove South,Prosecuting Attorney,,REP,Rodney W. McKinney,225
+Warren,Hickory Grove South,Collector of Revenue,,REP,Julie Schaumberg,233
+Warren,Hickory Grove South,Treasurer,,REP,Jeff Hoelscher,231
+Warren,Hickory Grove South,Constitutional Amendment 1,,,Yes,291
+Warren,Hickory Grove South,Constitutional Amendment 1,,,No,96
+Warren,Hickory Grove South,Constitutional Amendment 2,,,Yes,283
+Warren,Hickory Grove South,Constitutional Amendment 2,,,No,94
+Warren,Hickory Grove South,Constitutional Amendment 4,,,Yes,100
+Warren,Hickory Grove South,Constitutional Amendment 4,,,No,291
+Warren,Hickory Grove South,Constitutional Amendment 5,,,Yes,91
+Warren,Hickory Grove South,Constitutional Amendment 5,,,No,300
+Warren,Holstein/Smith Creek,State Auditor,,REP,Scott Fitzpatrick,97
+Warren,Holstein/Smith Creek,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,11
+Warren,Holstein/Smith Creek,State Auditor,,DEM,Quentin Wilson,7
+Warren,Holstein/Smith Creek,State Auditor,,DEM,Gregory Upchurch,14
+Warren,Holstein/Smith Creek,State Auditor,,LIB,Dustin Coffell,1
+Warren,Holstein/Smith Creek,U.S. House,3,REP,John G Fraser,25
+Warren,Holstein/Smith Creek,U.S. House,3,REP,Bob Onder,92
+Warren,Holstein/Smith Creek,U.S. House,3,DEM,Bethany E Mann,14
+Warren,Holstein/Smith Creek,U.S. House,3,DEM,Paul T. Wilson,3
+Warren,Holstein/Smith Creek,U.S. House,3,DEM,Tommy Holstein,4
+Warren,Holstein/Smith Creek,U.S. House,3,LIB,Jim Higgins,0
+Warren,Holstein/Smith Creek,State Senate,26,REP,Ben Brown,116
+Warren,Holstein/Smith Creek,State Senate,26,DEM,Vicky Wors,21
+Warren,Holstein/Smith Creek,State House,42,REP,Jeff Myers,113
+Warren,Holstein/Smith Creek,State House,42,DEM,Amy Pritchard,22
+Warren,Holstein/Smith Creek,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,100
+Warren,Holstein/Smith Creek,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,113
+Warren,Holstein/Smith Creek,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,114
+Warren,Holstein/Smith Creek,Clerk of the Circuit Court,,REP,Rhonda J. Peery,108
+Warren,Holstein/Smith Creek,Clerk of the County Commission,,REP,Anna Taylor,107
+Warren,Holstein/Smith Creek,Recorder of Deeds,,REP,Christy Bonstell,113
+Warren,Holstein/Smith Creek,Prosecuting Attorney,,REP,Rodney W. McKinney,104
+Warren,Holstein/Smith Creek,Collector of Revenue,,REP,Julie Schaumberg,111
+Warren,Holstein/Smith Creek,Treasurer,,REP,Jeff Hoelscher,113
+Warren,Holstein/Smith Creek,Constitutional Amendment 1,,,Yes,133
+Warren,Holstein/Smith Creek,Constitutional Amendment 1,,,No,31
+Warren,Holstein/Smith Creek,Constitutional Amendment 2,,,Yes,119
+Warren,Holstein/Smith Creek,Constitutional Amendment 2,,,No,40
+Warren,Holstein/Smith Creek,Constitutional Amendment 4,,,Yes,42
+Warren,Holstein/Smith Creek,Constitutional Amendment 4,,,No,122
+Warren,Holstein/Smith Creek,Constitutional Amendment 5,,,Yes,21
+Warren,Holstein/Smith Creek,Constitutional Amendment 5,,,No,144
+Warren,Hopewell,State Auditor,,REP,Scott Fitzpatrick,159
+Warren,Hopewell,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,30
+Warren,Hopewell,State Auditor,,DEM,Quentin Wilson,21
+Warren,Hopewell,State Auditor,,DEM,Gregory Upchurch,15
+Warren,Hopewell,State Auditor,,LIB,Dustin Coffell,4
+Warren,Hopewell,U.S. House,3,REP,John G Fraser,55
+Warren,Hopewell,U.S. House,3,REP,Bob Onder,144
+Warren,Hopewell,U.S. House,3,DEM,Bethany E Mann,18
+Warren,Hopewell,U.S. House,3,DEM,Paul T. Wilson,6
+Warren,Hopewell,U.S. House,3,DEM,Tommy Holstein,12
+Warren,Hopewell,U.S. House,3,LIB,Jim Higgins,3
+Warren,Hopewell,State Senate,26,REP,Ben Brown,183
+Warren,Hopewell,State Senate,26,DEM,Vicky Wors,35
+Warren,Hopewell,State House,42,REP,Jeff Myers,186
+Warren,Hopewell,State House,42,DEM,Amy Pritchard,35
+Warren,Hopewell,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,180
+Warren,Hopewell,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,187
+Warren,Hopewell,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,192
+Warren,Hopewell,Clerk of the Circuit Court,,REP,Rhonda J. Peery,179
+Warren,Hopewell,Clerk of the County Commission,,REP,Anna Taylor,184
+Warren,Hopewell,Recorder of Deeds,,REP,Christy Bonstell,190
+Warren,Hopewell,Prosecuting Attorney,,REP,Rodney W. McKinney,181
+Warren,Hopewell,Collector of Revenue,,REP,Julie Schaumberg,187
+Warren,Hopewell,Treasurer,,REP,Jeff Hoelscher,193
+Warren,Hopewell,Constitutional Amendment 1,,,Yes,230
+Warren,Hopewell,Constitutional Amendment 1,,,No,54
+Warren,Hopewell,Constitutional Amendment 2,,,Yes,206
+Warren,Hopewell,Constitutional Amendment 2,,,No,70
+Warren,Hopewell,Constitutional Amendment 4,,,Yes,66
+Warren,Hopewell,Constitutional Amendment 4,,,No,219
+Warren,Hopewell,Constitutional Amendment 5,,,Yes,56
+Warren,Hopewell,Constitutional Amendment 5,,,No,229
+Warren,Innsbrook,State Auditor,,REP,Scott Fitzpatrick,112
+Warren,Innsbrook,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,12
+Warren,Innsbrook,State Auditor,,DEM,Quentin Wilson,30
+Warren,Innsbrook,State Auditor,,DEM,Gregory Upchurch,28
+Warren,Innsbrook,State Auditor,,LIB,Dustin Coffell,1
+Warren,Innsbrook,U.S. House,3,REP,John G Fraser,39
+Warren,Innsbrook,U.S. House,3,REP,Bob Onder,101
+Warren,Innsbrook,U.S. House,3,DEM,Bethany E Mann,41
+Warren,Innsbrook,U.S. House,3,DEM,Paul T. Wilson,12
+Warren,Innsbrook,U.S. House,3,DEM,Tommy Holstein,6
+Warren,Innsbrook,U.S. House,3,LIB,Jim Higgins,1
+Warren,Innsbrook,State Senate,26,REP,Ben Brown,114
+Warren,Innsbrook,State Senate,26,DEM,Vicky Wors,56
+Warren,Innsbrook,State House,42,REP,Jeff Myers,117
+Warren,Innsbrook,State House,42,DEM,Amy Pritchard,56
+Warren,Innsbrook,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,108
+Warren,Innsbrook,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,119
+Warren,Innsbrook,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,114
+Warren,Innsbrook,Clerk of the Circuit Court,,REP,Rhonda J. Peery,108
+Warren,Innsbrook,Clerk of the County Commission,,REP,Anna Taylor,110
+Warren,Innsbrook,Recorder of Deeds,,REP,Christy Bonstell,110
+Warren,Innsbrook,Prosecuting Attorney,,REP,Rodney W. McKinney,107
+Warren,Innsbrook,Collector of Revenue,,REP,Julie Schaumberg,114
+Warren,Innsbrook,Treasurer,,REP,Jeff Hoelscher,109
+Warren,Innsbrook,Constitutional Amendment 1,,,Yes,197
+Warren,Innsbrook,Constitutional Amendment 1,,,No,56
+Warren,Innsbrook,Constitutional Amendment 2,,,Yes,175
+Warren,Innsbrook,Constitutional Amendment 2,,,No,72
+Warren,Innsbrook,Constitutional Amendment 4,,,Yes,62
+Warren,Innsbrook,Constitutional Amendment 4,,,No,190
+Warren,Innsbrook,Constitutional Amendment 5,,,Yes,53
+Warren,Innsbrook,Constitutional Amendment 5,,,No,196
+Warren,Lake Sherwood,State Auditor,,REP,Scott Fitzpatrick,131
+Warren,Lake Sherwood,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,42
+Warren,Lake Sherwood,State Auditor,,DEM,Quentin Wilson,31
+Warren,Lake Sherwood,State Auditor,,DEM,Gregory Upchurch,43
+Warren,Lake Sherwood,State Auditor,,LIB,Dustin Coffell,5
+Warren,Lake Sherwood,U.S. House,3,REP,John G Fraser,55
+Warren,Lake Sherwood,U.S. House,3,REP,Bob Onder,124
+Warren,Lake Sherwood,U.S. House,3,DEM,Bethany E Mann,45
+Warren,Lake Sherwood,U.S. House,3,DEM,Paul T. Wilson,17
+Warren,Lake Sherwood,U.S. House,3,DEM,Tommy Holstein,10
+Warren,Lake Sherwood,U.S. House,3,LIB,Jim Higgins,6
+Warren,Lake Sherwood,State Senate,26,REP,Ben Brown,161
+Warren,Lake Sherwood,State Senate,26,DEM,Vicky Wors,72
+Warren,Lake Sherwood,State House,42,REP,Jeff Myers,160
+Warren,Lake Sherwood,State House,42,DEM,Amy Pritchard,73
+Warren,Lake Sherwood,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,153
+Warren,Lake Sherwood,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,155
+Warren,Lake Sherwood,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,155
+Warren,Lake Sherwood,Clerk of the Circuit Court,,REP,Rhonda J. Peery,150
+Warren,Lake Sherwood,Clerk of the County Commission,,REP,Anna Taylor,155
+Warren,Lake Sherwood,Recorder of Deeds,,REP,Christy Bonstell,153
+Warren,Lake Sherwood,Prosecuting Attorney,,REP,Rodney W. McKinney,149
+Warren,Lake Sherwood,Collector of Revenue,,REP,Julie Schaumberg,154
+Warren,Lake Sherwood,Treasurer,,REP,Jeff Hoelscher,150
+Warren,Lake Sherwood,Constitutional Amendment 1,,,Yes,257
+Warren,Lake Sherwood,Constitutional Amendment 1,,,No,43
+Warren,Lake Sherwood,Constitutional Amendment 2,,,Yes,226
+Warren,Lake Sherwood,Constitutional Amendment 2,,,No,68
+Warren,Lake Sherwood,Constitutional Amendment 4,,,Yes,88
+Warren,Lake Sherwood,Constitutional Amendment 4,,,No,215
+Warren,Lake Sherwood,Constitutional Amendment 5,,,Yes,77
+Warren,Lake Sherwood,Constitutional Amendment 5,,,No,226
+Warren,Lakeview,State Auditor,,REP,Scott Fitzpatrick,67
+Warren,Lakeview,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,14
+Warren,Lakeview,State Auditor,,DEM,Quentin Wilson,12
+Warren,Lakeview,State Auditor,,DEM,Gregory Upchurch,14
+Warren,Lakeview,State Auditor,,LIB,Dustin Coffell,3
+Warren,Lakeview,U.S. House,3,REP,John G Fraser,27
+Warren,Lakeview,U.S. House,3,REP,Bob Onder,54
+Warren,Lakeview,U.S. House,3,DEM,Bethany E Mann,16
+Warren,Lakeview,U.S. House,3,DEM,Paul T. Wilson,4
+Warren,Lakeview,U.S. House,3,DEM,Tommy Holstein,6
+Warren,Lakeview,U.S. House,3,LIB,Jim Higgins,3
+Warren,Lakeview,State Senate,26,REP,Ben Brown,73
+Warren,Lakeview,State Senate,26,DEM,Vicky Wors,25
+Warren,Lakeview,State House,42,REP,Jeff Myers,75
+Warren,Lakeview,State House,42,DEM,Amy Pritchard,25
+Warren,Lakeview,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,67
+Warren,Lakeview,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,72
+Warren,Lakeview,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,71
+Warren,Lakeview,Clerk of the Circuit Court,,REP,Rhonda J. Peery,72
+Warren,Lakeview,Clerk of the County Commission,,REP,Anna Taylor,69
+Warren,Lakeview,Recorder of Deeds,,REP,Christy Bonstell,71
+Warren,Lakeview,Prosecuting Attorney,,REP,Rodney W. McKinney,71
+Warren,Lakeview,Collector of Revenue,,REP,Julie Schaumberg,71
+Warren,Lakeview,Treasurer,,REP,Jeff Hoelscher,73
+Warren,Lakeview,Constitutional Amendment 1,,,Yes,86
+Warren,Lakeview,Constitutional Amendment 1,,,No,35
+Warren,Lakeview,Constitutional Amendment 2,,,Yes,83
+Warren,Lakeview,Constitutional Amendment 2,,,No,37
+Warren,Lakeview,Constitutional Amendment 4,,,Yes,31
+Warren,Lakeview,Constitutional Amendment 4,,,No,91
+Warren,Lakeview,Constitutional Amendment 5,,,Yes,28
+Warren,Lakeview,Constitutional Amendment 5,,,No,95
+Warren,Marthasville East/Southwest,State Auditor,,REP,Scott Fitzpatrick,119
+Warren,Marthasville East/Southwest,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,21
+Warren,Marthasville East/Southwest,State Auditor,,DEM,Quentin Wilson,18
+Warren,Marthasville East/Southwest,State Auditor,,DEM,Gregory Upchurch,33
+Warren,Marthasville East/Southwest,State Auditor,,LIB,Dustin Coffell,3
+Warren,Marthasville East/Southwest,U.S. House,3,REP,John G Fraser,49
+Warren,Marthasville East/Southwest,U.S. House,3,REP,Bob Onder,91
+Warren,Marthasville East/Southwest,U.S. House,3,DEM,Bethany E Mann,32
+Warren,Marthasville East/Southwest,U.S. House,3,DEM,Paul T. Wilson,9
+Warren,Marthasville East/Southwest,U.S. House,3,DEM,Tommy Holstein,12
+Warren,Marthasville East/Southwest,U.S. House,3,LIB,Jim Higgins,3
+Warren,Marthasville East/Southwest,State Senate,26,REP,Ben Brown,125
+Warren,Marthasville East/Southwest,State Senate,26,DEM,Vicky Wors,50
+Warren,Marthasville East/Southwest,State House,42,REP,Jeff Myers,126
+Warren,Marthasville East/Southwest,State House,42,DEM,Amy Pritchard,51
+Warren,Marthasville East/Southwest,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,117
+Warren,Marthasville East/Southwest,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,119
+Warren,Marthasville East/Southwest,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,128
+Warren,Marthasville East/Southwest,Clerk of the Circuit Court,,REP,Rhonda J. Peery,120
+Warren,Marthasville East/Southwest,Clerk of the County Commission,,REP,Anna Taylor,122
+Warren,Marthasville East/Southwest,Recorder of Deeds,,REP,Christy Bonstell,124
+Warren,Marthasville East/Southwest,Prosecuting Attorney,,REP,Rodney W. McKinney,123
+Warren,Marthasville East/Southwest,Collector of Revenue,,REP,Julie Schaumberg,126
+Warren,Marthasville East/Southwest,Treasurer,,REP,Jeff Hoelscher,125
+Warren,Marthasville East/Southwest,Constitutional Amendment 1,,,Yes,191
+Warren,Marthasville East/Southwest,Constitutional Amendment 1,,,No,43
+Warren,Marthasville East/Southwest,Constitutional Amendment 2,,,Yes,155
+Warren,Marthasville East/Southwest,Constitutional Amendment 2,,,No,77
+Warren,Marthasville East/Southwest,Constitutional Amendment 4,,,Yes,48
+Warren,Marthasville East/Southwest,Constitutional Amendment 4,,,No,188
+Warren,Marthasville East/Southwest,Constitutional Amendment 5,,,Yes,36
+Warren,Marthasville East/Southwest,Constitutional Amendment 5,,,No,197
+Warren,North Elkhorn,State Auditor,,REP,Scott Fitzpatrick,138
+Warren,North Elkhorn,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,36
+Warren,North Elkhorn,State Auditor,,DEM,Quentin Wilson,32
+Warren,North Elkhorn,State Auditor,,DEM,Gregory Upchurch,21
+Warren,North Elkhorn,State Auditor,,LIB,Dustin Coffell,2
+Warren,North Elkhorn,U.S. House,3,REP,John G Fraser,55
+Warren,North Elkhorn,U.S. House,3,REP,Bob Onder,135
+Warren,North Elkhorn,U.S. House,3,DEM,Bethany E Mann,42
+Warren,North Elkhorn,U.S. House,3,DEM,Paul T. Wilson,6
+Warren,North Elkhorn,U.S. House,3,DEM,Tommy Holstein,6
+Warren,North Elkhorn,U.S. House,3,LIB,Jim Higgins,2
+Warren,North Elkhorn,State Senate,26,REP,Ben Brown,155
+Warren,North Elkhorn,State Senate,26,DEM,Vicky Wors,50
+Warren,North Elkhorn,State House,42,REP,Jeff Myers,157
+Warren,North Elkhorn,State House,42,DEM,Amy Pritchard,53
+Warren,North Elkhorn,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,146
+Warren,North Elkhorn,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,161
+Warren,North Elkhorn,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,157
+Warren,North Elkhorn,Clerk of the Circuit Court,,REP,Rhonda J. Peery,153
+Warren,North Elkhorn,Clerk of the County Commission,,REP,Anna Taylor,149
+Warren,North Elkhorn,Recorder of Deeds,,REP,Christy Bonstell,153
+Warren,North Elkhorn,Prosecuting Attorney,,REP,Rodney W. McKinney,148
+Warren,North Elkhorn,Collector of Revenue,,REP,Julie Schaumberg,161
+Warren,North Elkhorn,Treasurer,,REP,Jeff Hoelscher,157
+Warren,North Elkhorn,Constitutional Amendment 1,,,Yes,226
+Warren,North Elkhorn,Constitutional Amendment 1,,,No,61
+Warren,North Elkhorn,Constitutional Amendment 2,,,Yes,188
+Warren,North Elkhorn,Constitutional Amendment 2,,,No,94
+Warren,North Elkhorn,Constitutional Amendment 4,,,Yes,73
+Warren,North Elkhorn,Constitutional Amendment 4,,,No,219
+Warren,North Elkhorn,Constitutional Amendment 5,,,Yes,45
+Warren,North Elkhorn,Constitutional Amendment 5,,,No,244
+Warren,Pendleton,State Auditor,,REP,Scott Fitzpatrick,274
+Warren,Pendleton,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,80
+Warren,Pendleton,State Auditor,,DEM,Quentin Wilson,45
+Warren,Pendleton,State Auditor,,DEM,Gregory Upchurch,36
+Warren,Pendleton,State Auditor,,LIB,Dustin Coffell,4
+Warren,Pendleton,U.S. House,3,REP,John G Fraser,108
+Warren,Pendleton,U.S. House,3,REP,Bob Onder,261
+Warren,Pendleton,U.S. House,3,DEM,Bethany E Mann,49
+Warren,Pendleton,U.S. House,3,DEM,Paul T. Wilson,16
+Warren,Pendleton,U.S. House,3,DEM,Tommy Holstein,15
+Warren,Pendleton,U.S. House,3,LIB,Jim Higgins,4
+Warren,Pendleton,State Senate,26,REP,Ben Brown,309
+Warren,Pendleton,State Senate,26,DEM,Vicky Wors,77
+Warren,Pendleton,State House,42,REP,Jeff Myers,326
+Warren,Pendleton,State House,42,DEM,Amy Pritchard,79
+Warren,Pendleton,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,298
+Warren,Pendleton,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,324
+Warren,Pendleton,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,308
+Warren,Pendleton,Clerk of the Circuit Court,,REP,Rhonda J. Peery,300
+Warren,Pendleton,Clerk of the County Commission,,REP,Anna Taylor,305
+Warren,Pendleton,Recorder of Deeds,,REP,Christy Bonstell,314
+Warren,Pendleton,Prosecuting Attorney,,REP,Rodney W. McKinney,303
+Warren,Pendleton,Collector of Revenue,,REP,Julie Schaumberg,323
+Warren,Pendleton,Treasurer,,REP,Jeff Hoelscher,323
+Warren,Pendleton,Constitutional Amendment 1,,,Yes,398
+Warren,Pendleton,Constitutional Amendment 1,,,No,153
+Warren,Pendleton,Constitutional Amendment 2,,,Yes,377
+Warren,Pendleton,Constitutional Amendment 2,,,No,168
+Warren,Pendleton,Constitutional Amendment 4,,,Yes,138
+Warren,Pendleton,Constitutional Amendment 4,,,No,418
+Warren,Pendleton,Constitutional Amendment 5,,,Yes,95
+Warren,Pendleton,Constitutional Amendment 5,,,No,465
+Warren,Provisional,State Auditor,,REP,Scott Fitzpatrick,6
+Warren,Provisional,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,0
+Warren,Provisional,State Auditor,,DEM,Quentin Wilson,0
+Warren,Provisional,State Auditor,,DEM,Gregory Upchurch,1
+Warren,Provisional,State Auditor,,LIB,Dustin Coffell,0
+Warren,Provisional,U.S. House,3,REP,John G Fraser,3
+Warren,Provisional,U.S. House,3,REP,Bob Onder,3
+Warren,Provisional,U.S. House,3,DEM,Bethany E Mann,1
+Warren,Provisional,U.S. House,3,DEM,Paul T. Wilson,0
+Warren,Provisional,U.S. House,3,DEM,Tommy Holstein,0
+Warren,Provisional,U.S. House,3,LIB,Jim Higgins,0
+Warren,Provisional,State Senate,26,REP,Ben Brown,6
+Warren,Provisional,State Senate,26,DEM,Vicky Wors,1
+Warren,Provisional,State House,42,REP,Jeff Myers,5
+Warren,Provisional,State House,42,DEM,Amy Pritchard,1
+Warren,Provisional,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,6
+Warren,Provisional,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,5
+Warren,Provisional,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,6
+Warren,Provisional,Clerk of the Circuit Court,,REP,Rhonda J. Peery,5
+Warren,Provisional,Clerk of the County Commission,,REP,Anna Taylor,6
+Warren,Provisional,Recorder of Deeds,,REP,Christy Bonstell,6
+Warren,Provisional,Prosecuting Attorney,,REP,Rodney W. McKinney,6
+Warren,Provisional,Collector of Revenue,,REP,Julie Schaumberg,5
+Warren,Provisional,Treasurer,,REP,Jeff Hoelscher,6
+Warren,Provisional,Constitutional Amendment 1,,,Yes,6
+Warren,Provisional,Constitutional Amendment 1,,,No,2
+Warren,Provisional,Constitutional Amendment 2,,,Yes,5
+Warren,Provisional,Constitutional Amendment 2,,,No,3
+Warren,Provisional,Constitutional Amendment 4,,,Yes,1
+Warren,Provisional,Constitutional Amendment 4,,,No,7
+Warren,Provisional,Constitutional Amendment 5,,,Yes,0
+Warren,Provisional,Constitutional Amendment 5,,,No,8
+Warren,S. Elkhorn/Macedonia,State Auditor,,REP,Scott Fitzpatrick,443
+Warren,S. Elkhorn/Macedonia,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,94
+Warren,S. Elkhorn/Macedonia,State Auditor,,DEM,Quentin Wilson,57
+Warren,S. Elkhorn/Macedonia,State Auditor,,DEM,Gregory Upchurch,69
+Warren,S. Elkhorn/Macedonia,State Auditor,,LIB,Dustin Coffell,8
+Warren,S. Elkhorn/Macedonia,U.S. House,3,REP,John G Fraser,139
+Warren,S. Elkhorn/Macedonia,U.S. House,3,REP,Bob Onder,432
+Warren,S. Elkhorn/Macedonia,U.S. House,3,DEM,Bethany E Mann,80
+Warren,S. Elkhorn/Macedonia,U.S. House,3,DEM,Paul T. Wilson,21
+Warren,S. Elkhorn/Macedonia,U.S. House,3,DEM,Tommy Holstein,28
+Warren,S. Elkhorn/Macedonia,U.S. House,3,LIB,Jim Higgins,7
+Warren,S. Elkhorn/Macedonia,State Senate,26,REP,Ben Brown,491
+Warren,S. Elkhorn/Macedonia,State Senate,26,DEM,Vicky Wors,122
+Warren,S. Elkhorn/Macedonia,State House,42,REP,Jeff Myers,518
+Warren,S. Elkhorn/Macedonia,State House,42,DEM,Amy Pritchard,123
+Warren,S. Elkhorn/Macedonia,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,471
+Warren,S. Elkhorn/Macedonia,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,498
+Warren,S. Elkhorn/Macedonia,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,496
+Warren,S. Elkhorn/Macedonia,Clerk of the Circuit Court,,REP,Rhonda J. Peery,469
+Warren,S. Elkhorn/Macedonia,Clerk of the County Commission,,REP,Anna Taylor,481
+Warren,S. Elkhorn/Macedonia,Recorder of Deeds,,REP,Christy Bonstell,496
+Warren,S. Elkhorn/Macedonia,Prosecuting Attorney,,REP,Rodney W. McKinney,472
+Warren,S. Elkhorn/Macedonia,Collector of Revenue,,REP,Julie Schaumberg,503
+Warren,S. Elkhorn/Macedonia,Treasurer,,REP,Jeff Hoelscher,494
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 1,,,Yes,602
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 1,,,No,218
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 2,,,Yes,576
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 2,,,No,232
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 4,,,Yes,219
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 4,,,No,604
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 5,,,Yes,167
+Warren,S. Elkhorn/Macedonia,Constitutional Amendment 5,,,No,652
+Warren,Truesdale,State Auditor,,REP,Scott Fitzpatrick,81
+Warren,Truesdale,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,22
+Warren,Truesdale,State Auditor,,DEM,Quentin Wilson,18
+Warren,Truesdale,State Auditor,,DEM,Gregory Upchurch,25
+Warren,Truesdale,State Auditor,,LIB,Dustin Coffell,2
+Warren,Truesdale,U.S. House,3,REP,John G Fraser,37
+Warren,Truesdale,U.S. House,3,REP,Bob Onder,70
+Warren,Truesdale,U.S. House,3,DEM,Bethany E Mann,27
+Warren,Truesdale,U.S. House,3,DEM,Paul T. Wilson,6
+Warren,Truesdale,U.S. House,3,DEM,Tommy Holstein,11
+Warren,Truesdale,U.S. House,3,LIB,Jim Higgins,2
+Warren,Truesdale,State Senate,26,REP,Ben Brown,99
+Warren,Truesdale,State Senate,26,DEM,Vicky Wors,42
+Warren,Truesdale,State House,42,REP,Jeff Myers,101
+Warren,Truesdale,State House,42,DEM,Amy Pritchard,41
+Warren,Truesdale,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,98
+Warren,Truesdale,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,104
+Warren,Truesdale,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,100
+Warren,Truesdale,Clerk of the Circuit Court,,REP,Rhonda J. Peery,99
+Warren,Truesdale,Clerk of the County Commission,,REP,Anna Taylor,100
+Warren,Truesdale,Recorder of Deeds,,REP,Christy Bonstell,99
+Warren,Truesdale,Prosecuting Attorney,,REP,Rodney W. McKinney,99
+Warren,Truesdale,Collector of Revenue,,REP,Julie Schaumberg,99
+Warren,Truesdale,Treasurer,,REP,Jeff Hoelscher,98
+Warren,Truesdale,Constitutional Amendment 1,,,Yes,137
+Warren,Truesdale,Constitutional Amendment 1,,,No,37
+Warren,Truesdale,Constitutional Amendment 2,,,Yes,116
+Warren,Truesdale,Constitutional Amendment 2,,,No,51
+Warren,Truesdale,Constitutional Amendment 4,,,Yes,37
+Warren,Truesdale,Constitutional Amendment 4,,,No,135
+Warren,Truesdale,Constitutional Amendment 5,,,Yes,26
+Warren,Truesdale,Constitutional Amendment 5,,,No,146
+Warren,Wright City Ward 1,State Auditor,,REP,Scott Fitzpatrick,170
+Warren,Wright City Ward 1,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,43
+Warren,Wright City Ward 1,State Auditor,,DEM,Quentin Wilson,80
+Warren,Wright City Ward 1,State Auditor,,DEM,Gregory Upchurch,45
+Warren,Wright City Ward 1,State Auditor,,LIB,Dustin Coffell,10
+Warren,Wright City Ward 1,U.S. House,3,REP,John G Fraser,72
+Warren,Wright City Ward 1,U.S. House,3,REP,Bob Onder,154
+Warren,Wright City Ward 1,U.S. House,3,DEM,Bethany E Mann,73
+Warren,Wright City Ward 1,U.S. House,3,DEM,Paul T. Wilson,13
+Warren,Wright City Ward 1,U.S. House,3,DEM,Tommy Holstein,46
+Warren,Wright City Ward 1,U.S. House,3,LIB,Jim Higgins,10
+Warren,Wright City Ward 1,State Senate,26,REP,Ben Brown,203
+Warren,Wright City Ward 1,State Senate,26,DEM,Vicky Wors,125
+Warren,Wright City Ward 1,State House,42,REP,Jeff Myers,201
+Warren,Wright City Ward 1,State House,42,DEM,Amy Pritchard,125
+Warren,Wright City Ward 1,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,194
+Warren,Wright City Ward 1,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,195
+Warren,Wright City Ward 1,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,195
+Warren,Wright City Ward 1,Clerk of the Circuit Court,,REP,Rhonda J. Peery,192
+Warren,Wright City Ward 1,Clerk of the County Commission,,REP,Anna Taylor,192
+Warren,Wright City Ward 1,Recorder of Deeds,,REP,Christy Bonstell,195
+Warren,Wright City Ward 1,Prosecuting Attorney,,REP,Rodney W. McKinney,192
+Warren,Wright City Ward 1,Collector of Revenue,,REP,Julie Schaumberg,199
+Warren,Wright City Ward 1,Treasurer,,REP,Jeff Hoelscher,196
+Warren,Wright City Ward 1,Constitutional Amendment 1,,,Yes,310
+Warren,Wright City Ward 1,Constitutional Amendment 1,,,No,110
+Warren,Wright City Ward 1,Constitutional Amendment 2,,,Yes,294
+Warren,Wright City Ward 1,Constitutional Amendment 2,,,No,117
+Warren,Wright City Ward 1,Constitutional Amendment 4,,,Yes,85
+Warren,Wright City Ward 1,Constitutional Amendment 4,,,No,339
+Warren,Wright City Ward 1,Constitutional Amendment 5,,,Yes,87
+Warren,Wright City Ward 1,Constitutional Amendment 5,,,No,337
+Warren,Wright City Ward 2,State Auditor,,REP,Scott Fitzpatrick,179
+Warren,Wright City Ward 2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,33
+Warren,Wright City Ward 2,State Auditor,,DEM,Quentin Wilson,63
+Warren,Wright City Ward 2,State Auditor,,DEM,Gregory Upchurch,42
+Warren,Wright City Ward 2,State Auditor,,LIB,Dustin Coffell,10
+Warren,Wright City Ward 2,U.S. House,3,REP,John G Fraser,76
+Warren,Wright City Ward 2,U.S. House,3,REP,Bob Onder,140
+Warren,Wright City Ward 2,U.S. House,3,DEM,Bethany E Mann,77
+Warren,Wright City Ward 2,U.S. House,3,DEM,Paul T. Wilson,9
+Warren,Wright City Ward 2,U.S. House,3,DEM,Tommy Holstein,23
+Warren,Wright City Ward 2,U.S. House,3,LIB,Jim Higgins,8
+Warren,Wright City Ward 2,State Senate,26,REP,Ben Brown,193
+Warren,Wright City Ward 2,State Senate,26,DEM,Vicky Wors,104
+Warren,Wright City Ward 2,State House,42,REP,Jeff Myers,195
+Warren,Wright City Ward 2,State House,42,DEM,Amy Pritchard,105
+Warren,Wright City Ward 2,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,186
+Warren,Wright City Ward 2,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,185
+Warren,Wright City Ward 2,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,186
+Warren,Wright City Ward 2,Clerk of the Circuit Court,,REP,Rhonda J. Peery,187
+Warren,Wright City Ward 2,Clerk of the County Commission,,REP,Anna Taylor,187
+Warren,Wright City Ward 2,Recorder of Deeds,,REP,Christy Bonstell,187
+Warren,Wright City Ward 2,Prosecuting Attorney,,REP,Rodney W. McKinney,188
+Warren,Wright City Ward 2,Collector of Revenue,,REP,Julie Schaumberg,186
+Warren,Wright City Ward 2,Treasurer,,REP,Jeff Hoelscher,189
+Warren,Wright City Ward 2,Constitutional Amendment 1,,,Yes,290
+Warren,Wright City Ward 2,Constitutional Amendment 1,,,No,112
+Warren,Wright City Ward 2,Constitutional Amendment 2,,,Yes,256
+Warren,Wright City Ward 2,Constitutional Amendment 2,,,No,138
+Warren,Wright City Ward 2,Constitutional Amendment 4,,,Yes,77
+Warren,Wright City Ward 2,Constitutional Amendment 4,,,No,332
+Warren,Wright City Ward 2,Constitutional Amendment 5,,,Yes,74
+Warren,Wright City Ward 2,Constitutional Amendment 5,,,No,333
+Warren,Walnut Grove,State Auditor,,REP,Scott Fitzpatrick,85
+Warren,Walnut Grove,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,11
+Warren,Walnut Grove,State Auditor,,DEM,Quentin Wilson,13
+Warren,Walnut Grove,State Auditor,,DEM,Gregory Upchurch,19
+Warren,Walnut Grove,State Auditor,,LIB,Dustin Coffell,2
+Warren,Walnut Grove,U.S. House,3,REP,John G Fraser,40
+Warren,Walnut Grove,U.S. House,3,REP,Bob Onder,61
+Warren,Walnut Grove,U.S. House,3,DEM,Bethany E Mann,14
+Warren,Walnut Grove,U.S. House,3,DEM,Paul T. Wilson,5
+Warren,Walnut Grove,U.S. House,3,DEM,Tommy Holstein,12
+Warren,Walnut Grove,U.S. House,3,LIB,Jim Higgins,1
+Warren,Walnut Grove,State Senate,26,REP,Ben Brown,84
+Warren,Walnut Grove,State Senate,26,DEM,Vicky Wors,28
+Warren,Walnut Grove,State House,42,REP,Jeff Myers,86
+Warren,Walnut Grove,State House,42,DEM,Amy Pritchard,28
+Warren,Walnut Grove,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,81
+Warren,Walnut Grove,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,82
+Warren,Walnut Grove,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,83
+Warren,Walnut Grove,Clerk of the Circuit Court,,REP,Rhonda J. Peery,83
+Warren,Walnut Grove,Clerk of the County Commission,,REP,Anna Taylor,84
+Warren,Walnut Grove,Recorder of Deeds,,REP,Christy Bonstell,85
+Warren,Walnut Grove,Prosecuting Attorney,,REP,Rodney W. McKinney,83
+Warren,Walnut Grove,Collector of Revenue,,REP,Julie Schaumberg,90
+Warren,Walnut Grove,Treasurer,,REP,Jeff Hoelscher,84
+Warren,Walnut Grove,Constitutional Amendment 1,,,Yes,117
+Warren,Walnut Grove,Constitutional Amendment 1,,,No,53
+Warren,Walnut Grove,Constitutional Amendment 2,,,Yes,121
+Warren,Walnut Grove,Constitutional Amendment 2,,,No,47
+Warren,Walnut Grove,Constitutional Amendment 4,,,Yes,56
+Warren,Walnut Grove,Constitutional Amendment 4,,,No,114
+Warren,Walnut Grove,Constitutional Amendment 5,,,Yes,49
+Warren,Walnut Grove,Constitutional Amendment 5,,,No,121
+Warren,Warrenton Ward 1,State Auditor,,REP,Scott Fitzpatrick,259
+Warren,Warrenton Ward 1,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,62
+Warren,Warrenton Ward 1,State Auditor,,DEM,Quentin Wilson,68
+Warren,Warrenton Ward 1,State Auditor,,DEM,Gregory Upchurch,39
+Warren,Warrenton Ward 1,State Auditor,,LIB,Dustin Coffell,6
+Warren,Warrenton Ward 1,U.S. House,3,REP,John G Fraser,123
+Warren,Warrenton Ward 1,U.S. House,3,REP,Bob Onder,213
+Warren,Warrenton Ward 1,U.S. House,3,DEM,Bethany E Mann,72
+Warren,Warrenton Ward 1,U.S. House,3,DEM,Paul T. Wilson,15
+Warren,Warrenton Ward 1,U.S. House,3,DEM,Tommy Holstein,24
+Warren,Warrenton Ward 1,U.S. House,3,LIB,Jim Higgins,6
+Warren,Warrenton Ward 1,State Senate,26,REP,Ben Brown,301
+Warren,Warrenton Ward 1,State Senate,26,DEM,Vicky Wors,105
+Warren,Warrenton Ward 1,State House,42,REP,Jeff Myers,307
+Warren,Warrenton Ward 1,State House,42,DEM,Amy Pritchard,109
+Warren,Warrenton Ward 1,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,287
+Warren,Warrenton Ward 1,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,297
+Warren,Warrenton Ward 1,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,296
+Warren,Warrenton Ward 1,Clerk of the Circuit Court,,REP,Rhonda J. Peery,282
+Warren,Warrenton Ward 1,Clerk of the County Commission,,REP,Anna Taylor,292
+Warren,Warrenton Ward 1,Recorder of Deeds,,REP,Christy Bonstell,295
+Warren,Warrenton Ward 1,Prosecuting Attorney,,REP,Rodney W. McKinney,284
+Warren,Warrenton Ward 1,Collector of Revenue,,REP,Julie Schaumberg,313
+Warren,Warrenton Ward 1,Treasurer,,REP,Jeff Hoelscher,304
+Warren,Warrenton Ward 1,Constitutional Amendment 1,,,Yes,374
+Warren,Warrenton Ward 1,Constitutional Amendment 1,,,No,169
+Warren,Warrenton Ward 1,Constitutional Amendment 2,,,Yes,352
+Warren,Warrenton Ward 1,Constitutional Amendment 2,,,No,183
+Warren,Warrenton Ward 1,Constitutional Amendment 4,,,Yes,125
+Warren,Warrenton Ward 1,Constitutional Amendment 4,,,No,429
+Warren,Warrenton Ward 1,Constitutional Amendment 5,,,Yes,83
+Warren,Warrenton Ward 1,Constitutional Amendment 5,,,No,469
+Warren,Warrenton Ward 2,State Auditor,,REP,Scott Fitzpatrick,217
+Warren,Warrenton Ward 2,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,43
+Warren,Warrenton Ward 2,State Auditor,,DEM,Quentin Wilson,81
+Warren,Warrenton Ward 2,State Auditor,,DEM,Gregory Upchurch,57
+Warren,Warrenton Ward 2,State Auditor,,LIB,Dustin Coffell,3
+Warren,Warrenton Ward 2,U.S. House,3,REP,John G Fraser,90
+Warren,Warrenton Ward 2,U.S. House,3,REP,Bob Onder,185
+Warren,Warrenton Ward 2,U.S. House,3,DEM,Bethany E Mann,97
+Warren,Warrenton Ward 2,U.S. House,3,DEM,Paul T. Wilson,16
+Warren,Warrenton Ward 2,U.S. House,3,DEM,Tommy Holstein,29
+Warren,Warrenton Ward 2,U.S. House,3,LIB,Jim Higgins,3
+Warren,Warrenton Ward 2,State Senate,26,REP,Ben Brown,233
+Warren,Warrenton Ward 2,State Senate,26,DEM,Vicky Wors,132
+Warren,Warrenton Ward 2,State House,42,REP,Jeff Myers,235
+Warren,Warrenton Ward 2,State House,42,DEM,Amy Pritchard,136
+Warren,Warrenton Ward 2,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,224
+Warren,Warrenton Ward 2,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,237
+Warren,Warrenton Ward 2,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,237
+Warren,Warrenton Ward 2,Clerk of the Circuit Court,,REP,Rhonda J. Peery,226
+Warren,Warrenton Ward 2,Clerk of the County Commission,,REP,Anna Taylor,233
+Warren,Warrenton Ward 2,Recorder of Deeds,,REP,Christy Bonstell,231
+Warren,Warrenton Ward 2,Prosecuting Attorney,,REP,Rodney W. McKinney,223
+Warren,Warrenton Ward 2,Collector of Revenue,,REP,Julie Schaumberg,241
+Warren,Warrenton Ward 2,Treasurer,,REP,Jeff Hoelscher,240
+Warren,Warrenton Ward 2,Constitutional Amendment 1,,,Yes,371
+Warren,Warrenton Ward 2,Constitutional Amendment 1,,,No,124
+Warren,Warrenton Ward 2,Constitutional Amendment 2,,,Yes,323
+Warren,Warrenton Ward 2,Constitutional Amendment 2,,,No,165
+Warren,Warrenton Ward 2,Constitutional Amendment 4,,,Yes,89
+Warren,Warrenton Ward 2,Constitutional Amendment 4,,,No,404
+Warren,Warrenton Ward 2,Constitutional Amendment 5,,,Yes,74
+Warren,Warrenton Ward 2,Constitutional Amendment 5,,,No,421
+Warren,Warrenton Ward 3,State Auditor,,REP,Scott Fitzpatrick,171
+Warren,Warrenton Ward 3,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,40
+Warren,Warrenton Ward 3,State Auditor,,DEM,Quentin Wilson,65
+Warren,Warrenton Ward 3,State Auditor,,DEM,Gregory Upchurch,45
+Warren,Warrenton Ward 3,State Auditor,,LIB,Dustin Coffell,4
+Warren,Warrenton Ward 3,U.S. House,3,REP,John G Fraser,81
+Warren,Warrenton Ward 3,U.S. House,3,REP,Bob Onder,144
+Warren,Warrenton Ward 3,U.S. House,3,DEM,Bethany E Mann,79
+Warren,Warrenton Ward 3,U.S. House,3,DEM,Paul T. Wilson,16
+Warren,Warrenton Ward 3,U.S. House,3,DEM,Tommy Holstein,20
+Warren,Warrenton Ward 3,U.S. House,3,LIB,Jim Higgins,4
+Warren,Warrenton Ward 3,State Senate,26,REP,Ben Brown,202
+Warren,Warrenton Ward 3,State Senate,26,DEM,Vicky Wors,104
+Warren,Warrenton Ward 3,State House,42,REP,Jeff Myers,209
+Warren,Warrenton Ward 3,State House,42,DEM,Amy Pritchard,106
+Warren,Warrenton Ward 3,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,196
+Warren,Warrenton Ward 3,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,203
+Warren,Warrenton Ward 3,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,202
+Warren,Warrenton Ward 3,Clerk of the Circuit Court,,REP,Rhonda J. Peery,204
+Warren,Warrenton Ward 3,Clerk of the County Commission,,REP,Anna Taylor,205
+Warren,Warrenton Ward 3,Recorder of Deeds,,REP,Christy Bonstell,206
+Warren,Warrenton Ward 3,Prosecuting Attorney,,REP,Rodney W. McKinney,197
+Warren,Warrenton Ward 3,Collector of Revenue,,REP,Julie Schaumberg,209
+Warren,Warrenton Ward 3,Treasurer,,REP,Jeff Hoelscher,207
+Warren,Warrenton Ward 3,Constitutional Amendment 1,,,Yes,310
+Warren,Warrenton Ward 3,Constitutional Amendment 1,,,No,89
+Warren,Warrenton Ward 3,Constitutional Amendment 2,,,Yes,286
+Warren,Warrenton Ward 3,Constitutional Amendment 2,,,No,105
+Warren,Warrenton Ward 3,Constitutional Amendment 4,,,Yes,96
+Warren,Warrenton Ward 3,Constitutional Amendment 4,,,No,308
+Warren,Warrenton Ward 3,Constitutional Amendment 5,,,Yes,58
+Warren,Warrenton Ward 3,Constitutional Amendment 5,,,No,345
+Warren,Weeks,State Auditor,,REP,Scott Fitzpatrick,175
+Warren,Weeks,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,26
+Warren,Weeks,State Auditor,,DEM,Quentin Wilson,26
+Warren,Weeks,State Auditor,,DEM,Gregory Upchurch,15
+Warren,Weeks,State Auditor,,LIB,Dustin Coffell,5
+Warren,Weeks,U.S. House,3,REP,John G Fraser,60
+Warren,Weeks,U.S. House,3,REP,Bob Onder,148
+Warren,Weeks,U.S. House,3,DEM,Bethany E Mann,31
+Warren,Weeks,U.S. House,3,DEM,Paul T. Wilson,3
+Warren,Weeks,U.S. House,3,DEM,Tommy Holstein,7
+Warren,Weeks,U.S. House,3,LIB,Jim Higgins,4
+Warren,Weeks,State Senate,26,REP,Ben Brown,181
+Warren,Weeks,State Senate,26,DEM,Vicky Wors,39
+Warren,Weeks,State House,42,REP,Jeff Myers,187
+Warren,Weeks,State House,42,DEM,Amy Pritchard,39
+Warren,Weeks,Associate Circuit Judge Division 2,,REP,Jonathan Andrew Yelton,177
+Warren,Weeks,Associate Circuit Judge Division 3,,REP,Kathleen (Katie) Joyce,181
+Warren,Weeks,Presiding Commissioner of the County Commission,,REP,Joe Gildehaus,181
+Warren,Weeks,Clerk of the Circuit Court,,REP,Rhonda J. Peery,178
+Warren,Weeks,Clerk of the County Commission,,REP,Anna Taylor,179
+Warren,Weeks,Recorder of Deeds,,REP,Christy Bonstell,185
+Warren,Weeks,Prosecuting Attorney,,REP,Rodney W. McKinney,179
+Warren,Weeks,Collector of Revenue,,REP,Julie Schaumberg,186
+Warren,Weeks,Treasurer,,REP,Jeff Hoelscher,187
+Warren,Weeks,Constitutional Amendment 1,,,Yes,206
+Warren,Weeks,Constitutional Amendment 1,,,No,78
+Warren,Weeks,Constitutional Amendment 2,,,Yes,199
+Warren,Weeks,Constitutional Amendment 2,,,No,79
+Warren,Weeks,Constitutional Amendment 4,,,Yes,71
+Warren,Weeks,Constitutional Amendment 4,,,No,212
+Warren,Weeks,Constitutional Amendment 5,,,Yes,54
+Warren,Weeks,Constitutional Amendment 5,,,No,229

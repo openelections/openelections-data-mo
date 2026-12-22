@@ -1,0 +1,28 @@
+TITLE	Clerk of the County Commission (REP) (Vote for 1)
+CANDS	Donna Hillis (REP)	Total Votes
+Broseley	158	697	135	100.00%	135
+Cane Creek/Moark	653	2,401	549	100.00%	549
+Fisk	130	657	105	100.00%	105
+Hendrickson	193	760	164	100.00%	164
+Hillview	341	1,414	289	100.00%	289
+Kinyon	343	1,475	296	100.00%	296
+Lake Road	287	1,487	241	100.00%	241
+Neelyville	121	589	101	100.00%	101
+Oak Brier	122	358	102	100.00%	102
+Oak Grove	478	2,139	387	100.00%	387
+Poplar Bluff-Wd.1	140	1,513	123	100.00%	123
+Poplar Bluff-Wd.2	308	1,771	260	100.00%	260
+Poplar Bluff-Wd.3	70	1,173	58	100.00%	58
+Poplar Bluff-Wd.4	452	2,077	379	100.00%	379
+Poplar Bluff-Wd.5	177	1,464	143	100.00%	143
+Qulin/Oglesville/Fagus	194	899	153	100.00%	153
+Rombauer	0	0	0		0
+Sale Barn	149	846	133	100.00%	133
+Twin Springs	510	2,252	451	100.00%	451
+Walton Chapel	134	342	111	100.00%	111
+Wappapello	226	975	186	100.00%	186
+Absentee	423	0	363	100.00%	363
+Central Poll	43	0	30	100.00%	30
+Provisional	0	0	0		0
+Federal	0	0	0		0
+TOTAL	5,652	25,289	4,759	100.00%	4,759

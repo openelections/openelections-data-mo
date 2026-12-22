@@ -1,0 +1,12 @@
+RACE	Constitutional Amendment 2	7
+CAND	YES	4
+CAND	NO	3
+WRITEIN	0
+RACE	Constitutional Amendment 4	7
+CAND	YES	1
+CAND	NO	6
+WRITEIN	0
+RACE	Constitutional Amendment 5	7
+CAND	YES	2
+CAND	NO	5
+WRITEIN	0

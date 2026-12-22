@@ -1,0 +1,13 @@
+PAGENO	5	8
+TITLE	Presiding Commissioner of the County Commission (REP) (Vote for 1)
+ROW	Ed Douglas	REP	153
+TV	153
+UW	0
+TITLE	Clerk of the Circuit Court (REP) (Vote for 1)
+ROW	Lora Crouch	REP	154
+TV	154
+UW	0
+TITLE	Clerk of the County Commission (REP) (Vote for 1)
+ROW	Nancy Hicks	REP	154
+TV	154
+UW	0

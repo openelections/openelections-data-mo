@@ -1,0 +1,28 @@
+State Auditor (DEM) (Vote for 1) DEM
+CANDS	Quentin Wilson (DEM)	Gregory Upchurch (DEM)	Total Votes
+Brosely	15	697	10	76.92%	3	23.08%	13
+Cane Creek/Moark	62	2401	33	58.93%	23	41.07%	56
+Fisk	31	657	15	65.22%	8	34.78%	23
+Hendrickson	27	760	17	80.95%	4	19.05%	21
+Hillview	20	1414	10	58.82%	7	41.18%	17
+Kinyon	47	1475	26	66.67%	13	33.33%	39
+Lake Road	45	1487	26	66.67%	13	33.33%	39
+Neelyville	15	589	5	35.71%	9	64.29%	14
+Oak Brier	9	358	6	75.00%	2	25.00%	8
+Oak Grove	89	2139	59	71.08%	24	28.92%	83
+Poplar Bluff-Wd.1	48	1513	31	65.96%	16	34.04%	47
+Poplar Bluff-Wd.2	79	1771	48	68.57%	22	31.43%	70
+Poplar Bluff-Wd.3	36	1173	13	38.24%	21	61.76%	34
+Poplar Bluff-Wd.4	109	2077	63	66.32%	32	33.68%	95
+Poplar Bluff-Wd.5	93	1464	50	65.79%	26	34.21%	76
+Qulin/Oglesville/Fagus	16	899	9	64.29%	5	35.71%	14
+Rombauer	0	0	0			0		0
+Sale Barn	25	846	12	54.55%	10	45.45%	22
+Twin Springs	73	2252	34	53.13%	30	46.88%	64
+Walton Chapel	4	342	3	100.00%	0	0.00%	3
+Wappapello	42	975	12	33.33%	24	66.67%	36
+Absentee	104	0	50	51.55%	47	48.45%	97
+Central Poll	15	0	7	50.00%	7	50.00%	14
+Provisional	0	0	0			0		0
+Federal	0	0	0			0		0
+TOTAL	1004	25289	539	60.90%	346	39.10%	885

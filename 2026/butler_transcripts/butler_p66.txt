@@ -1,0 +1,11 @@
+East Carter County R-II School District Proposition Keeping Redbirds Strong (Vote for 1)
+KIND	continuation
+CANDS	Unresolved Write-in
+Cane Creek/Moark	0
+Walton Chapel	0
+Absentee	0
+Central Poll	0
+Provisional	0
+Federal	0
+TOTAL	0
+NOTE	66: no contest title printed on page; title taken from page 65 (this is the Unresolved Write-in continuation of the East Carter contest). Column header is a single cell "Unresolved  Write-in". Only the 6 precinct lines printed on page 65 appear. Page also prints (not transcribed per rules): Cumulative 0, Cumulative - Total 0, County - Total 0; the "Cumulative" band row is blank.

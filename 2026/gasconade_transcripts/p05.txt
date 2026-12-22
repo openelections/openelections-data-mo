@@ -1,0 +1,58 @@
+# continuation of State House 61 (DEM) from p04
+Redbird	15
+Rosebud	6
+Rural Canaan	81
+Swiss	16
+Tayloe	35
+Third Creek	26
+Absentee	40
+Central Poll	1
+Provisional	0
+Federal	0
+TOTAL	498
+TITLE	Associate Circuit Judge (REP)	1
+CANDS	Ada Brehe-Krueger	REP
+Bland/Canaan	223
+Boulware	139
+Drake	115
+Gasconade/Stolpe	83
+Hermann 1	216
+Hermann 2	160
+Little Berger	343
+Morrison/Rural Morrison	72
+Owensville 1	185
+Owensville 2	127
+Redbird	81
+Rosebud	61
+Rural Canaan	347
+Swiss	153
+Tayloe	119
+Third Creek	134
+Absentee	114
+Central Poll	0
+Provisional	0
+Federal	0
+TOTAL	2672
+TITLE	Presiding Commissioner (REP)	1
+CANDS	Mark Mundwiller	REP	Tim Schulte	REP
+Bland/Canaan	142	109
+Boulware	83	59
+Drake	82	52
+Gasconade/Stolpe	41	50
+Hermann 1	108	140
+Hermann 2	98	89
+Little Berger	214	168
+Morrison/Rural Morrison	35	46
+Owensville 1	107	92
+Owensville 2	77	78
+Redbird	61	36
+Rosebud	30	36
+Rural Canaan	180	226
+Swiss	96	78
+Tayloe	57	85
+Third Creek	79	69
+Absentee	58	75
+Central Poll	0	0
+Provisional	0	0
+Federal	0	0
+TOTAL	1548	1488

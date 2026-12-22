@@ -1,0 +1,13 @@
+PAGENO	3	8
+TITLE	United States Representative in Congress 6th District (LIB) (Vote for 1)
+ROW	Andy Maidment	LIB	0
+TV	0
+UW	0
+TITLE	State Senator 12th District (REP) (Vote for 1)
+ROW	Rusty Black	REP	186
+TV	186
+UW	0
+TITLE	State Senator 12th District (DEM) (Vote for 1)
+ROW	Judy McNeece	DEM	32
+TV	32
+UW	0

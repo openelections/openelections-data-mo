@@ -1,0 +1,14 @@
+RACE	Clerk of the Circuit Court (REP)	126
+CAND	Mary Godsy	126
+WRITEIN	0
+RACE	Clerk of the County Commission (REP)	155
+CAND	Debi Reynolds	107
+CAND	Martha Gibbs	48
+WRITEIN	0
+RACE	Recorder of Deeds (REP)	144
+CAND	Madison Greenwall-Ricker	57
+CAND	Karen Winchester Black	87
+WRITEIN	0
+RACE	Prosecuting Attorney (DEM)	24
+CAND	Hannah Pender	24
+WRITEIN	0

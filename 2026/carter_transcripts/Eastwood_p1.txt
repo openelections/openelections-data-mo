@@ -1,0 +1,11 @@
+RACE	State Auditor (REP)	42
+CAND	Scott Fitzpatrick	40
+CAND	Gerald (Jerry) Wistrand Jr.	2
+WRITEIN	0
+RACE	State Auditor (DEM)	5
+CAND	Quentin Wilson	4
+CAND	Gregory Upchurch	1
+WRITEIN	0
+RACE	State Auditor (LIB)	0
+CAND	Dustin Coffell	0
+WRITEIN	0

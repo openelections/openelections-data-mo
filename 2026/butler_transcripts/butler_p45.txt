@@ -1,0 +1,29 @@
+TITLE	Collector of Revenue (REP) (Vote for 1)
+CANDS	Emily Parks (REP)	Unresolved	Write-in	Total Votes
+Brosely	158	697	137	100.00%	0	0	137
+Cane Creek/Moark	653	2,401	562	100.00%	0	0	562
+Fisk	130	657	109	100.00%	0	0	109
+Hendrickson	193	760	168	100.00%	0	0	168
+Hillview	341	1,414	285	100.00%	0	0	285
+Kinyon	343	1,475	305	100.00%	0	0	305
+Lake Road	287	1,487	243	100.00%	0	0	243
+Neelyville	121	589	104	100.00%	0	0	104
+Oak Brier	122	358	108	100.00%	0	0	108
+Oak Grove	478	2,139	402	100.00%	0	0	402
+Poplar Bluff-Wd.1	140	1,513	125	100.00%	0	0	125
+Poplar Bluff-Wd.2	308	1,771	271	100.00%	0	0	271
+Poplar Bluff-Wd.3	70	1,173	61	100.00%	0	0	61
+Poplar Bluff-Wd.4	452	2,077	384	100.00%	0	0	384
+Poplar Bluff-Wd.5	177	1,464	144	100.00%	0	0	144
+Qulin/Oglesville/Fagus	194	899	162	100.00%	0	0	162
+Rombauer	0	0	0		0	0	0
+Sale Barn	149	846	139	100.00%	0	0	139
+Twin Springs	510	2,252	463	100.00%	0	0	463
+Walton Chapel	134	342	117	100.00%	0	0	117
+Wappapello	226	975	192	100.00%	0	0	192
+Absentee	423	0	368	100.00%	0	0	368
+Central Poll	43	0	33	100.00%	0	0	33
+Provisional	0	0	0		0	0	0
+Federal	0	0	0		0	0	0
+TOTAL	5,652	25,289	4,882	100.00%	0	0	4,882
+NOTE	p45: printed column order on page is Emily Parks (REP), Total Votes, Unresolved, Write-in; transcribed with Total Votes moved last. Unresolved and Write-in columns are all 0 and excluded from sum validation. Header party line printed "REP".

@@ -1,0 +1,27 @@
+SECTION	NEW MADRID 3
+BALLOTS	631	226
+BOX	CONSTITUTIONAL AMENDMENT NO. 1
+CANDS	YES	NO
+TOTAL	212
+UV	14
+OV	0
+ROW	NEW MADRID 3	158	54
+BOX	CONSTITUTIONAL AMENDMENT NO. 2
+CANDS	YES	NO
+TOTAL	211
+UV	15
+OV	0
+ROW	NEW MADRID 3	152	59
+BOX	CONSTITUTIONAL AMENDMENT NO. 4
+CANDS	YES	NO
+TOTAL	215
+UV	11
+OV	0
+ROW	NEW MADRID 3	51	164
+BOX	CONSTITUTIONAL AMENDMENT NO. 5
+CANDS	YES	NO
+TOTAL	216
+UV	10
+OV	0
+ROW	NEW MADRID 3	42	174
+NOTE	15: all boxes — Total = sum of YES/NO as printed; Undervote printed separately and NOT included in Total (Total + UV = ballots cast, 226); percentages computed on Total (e.g. 158/212 = 74.53%), so printed values are internally consistent; no arithmetic error.

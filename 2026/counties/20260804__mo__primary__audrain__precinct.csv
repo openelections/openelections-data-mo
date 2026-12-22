@@ -1,0 +1,607 @@
+county,precinct,office,district,party,candidate,votes
+Audrain,E CUIVRE,State Auditor,,REP,Scott Fitzpatrick,89
+Audrain,E CUIVRE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,24
+Audrain,THOMPSON,State Auditor,,REP,Scott Fitzpatrick,172
+Audrain,THOMPSON,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,30
+Audrain,FRIENDSHIP,State Auditor,,REP,Scott Fitzpatrick,113
+Audrain,FRIENDSHIP,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,12
+Audrain,FARBER,State Auditor,,REP,Scott Fitzpatrick,60
+Audrain,FARBER,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,8
+Audrain,LADDONIA,State Auditor,,REP,Scott Fitzpatrick,116
+Audrain,LADDONIA,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Audrain,MARTINSBURG,State Auditor,,REP,Scott Fitzpatrick,144
+Audrain,MARTINSBURG,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,22
+Audrain,RUSH HILL / BENTON CITY,State Auditor,,REP,Scott Fitzpatrick,99
+Audrain,RUSH HILL / BENTON CITY,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,20
+Audrain,SOUTH FORK,State Auditor,,REP,Scott Fitzpatrick,266
+Audrain,SOUTH FORK,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,41
+Audrain,SR/WILSON,State Auditor,,REP,Scott Fitzpatrick,110
+Audrain,SR/WILSON,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,26
+Audrain,COMMUNITY 7 AND 8,State Auditor,,REP,Scott Fitzpatrick,346
+Audrain,COMMUNITY 7 AND 8,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,46
+Audrain,MEXICO 1,State Auditor,,REP,Scott Fitzpatrick,232
+Audrain,MEXICO 1,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,56
+Audrain,"MEXICO 2,3,4",State Auditor,,REP,Scott Fitzpatrick,361
+Audrain,"MEXICO 2,3,4",State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,82
+Audrain,MEXICO 5,State Auditor,,REP,Scott Fitzpatrick,154
+Audrain,MEXICO 5,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,30
+Audrain,MEXICO 6,State Auditor,,REP,Scott Fitzpatrick,310
+Audrain,MEXICO 6,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,54
+Audrain,VANDALIA,State Auditor,,REP,Scott Fitzpatrick,230
+Audrain,VANDALIA,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,44
+Audrain,ABSENTEE,State Auditor,,REP,Scott Fitzpatrick,260
+Audrain,ABSENTEE,State Auditor,,REP,Gerald (Jerry) Wistrand Jr.,35
+Audrain,E CUIVRE,U.S. House,3,REP,John G Fraser,39
+Audrain,E CUIVRE,U.S. House,3,REP,Bob Onder,74
+Audrain,THOMPSON,U.S. House,3,REP,John G Fraser,82
+Audrain,THOMPSON,U.S. House,3,REP,Bob Onder,124
+Audrain,FRIENDSHIP,U.S. House,3,REP,John G Fraser,45
+Audrain,FRIENDSHIP,U.S. House,3,REP,Bob Onder,86
+Audrain,FARBER,U.S. House,3,REP,John G Fraser,33
+Audrain,FARBER,U.S. House,3,REP,Bob Onder,35
+Audrain,LADDONIA,U.S. House,3,REP,John G Fraser,49
+Audrain,LADDONIA,U.S. House,3,REP,Bob Onder,92
+Audrain,MARTINSBURG,U.S. House,3,REP,John G Fraser,56
+Audrain,MARTINSBURG,U.S. House,3,REP,Bob Onder,110
+Audrain,RUSH HILL / BENTON CITY,U.S. House,3,REP,John G Fraser,47
+Audrain,RUSH HILL / BENTON CITY,U.S. House,3,REP,Bob Onder,70
+Audrain,SOUTH FORK,U.S. House,3,REP,John G Fraser,131
+Audrain,SOUTH FORK,U.S. House,3,REP,Bob Onder,164
+Audrain,SR/WILSON,U.S. House,3,REP,John G Fraser,53
+Audrain,SR/WILSON,U.S. House,3,REP,Bob Onder,78
+Audrain,COMMUNITY 7 AND 8,U.S. House,3,REP,John G Fraser,170
+Audrain,COMMUNITY 7 AND 8,U.S. House,3,REP,Bob Onder,213
+Audrain,MEXICO 1,U.S. House,3,REP,John G Fraser,139
+Audrain,MEXICO 1,U.S. House,3,REP,Bob Onder,149
+Audrain,"MEXICO 2,3,4",U.S. House,3,REP,John G Fraser,231
+Audrain,"MEXICO 2,3,4",U.S. House,3,REP,Bob Onder,207
+Audrain,MEXICO 5,U.S. House,3,REP,John G Fraser,97
+Audrain,MEXICO 5,U.S. House,3,REP,Bob Onder,87
+Audrain,MEXICO 6,U.S. House,3,REP,John G Fraser,172
+Audrain,MEXICO 6,U.S. House,3,REP,Bob Onder,190
+Audrain,VANDALIA,U.S. House,3,REP,John G Fraser,142
+Audrain,VANDALIA,U.S. House,3,REP,Bob Onder,133
+Audrain,ABSENTEE,U.S. House,3,REP,John G Fraser,121
+Audrain,ABSENTEE,U.S. House,3,REP,Bob Onder,168
+Audrain,E CUIVRE,State Senate,18,REP,Dusty Blue,35
+Audrain,E CUIVRE,State Senate,18,REP,Ed Lewis,47
+Audrain,E CUIVRE,State Senate,18,REP,Greg Sharpe,57
+Audrain,THOMPSON,State Senate,18,REP,Dusty Blue,84
+Audrain,THOMPSON,State Senate,18,REP,Ed Lewis,33
+Audrain,THOMPSON,State Senate,18,REP,Greg Sharpe,111
+Audrain,FRIENDSHIP,State Senate,18,REP,Dusty Blue,46
+Audrain,FRIENDSHIP,State Senate,18,REP,Ed Lewis,24
+Audrain,FRIENDSHIP,State Senate,18,REP,Greg Sharpe,72
+Audrain,FARBER,State Senate,18,REP,Dusty Blue,29
+Audrain,FARBER,State Senate,18,REP,Ed Lewis,25
+Audrain,FARBER,State Senate,18,REP,Greg Sharpe,29
+Audrain,LADDONIA,State Senate,18,REP,Dusty Blue,53
+Audrain,LADDONIA,State Senate,18,REP,Ed Lewis,20
+Audrain,LADDONIA,State Senate,18,REP,Greg Sharpe,80
+Audrain,MARTINSBURG,State Senate,18,REP,Dusty Blue,53
+Audrain,MARTINSBURG,State Senate,18,REP,Ed Lewis,13
+Audrain,MARTINSBURG,State Senate,18,REP,Greg Sharpe,120
+Audrain,RUSH HILL / BENTON CITY,State Senate,18,REP,Dusty Blue,44
+Audrain,RUSH HILL / BENTON CITY,State Senate,18,REP,Ed Lewis,20
+Audrain,RUSH HILL / BENTON CITY,State Senate,18,REP,Greg Sharpe,77
+Audrain,SOUTH FORK,State Senate,18,REP,Dusty Blue,129
+Audrain,SOUTH FORK,State Senate,18,REP,Ed Lewis,35
+Audrain,SOUTH FORK,State Senate,18,REP,Greg Sharpe,177
+Audrain,SR/WILSON,State Senate,18,REP,Dusty Blue,68
+Audrain,SR/WILSON,State Senate,18,REP,Ed Lewis,20
+Audrain,SR/WILSON,State Senate,18,REP,Greg Sharpe,70
+Audrain,COMMUNITY 7 AND 8,State Senate,18,REP,Dusty Blue,131
+Audrain,COMMUNITY 7 AND 8,State Senate,18,REP,Ed Lewis,59
+Audrain,COMMUNITY 7 AND 8,State Senate,18,REP,Greg Sharpe,267
+Audrain,MEXICO 1,State Senate,18,REP,Dusty Blue,111
+Audrain,MEXICO 1,State Senate,18,REP,Ed Lewis,31
+Audrain,MEXICO 1,State Senate,18,REP,Greg Sharpe,177
+Audrain,"MEXICO 2,3,4",State Senate,18,REP,Dusty Blue,166
+Audrain,"MEXICO 2,3,4",State Senate,18,REP,Ed Lewis,79
+Audrain,"MEXICO 2,3,4",State Senate,18,REP,Greg Sharpe,239
+Audrain,MEXICO 5,State Senate,18,REP,Dusty Blue,86
+Audrain,MEXICO 5,State Senate,18,REP,Ed Lewis,27
+Audrain,MEXICO 5,State Senate,18,REP,Greg Sharpe,94
+Audrain,MEXICO 6,State Senate,18,REP,Dusty Blue,132
+Audrain,MEXICO 6,State Senate,18,REP,Ed Lewis,74
+Audrain,MEXICO 6,State Senate,18,REP,Greg Sharpe,215
+Audrain,VANDALIA,State Senate,18,REP,Dusty Blue,115
+Audrain,VANDALIA,State Senate,18,REP,Ed Lewis,128
+Audrain,VANDALIA,State Senate,18,REP,Greg Sharpe,78
+Audrain,ABSENTEE,State Senate,18,REP,Dusty Blue,102
+Audrain,ABSENTEE,State Senate,18,REP,Ed Lewis,46
+Audrain,ABSENTEE,State Senate,18,REP,Greg Sharpe,181
+Audrain,E CUIVRE,State House,43,REP,Brendan Webber,104
+Audrain,THOMPSON,State House,43,REP,Brendan Webber,190
+Audrain,FRIENDSHIP,State House,43,REP,Brendan Webber,112
+Audrain,FARBER,State House,43,REP,Brendan Webber,69
+Audrain,LADDONIA,State House,43,REP,Brendan Webber,140
+Audrain,MARTINSBURG,State House,43,REP,Brendan Webber,154
+Audrain,RUSH HILL / BENTON CITY,State House,43,REP,Brendan Webber,119
+Audrain,SOUTH FORK,State House,43,REP,Brendan Webber,279
+Audrain,SR/WILSON,State House,43,REP,Brendan Webber,131
+Audrain,COMMUNITY 7 AND 8,State House,43,REP,Brendan Webber,382
+Audrain,MEXICO 1,State House,43,REP,Brendan Webber,274
+Audrain,"MEXICO 2,3,4",State House,43,REP,Brendan Webber,429
+Audrain,MEXICO 5,State House,43,REP,Brendan Webber,182
+Audrain,MEXICO 6,State House,43,REP,Brendan Webber,363
+Audrain,VANDALIA,State House,43,REP,Brendan Webber,256
+Audrain,ABSENTEE,State House,43,REP,Brendan Webber,289
+Audrain,E CUIVRE,Associate Circuit Judge,,REP,Melissa Buckman Young,101
+Audrain,THOMPSON,Associate Circuit Judge,,REP,Melissa Buckman Young,189
+Audrain,FRIENDSHIP,Associate Circuit Judge,,REP,Melissa Buckman Young,110
+Audrain,FARBER,Associate Circuit Judge,,REP,Melissa Buckman Young,71
+Audrain,LADDONIA,Associate Circuit Judge,,REP,Melissa Buckman Young,141
+Audrain,MARTINSBURG,Associate Circuit Judge,,REP,Melissa Buckman Young,159
+Audrain,RUSH HILL / BENTON CITY,Associate Circuit Judge,,REP,Melissa Buckman Young,123
+Audrain,SOUTH FORK,Associate Circuit Judge,,REP,Melissa Buckman Young,284
+Audrain,SR/WILSON,Associate Circuit Judge,,REP,Melissa Buckman Young,126
+Audrain,COMMUNITY 7 AND 8,Associate Circuit Judge,,REP,Melissa Buckman Young,384
+Audrain,MEXICO 1,Associate Circuit Judge,,REP,Melissa Buckman Young,276
+Audrain,"MEXICO 2,3,4",Associate Circuit Judge,,REP,Melissa Buckman Young,424
+Audrain,MEXICO 5,Associate Circuit Judge,,REP,Melissa Buckman Young,183
+Audrain,MEXICO 6,Associate Circuit Judge,,REP,Melissa Buckman Young,371
+Audrain,VANDALIA,Associate Circuit Judge,,REP,Melissa Buckman Young,263
+Audrain,ABSENTEE,Associate Circuit Judge,,REP,Melissa Buckman Young,290
+Audrain,E CUIVRE,Presiding Commissioner,,REP,Alan Winders,99
+Audrain,THOMPSON,Presiding Commissioner,,REP,Alan Winders,183
+Audrain,FRIENDSHIP,Presiding Commissioner,,REP,Alan Winders,113
+Audrain,FARBER,Presiding Commissioner,,REP,Alan Winders,68
+Audrain,LADDONIA,Presiding Commissioner,,REP,Alan Winders,133
+Audrain,MARTINSBURG,Presiding Commissioner,,REP,Alan Winders,152
+Audrain,RUSH HILL / BENTON CITY,Presiding Commissioner,,REP,Alan Winders,106
+Audrain,SOUTH FORK,Presiding Commissioner,,REP,Alan Winders,273
+Audrain,SR/WILSON,Presiding Commissioner,,REP,Alan Winders,125
+Audrain,COMMUNITY 7 AND 8,Presiding Commissioner,,REP,Alan Winders,345
+Audrain,MEXICO 1,Presiding Commissioner,,REP,Alan Winders,255
+Audrain,"MEXICO 2,3,4",Presiding Commissioner,,REP,Alan Winders,405
+Audrain,MEXICO 5,Presiding Commissioner,,REP,Alan Winders,170
+Audrain,MEXICO 6,Presiding Commissioner,,REP,Alan Winders,348
+Audrain,VANDALIA,Presiding Commissioner,,REP,Alan Winders,276
+Audrain,ABSENTEE,Presiding Commissioner,,REP,Alan Winders,277
+Audrain,E CUIVRE,County Clerk,,REP,Stacey Higbee,13
+Audrain,E CUIVRE,County Clerk,,REP,Brandie Gay,103
+Audrain,E CUIVRE,County Clerk,,REP,Heather Lierheimer,21
+Audrain,THOMPSON,County Clerk,,REP,Stacey Higbee,56
+Audrain,THOMPSON,County Clerk,,REP,Brandie Gay,43
+Audrain,THOMPSON,County Clerk,,REP,Heather Lierheimer,110
+Audrain,FRIENDSHIP,County Clerk,,REP,Stacey Higbee,43
+Audrain,FRIENDSHIP,County Clerk,,REP,Brandie Gay,17
+Audrain,FRIENDSHIP,County Clerk,,REP,Heather Lierheimer,58
+Audrain,FARBER,County Clerk,,REP,Stacey Higbee,16
+Audrain,FARBER,County Clerk,,REP,Brandie Gay,62
+Audrain,FARBER,County Clerk,,REP,Heather Lierheimer,8
+Audrain,LADDONIA,County Clerk,,REP,Stacey Higbee,23
+Audrain,LADDONIA,County Clerk,,REP,Brandie Gay,94
+Audrain,LADDONIA,County Clerk,,REP,Heather Lierheimer,34
+Audrain,MARTINSBURG,County Clerk,,REP,Stacey Higbee,20
+Audrain,MARTINSBURG,County Clerk,,REP,Brandie Gay,118
+Audrain,MARTINSBURG,County Clerk,,REP,Heather Lierheimer,32
+Audrain,RUSH HILL / BENTON CITY,County Clerk,,REP,Stacey Higbee,29
+Audrain,RUSH HILL / BENTON CITY,County Clerk,,REP,Brandie Gay,51
+Audrain,RUSH HILL / BENTON CITY,County Clerk,,REP,Heather Lierheimer,54
+Audrain,SOUTH FORK,County Clerk,,REP,Stacey Higbee,100
+Audrain,SOUTH FORK,County Clerk,,REP,Brandie Gay,65
+Audrain,SOUTH FORK,County Clerk,,REP,Heather Lierheimer,149
+Audrain,SR/WILSON,County Clerk,,REP,Stacey Higbee,32
+Audrain,SR/WILSON,County Clerk,,REP,Brandie Gay,28
+Audrain,SR/WILSON,County Clerk,,REP,Heather Lierheimer,83
+Audrain,COMMUNITY 7 AND 8,County Clerk,,REP,Stacey Higbee,122
+Audrain,COMMUNITY 7 AND 8,County Clerk,,REP,Brandie Gay,90
+Audrain,COMMUNITY 7 AND 8,County Clerk,,REP,Heather Lierheimer,213
+Audrain,MEXICO 1,County Clerk,,REP,Stacey Higbee,102
+Audrain,MEXICO 1,County Clerk,,REP,Brandie Gay,68
+Audrain,MEXICO 1,County Clerk,,REP,Heather Lierheimer,129
+Audrain,"MEXICO 2,3,4",County Clerk,,REP,Stacey Higbee,136
+Audrain,"MEXICO 2,3,4",County Clerk,,REP,Brandie Gay,107
+Audrain,"MEXICO 2,3,4",County Clerk,,REP,Heather Lierheimer,213
+Audrain,MEXICO 5,County Clerk,,REP,Stacey Higbee,62
+Audrain,MEXICO 5,County Clerk,,REP,Brandie Gay,30
+Audrain,MEXICO 5,County Clerk,,REP,Heather Lierheimer,101
+Audrain,MEXICO 6,County Clerk,,REP,Stacey Higbee,96
+Audrain,MEXICO 6,County Clerk,,REP,Brandie Gay,87
+Audrain,MEXICO 6,County Clerk,,REP,Heather Lierheimer,205
+Audrain,VANDALIA,County Clerk,,REP,Stacey Higbee,36
+Audrain,VANDALIA,County Clerk,,REP,Brandie Gay,256
+Audrain,VANDALIA,County Clerk,,REP,Heather Lierheimer,28
+Audrain,ABSENTEE,County Clerk,,REP,Stacey Higbee,109
+Audrain,ABSENTEE,County Clerk,,REP,Brandie Gay,87
+Audrain,ABSENTEE,County Clerk,,REP,Heather Lierheimer,120
+Audrain,E CUIVRE,Circuit Clerk,,REP,Meagan Miller,100
+Audrain,THOMPSON,Circuit Clerk,,REP,Meagan Miller,187
+Audrain,FRIENDSHIP,Circuit Clerk,,REP,Meagan Miller,112
+Audrain,FARBER,Circuit Clerk,,REP,Meagan Miller,66
+Audrain,LADDONIA,Circuit Clerk,,REP,Meagan Miller,132
+Audrain,MARTINSBURG,Circuit Clerk,,REP,Meagan Miller,151
+Audrain,RUSH HILL / BENTON CITY,Circuit Clerk,,REP,Meagan Miller,114
+Audrain,SOUTH FORK,Circuit Clerk,,REP,Meagan Miller,277
+Audrain,SR/WILSON,Circuit Clerk,,REP,Meagan Miller,123
+Audrain,COMMUNITY 7 AND 8,Circuit Clerk,,REP,Meagan Miller,361
+Audrain,MEXICO 1,Circuit Clerk,,REP,Meagan Miller,274
+Audrain,"MEXICO 2,3,4",Circuit Clerk,,REP,Meagan Miller,418
+Audrain,MEXICO 5,Circuit Clerk,,REP,Meagan Miller,177
+Audrain,MEXICO 6,Circuit Clerk,,REP,Meagan Miller,347
+Audrain,VANDALIA,Circuit Clerk,,REP,Meagan Miller,255
+Audrain,ABSENTEE,Circuit Clerk,,REP,Meagan Miller,283
+Audrain,E CUIVRE,Recorder Of Deeds,,REP,Teresa L. Allen,102
+Audrain,THOMPSON,Recorder Of Deeds,,REP,Teresa L. Allen,194
+Audrain,FRIENDSHIP,Recorder Of Deeds,,REP,Teresa L. Allen,114
+Audrain,FARBER,Recorder Of Deeds,,REP,Teresa L. Allen,65
+Audrain,LADDONIA,Recorder Of Deeds,,REP,Teresa L. Allen,136
+Audrain,MARTINSBURG,Recorder Of Deeds,,REP,Teresa L. Allen,156
+Audrain,RUSH HILL / BENTON CITY,Recorder Of Deeds,,REP,Teresa L. Allen,114
+Audrain,SOUTH FORK,Recorder Of Deeds,,REP,Teresa L. Allen,279
+Audrain,SR/WILSON,Recorder Of Deeds,,REP,Teresa L. Allen,131
+Audrain,COMMUNITY 7 AND 8,Recorder Of Deeds,,REP,Teresa L. Allen,377
+Audrain,MEXICO 1,Recorder Of Deeds,,REP,Teresa L. Allen,273
+Audrain,"MEXICO 2,3,4",Recorder Of Deeds,,REP,Teresa L. Allen,418
+Audrain,MEXICO 5,Recorder Of Deeds,,REP,Teresa L. Allen,171
+Audrain,MEXICO 6,Recorder Of Deeds,,REP,Teresa L. Allen,347
+Audrain,VANDALIA,Recorder Of Deeds,,REP,Teresa L. Allen,258
+Audrain,ABSENTEE,Recorder Of Deeds,,REP,Teresa L. Allen,282
+Audrain,E CUIVRE,County Treasurer,,REP,Tiffnay Burts,21
+Audrain,E CUIVRE,County Treasurer,,REP,Lisa Smith,104
+Audrain,THOMPSON,County Treasurer,,REP,Tiffnay Burts,54
+Audrain,THOMPSON,County Treasurer,,REP,Lisa Smith,163
+Audrain,FRIENDSHIP,County Treasurer,,REP,Tiffnay Burts,27
+Audrain,FRIENDSHIP,County Treasurer,,REP,Lisa Smith,90
+Audrain,FARBER,County Treasurer,,REP,Tiffnay Burts,25
+Audrain,FARBER,County Treasurer,,REP,Lisa Smith,54
+Audrain,LADDONIA,County Treasurer,,REP,Tiffnay Burts,54
+Audrain,LADDONIA,County Treasurer,,REP,Lisa Smith,96
+Audrain,MARTINSBURG,County Treasurer,,REP,Tiffnay Burts,51
+Audrain,MARTINSBURG,County Treasurer,,REP,Lisa Smith,122
+Audrain,RUSH HILL / BENTON CITY,County Treasurer,,REP,Tiffnay Burts,45
+Audrain,RUSH HILL / BENTON CITY,County Treasurer,,REP,Lisa Smith,86
+Audrain,SOUTH FORK,County Treasurer,,REP,Tiffnay Burts,82
+Audrain,SOUTH FORK,County Treasurer,,REP,Lisa Smith,246
+Audrain,SR/WILSON,County Treasurer,,REP,Tiffnay Burts,43
+Audrain,SR/WILSON,County Treasurer,,REP,Lisa Smith,103
+Audrain,COMMUNITY 7 AND 8,County Treasurer,,REP,Tiffnay Burts,113
+Audrain,COMMUNITY 7 AND 8,County Treasurer,,REP,Lisa Smith,328
+Audrain,MEXICO 1,County Treasurer,,REP,Tiffnay Burts,72
+Audrain,MEXICO 1,County Treasurer,,REP,Lisa Smith,238
+Audrain,"MEXICO 2,3,4",County Treasurer,,REP,Tiffnay Burts,143
+Audrain,"MEXICO 2,3,4",County Treasurer,,REP,Lisa Smith,329
+Audrain,MEXICO 5,County Treasurer,,REP,Tiffnay Burts,47
+Audrain,MEXICO 5,County Treasurer,,REP,Lisa Smith,147
+Audrain,MEXICO 6,County Treasurer,,REP,Tiffnay Burts,95
+Audrain,MEXICO 6,County Treasurer,,REP,Lisa Smith,308
+Audrain,VANDALIA,County Treasurer,,REP,Tiffnay Burts,56
+Audrain,VANDALIA,County Treasurer,,REP,Lisa Smith,234
+Audrain,ABSENTEE,County Treasurer,,REP,Tiffnay Burts,77
+Audrain,ABSENTEE,County Treasurer,,REP,Lisa Smith,247
+Audrain,E CUIVRE,Prosecuting Attorney,,REP,Jacob W Shellabarger,104
+Audrain,THOMPSON,Prosecuting Attorney,,REP,Jacob W Shellabarger,195
+Audrain,FRIENDSHIP,Prosecuting Attorney,,REP,Jacob W Shellabarger,118
+Audrain,FARBER,Prosecuting Attorney,,REP,Jacob W Shellabarger,69
+Audrain,LADDONIA,Prosecuting Attorney,,REP,Jacob W Shellabarger,138
+Audrain,MARTINSBURG,Prosecuting Attorney,,REP,Jacob W Shellabarger,152
+Audrain,RUSH HILL / BENTON CITY,Prosecuting Attorney,,REP,Jacob W Shellabarger,114
+Audrain,SOUTH FORK,Prosecuting Attorney,,REP,Jacob W Shellabarger,268
+Audrain,SR/WILSON,Prosecuting Attorney,,REP,Jacob W Shellabarger,124
+Audrain,COMMUNITY 7 AND 8,Prosecuting Attorney,,REP,Jacob W Shellabarger,357
+Audrain,MEXICO 1,Prosecuting Attorney,,REP,Jacob W Shellabarger,265
+Audrain,"MEXICO 2,3,4",Prosecuting Attorney,,REP,Jacob W Shellabarger,407
+Audrain,MEXICO 5,Prosecuting Attorney,,REP,Jacob W Shellabarger,174
+Audrain,MEXICO 6,Prosecuting Attorney,,REP,Jacob W Shellabarger,350
+Audrain,VANDALIA,Prosecuting Attorney,,REP,Jacob W Shellabarger,257
+Audrain,ABSENTEE,Prosecuting Attorney,,REP,Jacob W Shellabarger,267
+Audrain,E CUIVRE,Collector,,REP,Amy Lecount,104
+Audrain,THOMPSON,Collector,,REP,Amy Lecount,194
+Audrain,FRIENDSHIP,Collector,,REP,Amy Lecount,115
+Audrain,FARBER,Collector,,REP,Amy Lecount,66
+Audrain,LADDONIA,Collector,,REP,Amy Lecount,136
+Audrain,MARTINSBURG,Collector,,REP,Amy Lecount,156
+Audrain,RUSH HILL / BENTON CITY,Collector,,REP,Amy Lecount,116
+Audrain,SOUTH FORK,Collector,,REP,Amy Lecount,279
+Audrain,SR/WILSON,Collector,,REP,Amy Lecount,126
+Audrain,COMMUNITY 7 AND 8,Collector,,REP,Amy Lecount,375
+Audrain,MEXICO 1,Collector,,REP,Amy Lecount,281
+Audrain,"MEXICO 2,3,4",Collector,,REP,Amy Lecount,431
+Audrain,MEXICO 5,Collector,,REP,Amy Lecount,183
+Audrain,MEXICO 6,Collector,,REP,Amy Lecount,357
+Audrain,VANDALIA,Collector,,REP,Amy Lecount,259
+Audrain,ABSENTEE,Collector,,REP,Amy Lecount,289
+Audrain,MEXICO 1,Salt River Township Committeewoman,,REP,Meagan Miller,173
+Audrain,MEXICO 1,Salt River Township Committeewoman,,REP,Jennifer Gore,118
+Audrain,ABSENTEE,Salt River Township Committeewoman,,REP,Meagan Miller,17
+Audrain,ABSENTEE,Salt River Township Committeewoman,,REP,Jennifer Gore,11
+Audrain,SR/WILSON,Salt River Rural Township Committeeman,,REP,Dusty Blue,48
+Audrain,SR/WILSON,Salt River Rural Township Committeeman,,REP,Ryan Nowlin,42
+Audrain,COMMUNITY 7 AND 8,Salt River Rural Township Committeeman,,REP,Dusty Blue,121
+Audrain,COMMUNITY 7 AND 8,Salt River Rural Township Committeeman,,REP,Ryan Nowlin,309
+Audrain,ABSENTEE,Salt River Rural Township Committeeman,,REP,Dusty Blue,18
+Audrain,ABSENTEE,Salt River Rural Township Committeeman,,REP,Ryan Nowlin,41
+Audrain,"MEXICO 2,3,4",South Fork Township Committeeman,,REP,Chris Williams,48
+Audrain,"MEXICO 2,3,4",South Fork Township Committeeman,,REP,John Cauthorn,91
+Audrain,ABSENTEE,South Fork Township Committeeman,,REP,Chris Williams,7
+Audrain,ABSENTEE,South Fork Township Committeeman,,REP,John Cauthorn,8
+Audrain,E CUIVRE,State Auditor,,DEM,Quentin Wilson,5
+Audrain,E CUIVRE,State Auditor,,DEM,Gregory Upchurch,9
+Audrain,THOMPSON,State Auditor,,DEM,Quentin Wilson,26
+Audrain,THOMPSON,State Auditor,,DEM,Gregory Upchurch,10
+Audrain,FRIENDSHIP,State Auditor,,DEM,Quentin Wilson,15
+Audrain,FRIENDSHIP,State Auditor,,DEM,Gregory Upchurch,8
+Audrain,FARBER,State Auditor,,DEM,Quentin Wilson,11
+Audrain,FARBER,State Auditor,,DEM,Gregory Upchurch,6
+Audrain,LADDONIA,State Auditor,,DEM,Quentin Wilson,15
+Audrain,LADDONIA,State Auditor,,DEM,Gregory Upchurch,12
+Audrain,MARTINSBURG,State Auditor,,DEM,Quentin Wilson,17
+Audrain,MARTINSBURG,State Auditor,,DEM,Gregory Upchurch,11
+Audrain,RUSH HILL / BENTON CITY,State Auditor,,DEM,Quentin Wilson,8
+Audrain,RUSH HILL / BENTON CITY,State Auditor,,DEM,Gregory Upchurch,8
+Audrain,SOUTH FORK,State Auditor,,DEM,Quentin Wilson,28
+Audrain,SOUTH FORK,State Auditor,,DEM,Gregory Upchurch,8
+Audrain,SR/WILSON,State Auditor,,DEM,Quentin Wilson,22
+Audrain,SR/WILSON,State Auditor,,DEM,Gregory Upchurch,3
+Audrain,COMMUNITY 7 AND 8,State Auditor,,DEM,Quentin Wilson,32
+Audrain,COMMUNITY 7 AND 8,State Auditor,,DEM,Gregory Upchurch,19
+Audrain,MEXICO 1,State Auditor,,DEM,Quentin Wilson,53
+Audrain,MEXICO 1,State Auditor,,DEM,Gregory Upchurch,13
+Audrain,"MEXICO 2,3,4",State Auditor,,DEM,Quentin Wilson,96
+Audrain,"MEXICO 2,3,4",State Auditor,,DEM,Gregory Upchurch,52
+Audrain,MEXICO 5,State Auditor,,DEM,Quentin Wilson,38
+Audrain,MEXICO 5,State Auditor,,DEM,Gregory Upchurch,16
+Audrain,MEXICO 6,State Auditor,,DEM,Quentin Wilson,76
+Audrain,MEXICO 6,State Auditor,,DEM,Gregory Upchurch,43
+Audrain,VANDALIA,State Auditor,,DEM,Quentin Wilson,66
+Audrain,VANDALIA,State Auditor,,DEM,Gregory Upchurch,43
+Audrain,ABSENTEE,State Auditor,,DEM,Quentin Wilson,57
+Audrain,ABSENTEE,State Auditor,,DEM,Gregory Upchurch,39
+Audrain,E CUIVRE,U.S. House,3,DEM,Bethany E Mann,5
+Audrain,E CUIVRE,U.S. House,3,DEM,Paul T. Wilson,5
+Audrain,E CUIVRE,U.S. House,3,DEM,Tommy Holstein,3
+Audrain,THOMPSON,U.S. House,3,DEM,Bethany E Mann,24
+Audrain,THOMPSON,U.S. House,3,DEM,Paul T. Wilson,6
+Audrain,THOMPSON,U.S. House,3,DEM,Tommy Holstein,5
+Audrain,FRIENDSHIP,U.S. House,3,DEM,Bethany E Mann,19
+Audrain,FRIENDSHIP,U.S. House,3,DEM,Paul T. Wilson,1
+Audrain,FRIENDSHIP,U.S. House,3,DEM,Tommy Holstein,4
+Audrain,FARBER,U.S. House,3,DEM,Bethany E Mann,14
+Audrain,FARBER,U.S. House,3,DEM,Paul T. Wilson,2
+Audrain,FARBER,U.S. House,3,DEM,Tommy Holstein,2
+Audrain,LADDONIA,U.S. House,3,DEM,Bethany E Mann,15
+Audrain,LADDONIA,U.S. House,3,DEM,Paul T. Wilson,10
+Audrain,LADDONIA,U.S. House,3,DEM,Tommy Holstein,3
+Audrain,MARTINSBURG,U.S. House,3,DEM,Bethany E Mann,11
+Audrain,MARTINSBURG,U.S. House,3,DEM,Paul T. Wilson,10
+Audrain,MARTINSBURG,U.S. House,3,DEM,Tommy Holstein,6
+Audrain,RUSH HILL / BENTON CITY,U.S. House,3,DEM,Bethany E Mann,11
+Audrain,RUSH HILL / BENTON CITY,U.S. House,3,DEM,Paul T. Wilson,2
+Audrain,RUSH HILL / BENTON CITY,U.S. House,3,DEM,Tommy Holstein,4
+Audrain,SOUTH FORK,U.S. House,3,DEM,Bethany E Mann,26
+Audrain,SOUTH FORK,U.S. House,3,DEM,Paul T. Wilson,8
+Audrain,SOUTH FORK,U.S. House,3,DEM,Tommy Holstein,3
+Audrain,SR/WILSON,U.S. House,3,DEM,Bethany E Mann,16
+Audrain,SR/WILSON,U.S. House,3,DEM,Paul T. Wilson,7
+Audrain,SR/WILSON,U.S. House,3,DEM,Tommy Holstein,4
+Audrain,COMMUNITY 7 AND 8,U.S. House,3,DEM,Bethany E Mann,36
+Audrain,COMMUNITY 7 AND 8,U.S. House,3,DEM,Paul T. Wilson,13
+Audrain,COMMUNITY 7 AND 8,U.S. House,3,DEM,Tommy Holstein,5
+Audrain,MEXICO 1,U.S. House,3,DEM,Bethany E Mann,49
+Audrain,MEXICO 1,U.S. House,3,DEM,Paul T. Wilson,12
+Audrain,MEXICO 1,U.S. House,3,DEM,Tommy Holstein,9
+Audrain,"MEXICO 2,3,4",U.S. House,3,DEM,Bethany E Mann,100
+Audrain,"MEXICO 2,3,4",U.S. House,3,DEM,Paul T. Wilson,30
+Audrain,"MEXICO 2,3,4",U.S. House,3,DEM,Tommy Holstein,19
+Audrain,MEXICO 5,U.S. House,3,DEM,Bethany E Mann,47
+Audrain,MEXICO 5,U.S. House,3,DEM,Paul T. Wilson,5
+Audrain,MEXICO 5,U.S. House,3,DEM,Tommy Holstein,4
+Audrain,MEXICO 6,U.S. House,3,DEM,Bethany E Mann,80
+Audrain,MEXICO 6,U.S. House,3,DEM,Paul T. Wilson,25
+Audrain,MEXICO 6,U.S. House,3,DEM,Tommy Holstein,15
+Audrain,VANDALIA,U.S. House,3,DEM,Bethany E Mann,64
+Audrain,VANDALIA,U.S. House,3,DEM,Paul T. Wilson,20
+Audrain,VANDALIA,U.S. House,3,DEM,Tommy Holstein,25
+Audrain,ABSENTEE,U.S. House,3,DEM,Bethany E Mann,64
+Audrain,ABSENTEE,U.S. House,3,DEM,Paul T. Wilson,23
+Audrain,ABSENTEE,U.S. House,3,DEM,Tommy Holstein,13
+Audrain,E CUIVRE,State Senate,18,DEM,Nick Miller,9
+Audrain,E CUIVRE,State Senate,18,DEM,John Leykamp,4
+Audrain,THOMPSON,State Senate,18,DEM,Nick Miller,15
+Audrain,THOMPSON,State Senate,18,DEM,John Leykamp,22
+Audrain,FRIENDSHIP,State Senate,18,DEM,Nick Miller,5
+Audrain,FRIENDSHIP,State Senate,18,DEM,John Leykamp,19
+Audrain,FARBER,State Senate,18,DEM,Nick Miller,15
+Audrain,FARBER,State Senate,18,DEM,John Leykamp,3
+Audrain,LADDONIA,State Senate,18,DEM,Nick Miller,11
+Audrain,LADDONIA,State Senate,18,DEM,John Leykamp,17
+Audrain,MARTINSBURG,State Senate,18,DEM,Nick Miller,13
+Audrain,MARTINSBURG,State Senate,18,DEM,John Leykamp,14
+Audrain,RUSH HILL / BENTON CITY,State Senate,18,DEM,Nick Miller,6
+Audrain,RUSH HILL / BENTON CITY,State Senate,18,DEM,John Leykamp,11
+Audrain,SOUTH FORK,State Senate,18,DEM,Nick Miller,15
+Audrain,SOUTH FORK,State Senate,18,DEM,John Leykamp,25
+Audrain,SR/WILSON,State Senate,18,DEM,Nick Miller,8
+Audrain,SR/WILSON,State Senate,18,DEM,John Leykamp,19
+Audrain,COMMUNITY 7 AND 8,State Senate,18,DEM,Nick Miller,25
+Audrain,COMMUNITY 7 AND 8,State Senate,18,DEM,John Leykamp,30
+Audrain,MEXICO 1,State Senate,18,DEM,Nick Miller,38
+Audrain,MEXICO 1,State Senate,18,DEM,John Leykamp,33
+Audrain,"MEXICO 2,3,4",State Senate,18,DEM,Nick Miller,76
+Audrain,"MEXICO 2,3,4",State Senate,18,DEM,John Leykamp,72
+Audrain,MEXICO 5,State Senate,18,DEM,Nick Miller,34
+Audrain,MEXICO 5,State Senate,18,DEM,John Leykamp,22
+Audrain,MEXICO 6,State Senate,18,DEM,Nick Miller,62
+Audrain,MEXICO 6,State Senate,18,DEM,John Leykamp,63
+Audrain,VANDALIA,State Senate,18,DEM,Nick Miller,70
+Audrain,VANDALIA,State Senate,18,DEM,John Leykamp,38
+Audrain,ABSENTEE,State Senate,18,DEM,Nick Miller,51
+Audrain,ABSENTEE,State Senate,18,DEM,John Leykamp,48
+Audrain,E CUIVRE,State House,43,DEM,Rich Gold,13
+Audrain,THOMPSON,State House,43,DEM,Rich Gold,32
+Audrain,FRIENDSHIP,State House,43,DEM,Rich Gold,24
+Audrain,FARBER,State House,43,DEM,Rich Gold,17
+Audrain,LADDONIA,State House,43,DEM,Rich Gold,26
+Audrain,MARTINSBURG,State House,43,DEM,Rich Gold,27
+Audrain,RUSH HILL / BENTON CITY,State House,43,DEM,Rich Gold,16
+Audrain,SOUTH FORK,State House,43,DEM,Rich Gold,38
+Audrain,SR/WILSON,State House,43,DEM,Rich Gold,24
+Audrain,COMMUNITY 7 AND 8,State House,43,DEM,Rich Gold,48
+Audrain,MEXICO 1,State House,43,DEM,Rich Gold,67
+Audrain,"MEXICO 2,3,4",State House,43,DEM,Rich Gold,136
+Audrain,MEXICO 5,State House,43,DEM,Rich Gold,48
+Audrain,MEXICO 6,State House,43,DEM,Rich Gold,116
+Audrain,VANDALIA,State House,43,DEM,Rich Gold,101
+Audrain,ABSENTEE,State House,43,DEM,Rich Gold,95
+Audrain,E CUIVRE,State Auditor,,LIB,Dustin Coffell,0
+Audrain,THOMPSON,State Auditor,,LIB,Dustin Coffell,1
+Audrain,FRIENDSHIP,State Auditor,,LIB,Dustin Coffell,2
+Audrain,FARBER,State Auditor,,LIB,Dustin Coffell,0
+Audrain,LADDONIA,State Auditor,,LIB,Dustin Coffell,0
+Audrain,MARTINSBURG,State Auditor,,LIB,Dustin Coffell,1
+Audrain,RUSH HILL / BENTON CITY,State Auditor,,LIB,Dustin Coffell,0
+Audrain,SOUTH FORK,State Auditor,,LIB,Dustin Coffell,3
+Audrain,SR/WILSON,State Auditor,,LIB,Dustin Coffell,2
+Audrain,COMMUNITY 7 AND 8,State Auditor,,LIB,Dustin Coffell,0
+Audrain,MEXICO 1,State Auditor,,LIB,Dustin Coffell,4
+Audrain,"MEXICO 2,3,4",State Auditor,,LIB,Dustin Coffell,4
+Audrain,MEXICO 5,State Auditor,,LIB,Dustin Coffell,0
+Audrain,MEXICO 6,State Auditor,,LIB,Dustin Coffell,6
+Audrain,VANDALIA,State Auditor,,LIB,Dustin Coffell,3
+Audrain,ABSENTEE,State Auditor,,LIB,Dustin Coffell,0
+Audrain,E CUIVRE,U.S. House,3,LIB,Jim Higgins,0
+Audrain,THOMPSON,U.S. House,3,LIB,Jim Higgins,1
+Audrain,FRIENDSHIP,U.S. House,3,LIB,Jim Higgins,2
+Audrain,FARBER,U.S. House,3,LIB,Jim Higgins,0
+Audrain,LADDONIA,U.S. House,3,LIB,Jim Higgins,0
+Audrain,MARTINSBURG,U.S. House,3,LIB,Jim Higgins,1
+Audrain,RUSH HILL / BENTON CITY,U.S. House,3,LIB,Jim Higgins,0
+Audrain,SOUTH FORK,U.S. House,3,LIB,Jim Higgins,3
+Audrain,SR/WILSON,U.S. House,3,LIB,Jim Higgins,2
+Audrain,COMMUNITY 7 AND 8,U.S. House,3,LIB,Jim Higgins,0
+Audrain,MEXICO 1,U.S. House,3,LIB,Jim Higgins,4
+Audrain,"MEXICO 2,3,4",U.S. House,3,LIB,Jim Higgins,4
+Audrain,MEXICO 5,U.S. House,3,LIB,Jim Higgins,0
+Audrain,MEXICO 6,U.S. House,3,LIB,Jim Higgins,5
+Audrain,VANDALIA,U.S. House,3,LIB,Jim Higgins,3
+Audrain,ABSENTEE,U.S. House,3,LIB,Jim Higgins,0
+Audrain,E CUIVRE,Constitutional Amendment 1,,,Yes,121
+Audrain,E CUIVRE,Constitutional Amendment 1,,,No,37
+Audrain,THOMPSON,Constitutional Amendment 1,,,Yes,208
+Audrain,THOMPSON,Constitutional Amendment 1,,,No,66
+Audrain,FRIENDSHIP,Constitutional Amendment 1,,,Yes,144
+Audrain,FRIENDSHIP,Constitutional Amendment 1,,,No,48
+Audrain,FARBER,Constitutional Amendment 1,,,Yes,84
+Audrain,FARBER,Constitutional Amendment 1,,,No,25
+Audrain,LADDONIA,Constitutional Amendment 1,,,Yes,141
+Audrain,LADDONIA,Constitutional Amendment 1,,,No,45
+Audrain,MARTINSBURG,Constitutional Amendment 1,,,Yes,172
+Audrain,MARTINSBURG,Constitutional Amendment 1,,,No,45
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 1,,,Yes,122
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 1,,,No,36
+Audrain,SOUTH FORK,Constitutional Amendment 1,,,Yes,325
+Audrain,SOUTH FORK,Constitutional Amendment 1,,,No,78
+Audrain,SR/WILSON,Constitutional Amendment 1,,,Yes,153
+Audrain,SR/WILSON,Constitutional Amendment 1,,,No,45
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 1,,,Yes,420
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 1,,,No,118
+Audrain,MEXICO 1,Constitutional Amendment 1,,,Yes,335
+Audrain,MEXICO 1,Constitutional Amendment 1,,,No,78
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 1,,,Yes,545
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 1,,,No,118
+Audrain,MEXICO 5,Constitutional Amendment 1,,,Yes,219
+Audrain,MEXICO 5,Constitutional Amendment 1,,,No,57
+Audrain,MEXICO 6,Constitutional Amendment 1,,,Yes,475
+Audrain,MEXICO 6,Constitutional Amendment 1,,,No,98
+Audrain,VANDALIA,Constitutional Amendment 1,,,Yes,343
+Audrain,VANDALIA,Constitutional Amendment 1,,,No,117
+Audrain,ABSENTEE,Constitutional Amendment 1,,,Yes,376
+Audrain,ABSENTEE,Constitutional Amendment 1,,,No,75
+Audrain,E CUIVRE,Constitutional Amendment 2,,,Yes,124
+Audrain,E CUIVRE,Constitutional Amendment 2,,,No,31
+Audrain,THOMPSON,Constitutional Amendment 2,,,Yes,206
+Audrain,THOMPSON,Constitutional Amendment 2,,,No,61
+Audrain,FRIENDSHIP,Constitutional Amendment 2,,,Yes,142
+Audrain,FRIENDSHIP,Constitutional Amendment 2,,,No,50
+Audrain,FARBER,Constitutional Amendment 2,,,Yes,79
+Audrain,FARBER,Constitutional Amendment 2,,,No,29
+Audrain,LADDONIA,Constitutional Amendment 2,,,Yes,132
+Audrain,LADDONIA,Constitutional Amendment 2,,,No,53
+Audrain,MARTINSBURG,Constitutional Amendment 2,,,Yes,166
+Audrain,MARTINSBURG,Constitutional Amendment 2,,,No,47
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 2,,,Yes,111
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 2,,,No,42
+Audrain,SOUTH FORK,Constitutional Amendment 2,,,Yes,286
+Audrain,SOUTH FORK,Constitutional Amendment 2,,,No,99
+Audrain,SR/WILSON,Constitutional Amendment 2,,,Yes,136
+Audrain,SR/WILSON,Constitutional Amendment 2,,,No,58
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 2,,,Yes,386
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 2,,,No,138
+Audrain,MEXICO 1,Constitutional Amendment 2,,,Yes,296
+Audrain,MEXICO 1,Constitutional Amendment 2,,,No,106
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 2,,,Yes,508
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 2,,,No,149
+Audrain,MEXICO 5,Constitutional Amendment 2,,,Yes,211
+Audrain,MEXICO 5,Constitutional Amendment 2,,,No,59
+Audrain,MEXICO 6,Constitutional Amendment 2,,,Yes,415
+Audrain,MEXICO 6,Constitutional Amendment 2,,,No,147
+Audrain,VANDALIA,Constitutional Amendment 2,,,Yes,310
+Audrain,VANDALIA,Constitutional Amendment 2,,,No,134
+Audrain,ABSENTEE,Constitutional Amendment 2,,,Yes,325
+Audrain,ABSENTEE,Constitutional Amendment 2,,,No,113
+Audrain,E CUIVRE,Constitutional Amendment 4,,,Yes,50
+Audrain,E CUIVRE,Constitutional Amendment 4,,,No,107
+Audrain,THOMPSON,Constitutional Amendment 4,,,Yes,65
+Audrain,THOMPSON,Constitutional Amendment 4,,,No,213
+Audrain,FRIENDSHIP,Constitutional Amendment 4,,,Yes,68
+Audrain,FRIENDSHIP,Constitutional Amendment 4,,,No,126
+Audrain,FARBER,Constitutional Amendment 4,,,Yes,16
+Audrain,FARBER,Constitutional Amendment 4,,,No,95
+Audrain,LADDONIA,Constitutional Amendment 4,,,Yes,48
+Audrain,LADDONIA,Constitutional Amendment 4,,,No,141
+Audrain,MARTINSBURG,Constitutional Amendment 4,,,Yes,77
+Audrain,MARTINSBURG,Constitutional Amendment 4,,,No,141
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 4,,,Yes,50
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 4,,,No,109
+Audrain,SOUTH FORK,Constitutional Amendment 4,,,Yes,98
+Audrain,SOUTH FORK,Constitutional Amendment 4,,,No,308
+Audrain,SR/WILSON,Constitutional Amendment 4,,,Yes,47
+Audrain,SR/WILSON,Constitutional Amendment 4,,,No,156
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 4,,,Yes,124
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 4,,,No,414
+Audrain,MEXICO 1,Constitutional Amendment 4,,,Yes,87
+Audrain,MEXICO 1,Constitutional Amendment 4,,,No,326
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 4,,,Yes,114
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 4,,,No,554
+Audrain,MEXICO 5,Constitutional Amendment 4,,,Yes,51
+Audrain,MEXICO 5,Constitutional Amendment 4,,,No,224
+Audrain,MEXICO 6,Constitutional Amendment 4,,,Yes,108
+Audrain,MEXICO 6,Constitutional Amendment 4,,,No,476
+Audrain,VANDALIA,Constitutional Amendment 4,,,Yes,116
+Audrain,VANDALIA,Constitutional Amendment 4,,,No,345
+Audrain,ABSENTEE,Constitutional Amendment 4,,,Yes,109
+Audrain,ABSENTEE,Constitutional Amendment 4,,,No,344
+Audrain,E CUIVRE,Constitutional Amendment 5,,,Yes,32
+Audrain,E CUIVRE,Constitutional Amendment 5,,,No,125
+Audrain,THOMPSON,Constitutional Amendment 5,,,Yes,41
+Audrain,THOMPSON,Constitutional Amendment 5,,,No,237
+Audrain,FRIENDSHIP,Constitutional Amendment 5,,,Yes,47
+Audrain,FRIENDSHIP,Constitutional Amendment 5,,,No,148
+Audrain,FARBER,Constitutional Amendment 5,,,Yes,12
+Audrain,FARBER,Constitutional Amendment 5,,,No,99
+Audrain,LADDONIA,Constitutional Amendment 5,,,Yes,30
+Audrain,LADDONIA,Constitutional Amendment 5,,,No,159
+Audrain,MARTINSBURG,Constitutional Amendment 5,,,Yes,36
+Audrain,MARTINSBURG,Constitutional Amendment 5,,,No,183
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 5,,,Yes,26
+Audrain,RUSH HILL / BENTON CITY,Constitutional Amendment 5,,,No,135
+Audrain,SOUTH FORK,Constitutional Amendment 5,,,Yes,55
+Audrain,SOUTH FORK,Constitutional Amendment 5,,,No,350
+Audrain,SR/WILSON,Constitutional Amendment 5,,,Yes,40
+Audrain,SR/WILSON,Constitutional Amendment 5,,,No,161
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 5,,,Yes,92
+Audrain,COMMUNITY 7 AND 8,Constitutional Amendment 5,,,No,446
+Audrain,MEXICO 1,Constitutional Amendment 5,,,Yes,46
+Audrain,MEXICO 1,Constitutional Amendment 5,,,No,368
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 5,,,Yes,88
+Audrain,"MEXICO 2,3,4",Constitutional Amendment 5,,,No,580
+Audrain,MEXICO 5,Constitutional Amendment 5,,,Yes,48
+Audrain,MEXICO 5,Constitutional Amendment 5,,,No,226
+Audrain,MEXICO 6,Constitutional Amendment 5,,,Yes,76
+Audrain,MEXICO 6,Constitutional Amendment 5,,,No,503
+Audrain,VANDALIA,Constitutional Amendment 5,,,Yes,71
+Audrain,VANDALIA,Constitutional Amendment 5,,,No,388
+Audrain,ABSENTEE,Constitutional Amendment 5,,,Yes,76
+Audrain,ABSENTEE,Constitutional Amendment 5,,,No,379

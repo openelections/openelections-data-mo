@@ -1,0 +1,12 @@
+PAGENO	1	8
+PREC	Chillicothe TWP - Rich Hill TWP
+TITLE	State Auditor (REP) (Vote for 1)
+ROW	Scott Fitzpatrick	REP	294
+ROW	Gerald (Jerry) Wistrand Jr.	REP	63
+TV	357
+UW	0
+TITLE	State Auditor (DEM) (Vote for 1)
+ROW	Quentin Wilson	DEM	44
+ROW	Gregory Upchurch	DEM	7
+TV	51
+UW	0
