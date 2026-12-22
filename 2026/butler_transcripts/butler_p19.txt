@@ -1,3 +1,0 @@
-United States Representative in Congress 8th District (DEM) (Vote for 1)	DEM
-KIND	summary-only
-NOTE	p19: title not printed on page; inferred from page 17 (same contest). Summary rows printed: Cumulative = Chris Reichard (DEM) 0, Frank A Barnitz (DEM) 0, Total Votes 0; Times Cast 0, Registered Voters 0. Cumulative - Total = 0, 0, Total 0; Times Cast 0, Reg 0. County - Total = Reichard 560 (62.50%), Barnitz 336 (37.50%), Total Votes 896; Times Cast 1,004, Reg 25,289.

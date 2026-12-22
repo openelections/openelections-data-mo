@@ -1,3 +1,0 @@
-United States Representative in Congress 8th District (DEM) (Vote for 1)	DEM
-KIND	summary-only
-NOTE	p20: title not printed on page; inferred from page 17 (same contest). Single Unresolved/Write-In column (two-line stacked header, one value column). Summary rows printed: Cumulative = 0, Cumulative - Total = 0, County - Total = 0.

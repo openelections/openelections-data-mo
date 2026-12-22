@@ -717,8 +717,9 @@ their data paths at <repo>/2026/{counties,ocr_cache,*_transcripts}; sibling
 imports resolve via the script dir. Run any script as
 `uv run 2026/parsers/<name>.py`. Verified: py_compile all 56; re-parse smoke
 runs (Warren, Atchison, Holt, Moniteau) reproduce the shipped CSVs
-byte-identically with crosscheck 0. NOTE: 2026/stlcity_pages_cache.txt
-(untracked, buildable from the 2745-page PDF) was lost to an unexplained
-mass deletion on 2026-12-22 — all TRACKED data (1819 transcript/cache files)
-was restored from git; parse_general_stlcity.py rebuilds the cache on first
-run if missing.
+byte-identically with crosscheck 0. NOTE: the bulk provenance dirs
+(2026/*_transcripts/, 2026/ocr_cache/, stlcity_pages_cache.txt) were removed
+from the working tree by the user on 2026-12-22 and the deletions committed —
+they are rebuildable from the source PDFs (parsers recreate transcripts from
+renders, ocr_cache via paddleocr_convert, stlcity cache from the source PDF
+on first parse_general_stlcity.py run).

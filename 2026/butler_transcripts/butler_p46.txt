@@ -1,3 +1,0 @@
-TITLE	Collector of Revenue (REP) (Vote for 1)
-KIND	summary-only
-NOTE	p46: contest title not printed on page; carried from main table page 45. Turnout summary rows: Cumulative 1 / 0, Cumulative - Total 1 / 0, County - Total 5,653 / 25,289. Votes summary rows: Cumulative Parks 1 100.00% / Total 1; Cumulative - Total 1 100.00% / 1; County - Total Parks 4,883 100.00% / Total 4,883; Unresolved and Write-in columns 0.

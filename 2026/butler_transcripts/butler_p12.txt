@@ -1,2 +1,0 @@
-State Auditor (LIB) (Vote for 1)	LIB
-KIND	summary-only

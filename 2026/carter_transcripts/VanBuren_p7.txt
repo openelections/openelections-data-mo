@@ -1,4 +1,0 @@
-RACE	Constitutional Amendment 5	505
-CAND	YES	74
-CAND	NO	431
-WRITEIN	0

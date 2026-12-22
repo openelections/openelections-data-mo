@@ -1,3 +1,0 @@
-TITLE	United States Representative in Congress 8th District (LIB) (Vote for  1)
-KIND	summary-only
-NOTE	22: page prints no title line; three summary rows only - turnout: Cumulative 0/0, Cumulative - Total 0/0, County - Total 31/25,289; votes: Cumulative 0/0, Cumulative - Total 0/0, County - Total 23 (100.00%)/23

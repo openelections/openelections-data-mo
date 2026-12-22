@@ -1,2 +1,0 @@
-State Auditor (REP) (Vote for 1) REP
-KIND	summary-only

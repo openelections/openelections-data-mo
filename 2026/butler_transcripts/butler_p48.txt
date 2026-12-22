@@ -1,3 +1,0 @@
-TITLE	Treasurer (REP) (Vote for 1)
-KIND	summary-only
-NOTE	p48: contest title not printed on page; carried from main table page 47. Turnout summary rows: Cumulative 1 / 0, Cumulative - Total 1 / 0, County - Total 5,653 / 25,289. Votes summary rows: Cumulative Marler 1 100.00% / Total 1; Cumulative - Total 1 100.00% / 1; County - Total Marler 4,825 100.00% / Total 4,825; Unresolved and Write-in columns 0.

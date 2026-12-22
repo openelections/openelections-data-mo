@@ -1,3 +1,0 @@
-TITLE	(continuation of Circuit Judge Circuit 36 (REP) (Vote for  1))
-KIND	summary-only
-NOTE	28: page prints no title line; three summary rows only - turnout: Cumulative 0/0, Cumulative - Total 0/0, County - Total 5,652/25,289; votes: Cumulative 0/0, Cumulative - Total 0/0, County - Total 4,818 (100.00%)/4,818

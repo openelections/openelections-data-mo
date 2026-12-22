@@ -1,2 +1,0 @@
-State Auditor (DEM) (Vote for 1) DEM
-KIND	summary-only
