@@ -706,3 +706,19 @@ race-id artifact; the audit concluded it is a REAL mid-cycle map difference:
   (md5 pairs); parse once.
 - 2026/inventory_primary_sources.py: per-county source inventory (pages,
   text-layer, OCR-cache status, vendor sniff) — use it at the start of any batch.
+
+# 2026-12-22 — parsers moved to 2026/parsers/
+All 56 parser/probe/converter scripts moved from 2026/ into 2026/parsers/
+(git mv; data untouched): parse_*.py, probe_*.py, paddleocr_convert*.py,
+fix_candidate_case.py, scrape_county_results.py, inventory_primary_sources.py,
+patch/compare one-offs, parse_transcript_common.py. Path constants updated for
+the extra directory level: scripts at parsers/ read ROOT (repo root) and point
+their data paths at <repo>/2026/{counties,ocr_cache,*_transcripts}; sibling
+imports resolve via the script dir. Run any script as
+`uv run 2026/parsers/<name>.py`. Verified: py_compile all 56; re-parse smoke
+runs (Warren, Atchison, Holt, Moniteau) reproduce the shipped CSVs
+byte-identically with crosscheck 0. NOTE: 2026/stlcity_pages_cache.txt
+(untracked, buildable from the 2745-page PDF) was lost to an unexplained
+mass deletion on 2026-12-22 — all TRACKED data (1819 transcript/cache files)
+was restored from git; parse_general_stlcity.py rebuilds the cache on first
+run if missing.
